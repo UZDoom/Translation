@@ -2,8 +2,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: 1.0\n"
-"PO-Revision-Date: 2026-11-22 17:51+0000\n"
-"Last-Translator: NuruTheDoomer <nuruthedoomer@gmail.com>\n"
+"PO-Revision-Date: 2026-11-25 09:51+0000\n"
+"Last-Translator: Automatic translation add-on <noreply-addon-autotranslate@weblate.org>\n"
 "Language-Team: Malay <https://hosted.weblate.org/projects/uzdoom/zdoom-engine-strings/ms/>\n"
 "Language: ms\n"
 "MIME-Version: 1.0\n"
@@ -2705,7 +2705,7 @@ msgid "MNU_INFO"
 msgstr ""
 
 msgid "MNU_QUITGAME"
-msgstr ""
+msgstr "Keluar dari Permainan"
 
 # This text is extremely space limited!
 msgid "MNU_CHOOSESKILL"
@@ -4935,7 +4935,7 @@ msgid "CNTRLMNU_COOPSPYCANCEL"
 msgstr ""
 
 msgid "OPTMNU_ACCESSIBILITY"
-msgstr ""
+msgstr "Tetapan Kebolehcapaian"
 
 msgid "ACCMNU_TOOLTIP_EXAMPLE"
 msgstr ""
