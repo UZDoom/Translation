@@ -5065,6 +5065,12 @@ msgstr ""
 msgid "CMPTMNU_MAP_NO_IGN"
 msgstr ""
 
+msgid "CMPTMNU_SRC_AUTO"
+msgstr ""
+
+msgid "CMPTMNU_MODE_IGNORED"
+msgstr ""
+
 msgid "DSPLYMNU_POWERUPFADE"
 msgstr ""
 
