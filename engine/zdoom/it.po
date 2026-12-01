@@ -2,17 +2,15 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: 1.0\n"
-"PO-Revision-Date: 2026-02-20 23:10+0000\n"
-"Last-Translator: Marcus Minhorst <marcus.minhorst@gmail.com>\n"
-"Language-Team: Italian <https://hosted.weblate.org/projects/uzdoom/zdoom-"
-"engine-strings/it/>\n"
+"PO-Revision-Date: 2026-09-17 21:51+0000\n"
+"Last-Translator: OldCactusCN <huchenyi_2019@qq.com>\n"
+"Language-Team: Italian <https://hosted.weblate.org/projects/uzdoom/zdoom-engine-strings/it/>\n"
 "Language: it\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16.1-dev\n"
-"X-HeaderCode: it\n"
+"X-Generator: Weblate 2026.10.dev0\n"
 
 msgid "PRESSKEY"
 msgstr "Premi un tasto."
@@ -21,7 +19,7 @@ msgid "SECRETMESSAGE"
 msgstr "È stato svelato un segreto!"
 
 msgid "D_DEVSTR"
-msgstr "Modalità inutile ATTIVATA."
+msgstr "Modalità inutile: ATTIVA"
 
 msgid "QUITMSG"
 msgstr ""
@@ -97,6 +95,7 @@ msgstr ""
 "Per favore non uscire, ci sono altri\n"
 "demoni da ammazzare!"
 
+#, fuzzy
 msgid "QUITMSG2"
 msgstr ""
 "Ammettiamolo—tutto ciò si sta\n"
@@ -112,6 +111,7 @@ msgstr ""
 "Stai cercando di dire che il DOS\n"
 "ti piace più di me, vero?"
 
+#, fuzzy
 msgid "QUITMSG5"
 msgstr ""
 "Non abbandonare ora—c'è un\n"
@@ -156,7 +156,7 @@ msgstr ""
 
 msgid "QUITMSG13"
 msgstr ""
-"Esci pure. quanto tornerai\n"
+"Esci pure. Quanto tornerai\n"
 "ti aspetterò con un bastone."
 
 msgid "QUITMSG14"
@@ -174,6 +174,7 @@ msgstr ""
 "Macellus interruptus…\n"
 "Che presa in giro!"
 
+#, fuzzy
 msgid "QUITMSG17"
 msgstr ""
 "Ma tu sei la speranza\n"
@@ -203,6 +204,7 @@ msgstr ""
 "Non uscire ora, ci sono ancora\n"
 "flemoidi a piede libero!"
 
+#, fuzzy
 msgid "QUITMSG24"
 msgstr ""
 "Non arrenderti—i flemoidi\n"
@@ -284,35 +286,11 @@ msgstr "Cambio di musica"
 msgid "STSTR_NOMUS"
 msgstr "Selezione impossibile"
 
-msgid "STSTR_DQDON"
-msgstr "Modalità Invincibilità ATTIVA"
-
-msgid "STSTR_DQDOFF"
-msgstr "Modalità Invincibilità SPENTA"
-
-msgid "STSTR_DQD2ON"
-msgstr "Modalità Invincibilità Ultima ATTIVA"
-
-msgid "STSTR_DQD2OFF"
-msgstr "Modalità Invincibilità Ultima SPENTA"
-
 msgid "STSTR_KFAADDED"
 msgstr "Equipaggiamento Completato"
 
 msgid "STSTR_FAADDED"
 msgstr "Equipaggiamento Completato (senza chiavi)"
-
-msgid "STSTR_NCON"
-msgstr "No Clipping ATTIVO"
-
-msgid "STSTR_NCOFF"
-msgstr "No Clipping DISATTIVATO"
-
-msgid "STSTR_NC2ON"
-msgstr "No Clipping 2 ATTIVO"
-
-msgid "STSTR_NC2OFF"
-msgstr "No Clipping 2 SPENTO"
 
 # “inVuln”: Invulnerability sphere
 # “Str”: Berserk
@@ -334,50 +312,18 @@ msgstr "… non fa schifo - GM"
 msgid "STSTR_CLEV"
 msgstr "Cambio di livello…"
 
-msgid "TXT_BUDDHAON"
-msgstr "Modalità Buddha ATTIVATA"
-
-msgid "TXT_BUDDHAOFF"
-msgstr "Modalità Buddha DISATTIVATA"
-
-msgid "TXT_BUDDHA2ON"
-msgstr "Modalità Ultimo Buddha ATTIVATA"
-
-msgid "TXT_BUDDHA2OFF"
-msgstr "Modalità Ultimo Buddha DISATTIVATA"
-
-msgid "TXT_CHEATPOWERON"
-msgstr "Potere ATTIVATO"
-
-msgid "TXT_CHEATPOWEROFF"
-msgstr "Potere DISATTIVATO"
-
 msgid "TXT_CHEATHEALTH"
 msgstr "Piena salute"
 
 msgid "TXT_CHEATKEYS"
 msgstr "Tutte le chiavi"
 
-#, fuzzy
-msgid "TXT_CHEATSOUNDON"
-msgstr "Debug del suono attivato"
-
-#, fuzzy
-msgid "TXT_CHEATSOUNDOFF"
-msgstr "Debug del suono disattivato"
-
 msgid "TXT_CHEATIDDQD"
 msgstr "Cerchi di barare, eh? Allora muori!"
 
-msgid "TXT_CHEATIDKFA"
-msgstr "Imbroglione - non meriti armi"
-
-msgid "TXT_CHEATTICKERON"
-msgstr "Ticker attivato"
-
 #, fuzzy
-msgid "TXT_CHEATTICKEROFF"
-msgstr "Ticker disattivato"
+msgid "TXT_CHEATIDKFA"
+msgstr "Imbroglione—non meriti armi"
 
 msgid "TXT_CHEATARTIFACTS3"
 msgstr "Concesso"
@@ -388,16 +334,8 @@ msgstr "Hai avuto il Tocco di Mida, baby"
 msgid "TXT_GOTSTUFF"
 msgstr "Hai avuto il materiale!"
 
-msgid "TXT_FREEZEON"
-msgstr "Modalità arresto del tempo attivata"
-
-#, fuzzy
-msgid "TXT_FREEZEOFF"
-msgstr "Modalità arresto del tempo disattivata"
-
-#, fuzzy
 msgid "TXT_STRANGE"
-msgstr "Ti senti strano..."
+msgstr "Ti senti strano…"
 
 msgid "TXT_STRANGER"
 msgstr "Ti senti ancora più strano."
@@ -405,36 +343,17 @@ msgstr "Ti senti ancora più strano."
 msgid "TXT_NOTSTRANGE"
 msgstr "Ti senti di nuovo te stesso."
 
-msgid "TXT_LEADBOOTSON"
-msgstr "Stivali di Piombo ON"
-
-#, fuzzy
-msgid "TXT_LEADBOOTSOFF"
-msgstr "Stivali di Piombo OFF"
-
 msgid "TXT_LIGHTER"
 msgstr "Ti senti più leggero"
 
 msgid "TXT_GRAVITY"
 msgstr "La gravità ti riporta a terra"
 
-msgid "TXT_NOTARGET_ON"
-msgstr "Modalità Mostri ciechi e sordi ATTIVATA"
-
-msgid "TXT_NOTARGET_OFF"
-msgstr "Modalità Mostri ciechi e sordi DISATTIVATA"
-
 msgid "TXT_ANUBIS_ON"
 msgstr "\"Trema con terrore!\""
 
 msgid "TXT_ANUBIS_OFF"
 msgstr "Niente più armatura Ogre"
-
-msgid "TXT_CHASECAM_ON"
-msgstr "Modalità camera da inseguimento ATTIVATA"
-
-msgid "TXT_CHASECAM_OFF"
-msgstr "Modalità camera da inseguimento DISATTIVATA"
 
 msgid "TXT_BADDIE_KILLED"
 msgstr "Ucciso 1 maligno"
@@ -458,27 +377,8 @@ msgstr "Tutti gli Artefatti!"
 msgid "TXT_WHAT_KILL"
 msgstr "Cosa vorresti uccidere fuori dal gioco?"
 
-#, fuzzy
 msgid "TXT_NOT_FROZEN"
-msgstr "Proprietà del giocatore ghiacciato disattivate"
-
-msgid "AMSTR_FOLLOWOFF"
-msgstr "Mappa scorribile ATTIVATA"
-
-msgid "AMSTR_FOLLOWON"
-msgstr "Mappa scorribile DISATTIVATA"
-
-msgid "AMSTR_GRIDON"
-msgstr "Griglia ATTIVATA"
-
-msgid "AMSTR_GRIDOFF"
-msgstr "Griglia DISATTIVATA"
-
-msgid "AMSTR_TEXON"
-msgstr "Modalità Texture ATTIVATA"
-
-msgid "AMSTR_TEXOFF"
-msgstr "Modalità Texture DISATTIVATA"
+msgstr "Proprietà del giocatore ghiacciato: SPENTE"
 
 msgid "AMSTR_MARKEDSPOT"
 msgstr "Posizione segnata"
@@ -526,7 +426,7 @@ msgid "MULTI5"
 msgstr "Uccisione Mostruosa!"
 
 msgid "SCORE_BONUS"
-msgstr ""
+msgstr "Bonus"
 
 msgid "SCORE_COLOR"
 msgstr "Colore"
@@ -584,13 +484,13 @@ msgid "WI_ENTERING"
 msgstr "Entrando adesso in:"
 
 msgid "AM_MONSTERS"
-msgstr "Mostri"
+msgstr "Mostri:"
 
 msgid "AM_SECRETS"
-msgstr "Segreti"
+msgstr "Segreti:"
 
 msgid "AM_ITEMS"
-msgstr "Oggetti"
+msgstr "Oggetti:"
 
 msgid "OB_SUICIDE"
 msgstr "%o si è suicidato."
@@ -641,7 +541,7 @@ msgid "OB_DEFAULT"
 msgstr "%o è morto."
 
 msgid "OB_MPDEFAULT"
-msgstr "%o è stato ucciso da %k"
+msgstr "%o è stato ucciso da %k."
 
 msgid "OB_FRIENDLY1"
 msgstr "%k falcia via un compagno."
@@ -747,7 +647,7 @@ msgid "GOTBACKPACK"
 msgstr "Raccolto uno zaino zeppo di munizioni!"
 
 msgid "GOTBFG9000"
-msgstr "Hai trovato il BFG9000! Eh, sì!"
+msgstr "Hai trovato il BFG9000! Eh, sì."
 
 msgid "GOTCHAINGUN"
 msgstr "Hai trovato un mitragliatore!"
@@ -935,7 +835,7 @@ msgid "TAG_PLASMARIFLE"
 msgstr "Fucile al Plasma"
 
 msgid "TAG_BFG9000"
-msgstr ""
+msgstr "BFG 9000"
 
 msgid "AMMO_CLIP"
 msgstr "Proiettili"
@@ -1766,7 +1666,7 @@ msgid "OB_FIREDEMON"
 msgstr "%o ha assaggiato il fuoco di un Afrit."
 
 msgid "OB_DEMON1"
-msgstr "%o è stato sciolto da un Serpente del Caos"
+msgstr "%o è stato sciolto da un Serpente del Caos."
 
 msgid "OB_DEMON2"
 msgstr "%o è stato avvelenato da un Serpente del Caos."
@@ -1799,7 +1699,7 @@ msgid "OB_WRAITH"
 msgstr "%o è stato carbonizzato da un Incursore."
 
 msgid "OB_WRAITHHIT"
-msgstr "%o ha permesso che un Incursore prosciugasse la sua vita"
+msgstr "%o ha permesso che un Incursore prosciugasse la sua vita."
 
 msgid "OB_DRAGON"
 msgstr "%o è stato incenerito da una Viverna Mortale."
@@ -1935,7 +1835,6 @@ msgstr "Hai raccolto il Minerale Degnin."
 msgid "TXT_SCANNER"
 msgstr "Hai raccolto lo Scanner."
 
-#, fuzzy
 msgid "TXT_NEEDMAP"
 msgstr "Lo scanner non può funzionare senza una mappa!"
 
@@ -1982,22 +1881,22 @@ msgid "TXT_SEVEREDHAND"
 msgstr "Hai raccolto la Mano Mozzata."
 
 msgid "TXT_POWER1KEY"
-msgstr "Hai raccolto la chiave della Centrale n.1"
+msgstr "Hai raccolto la chiave della Centrale n.1."
 
 msgid "TXT_POWER2KEY"
-msgstr "Hai raccolto la chiave della Centrale n.2"
+msgstr "Hai raccolto la chiave della Centrale n.2."
 
 msgid "TXT_POWER3KEY"
-msgstr "Hai raccolto la chiave della Centrale n.3"
+msgstr "Hai raccolto la chiave della Centrale n.3."
 
 msgid "TXT_GOLDKEY"
-msgstr "Hai raccolto la chiave dorata"
+msgstr "Hai raccolto la chiave dorata."
 
 msgid "TXT_IDCARD"
 msgstr "Hai raccolto la Tessera di Identificazione."
 
 msgid "TXT_SILVERKEY"
-msgstr "Hai raccolto la chiave argentata"
+msgstr "Hai raccolto la chiave argentata."
 
 msgid "TXT_ORACLEKEY"
 msgstr "Hai raccolto la chiave dell'Oracolo."
@@ -2021,7 +1920,7 @@ msgid "TXT_BLUECRYSTAL"
 msgstr "Hai raccolto la chiave del Cristallo Blu."
 
 msgid "TXT_CHAPELKEY"
-msgstr "Hai raccolto la chiave della Cappella"
+msgstr "Hai raccolto la chiave della Cappella."
 
 msgid "TXT_CATACOMBKEY"
 msgstr "Hai raccolto la chiave delle Catacombe."
@@ -2042,13 +1941,13 @@ msgid "TXT_MINEKEY"
 msgstr "Hai raccolto la chiave della Miniera."
 
 msgid "TXT_NEWKEY5"
-msgstr "Hai raccolto la Nuova Chiave n.5"
+msgstr "Hai raccolto la Nuova Chiave n.5."
 
 msgid "TXT_ORACLEPASS"
 msgstr "Hai raccolto il Lasciapassare dell'Oracolo."
 
 msgid "TXT_HEGRENADES"
-msgstr "Hai raccolto delle granate ad Alto Potenziale"
+msgstr "Hai raccolto delle granate ad Alto Potenziale."
 
 msgid "TXT_PHGRENADES"
 msgstr "Hai raccolto delle Granate al Fosforo."
@@ -2080,17 +1979,14 @@ msgstr "Hai raccolto dei dardi elettrici."
 msgid "TXT_AMMOSATCHEL"
 msgstr "Hai raccolto una Borsa delle Munizioni."
 
-#, fuzzy
 msgid "MSG_TALISMANRED"
-msgstr "Hai la sensazione che non doveva essere toccato..."
+msgstr "Hai la sensazione che non doveva essere toccato…"
 
-#, fuzzy
 msgid "MSG_TALISMANGREEN"
-msgstr "Qualunque cosa sia, non appartiene a questo mondo..."
+msgstr "Qualunque cosa sia, non appartiene a questo mondo…"
 
-#, fuzzy
 msgid "MSG_TALISMANBLUE"
-msgstr "Deve fare qualcosa..."
+msgstr "Deve fare qualcosa…"
 
 msgid "MSG_TALISMANPOWER"
 msgstr "Hai la super forza!"
@@ -2102,10 +1998,10 @@ msgid "TXT_NEED_PASSCARD"
 msgstr "Ti serve un lasciapassare"
 
 msgid "TXT_NEED_PASSCARD_DOOR"
-msgstr "Ti serve una tessera lasciapassare per aprire questa porta."
+msgstr "Ti serve una tessera lasciapassare per aprire questa porta"
 
 msgid "TXT_NEED_IDCARD"
-msgstr "Ti serve una tessera identificativa."
+msgstr "Ti serve una tessera identificativa"
 
 msgid "TXT_NEED_PRISONKEY"
 msgstr "Ti manca la chiave per la prigione"
@@ -2135,16 +2031,16 @@ msgid "TXT_NEED_BLUECRYSTAL"
 msgstr "Ti serve il Cristallo Blu"
 
 msgid "TXT_RETAIL_ONLY"
-msgstr "Quest'area è disponibile solo nella versione completa di Strife."
+msgstr "Quest'area è disponibile solo nella versione completa di Strife"
 
 msgid "TXT_DOES_NOT_WORK"
 msgstr "Non sembra funzionare"
 
 msgid "TXT_NEED_CHALICE"
-msgstr "Hai bisogno del calice."
+msgstr "Hai bisogno del calice!"
 
 msgid "TXT_NEED_OPASS"
-msgstr "Hai bisogno del pass dell'Oracolo."
+msgstr "Hai bisogno del pass dell'Oracolo!"
 
 msgid "TAG_PUNCHDAGGER"
 msgstr "Pugnale"
@@ -2176,7 +2072,7 @@ msgstr "Pestatore"
 msgid "TAG_GLAUNCHER1"
 msgstr "Lanciagranate"
 
-# White phosphorous grenade launcher 
+# White phosphorous grenade launcher
 msgid "TAG_GLAUNCHER2"
 msgstr "Lanciagranate"
 
@@ -2584,13 +2480,11 @@ msgstr "Sembri averne abbastanza!"
 msgid "TXT_GOAWAY"
 msgstr "Vattene via!"
 
-#, fuzzy
 msgid "TXT_COMM0"
-msgstr "Messaggio in arrivo..."
+msgstr "Messaggio in arrivo…"
 
-#, fuzzy
 msgid "TXT_COMM1"
-msgstr "Messaggio in arrivo da Blackbird..."
+msgstr "Messaggio in arrivo da Blackbird…"
 
 msgid "TXT_FINDHELP"
 msgstr "Trova aiuto"
@@ -2599,13 +2493,11 @@ msgstr "Trova aiuto"
 msgid "TXT_TRADE"
 msgstr "per %u"
 
-#, fuzzy
 msgid "GOTCHEXARMOR"
-msgstr "Raccolta un'Armatura Chex(R)."
+msgstr "Raccolta un'Armatura Chex®."
 
-#, fuzzy
 msgid "GOTSUPERCHEXARMOR"
-msgstr "Raccolta la Super Armatura Chex(R)!"
+msgstr "Raccolta la Super Armatura Chex®!"
 
 msgid "GOTWATER"
 msgstr "Raccolto un bicchiere d'acqua."
@@ -2779,7 +2671,6 @@ msgstr "E1M4: Arboreto"
 msgid "CHUSTR_E1M5"
 msgstr "E1M5: Caverne di Bazoik"
 
-#, fuzzy
 msgid "CE1TEXT"
 msgstr ""
 "Missione compiuta.\n"
@@ -2791,7 +2682,7 @@ msgstr ""
 "\n"
 "\n"
 "\n"
-"Premi il tasto 'esc' per continuare..."
+"Premi il tasto 'esc' per continuare…"
 
 msgid "CE2TEXT"
 msgstr "Ce l'hai fatta!"
@@ -2802,6 +2693,7 @@ msgstr "Meraviglioso!"
 msgid "CE4TEXT"
 msgstr "Fantastico"
 
+#, fuzzy
 msgid "CLOADNET"
 msgstr ""
 "Non puoi caricare una partita durante una netquest!\n"
@@ -2811,7 +2703,7 @@ msgstr ""
 msgctxt "chex"
 msgid "QSPROMPT"
 msgstr ""
-"Sovrascrivere il salvataggio\n"
+"Salvataggio rapido sulla missione denominata\n"
 "\n"
 "'%s'?\n"
 "\n"
@@ -2847,10 +2739,9 @@ msgstr ""
 "\n"
 "Premi Y oppure N."
 
-#, fuzzy
 msgid "CSWSTRING"
 msgstr ""
-"Questo è Chex(R) Quest. cerca\n"
+"Questo è Chex® Quest. cerca\n"
 "\n"
 "i futuri livelli su www.chexquest.com\n"
 "\n"
@@ -2871,14 +2762,6 @@ msgstr ""
 "Premi Y oppure N."
 
 msgctxt "chex"
-msgid "STSTR_DQDON"
-msgstr "Modalità invincibile attivata"
-
-msgctxt "chex"
-msgid "STSTR_DQDOFF"
-msgstr "Modalità invincibile disattivata"
-
-msgctxt "chex"
 msgid "STSTR_FAADDED"
 msgstr "Zorch aggiunto"
 
@@ -2886,10 +2769,9 @@ msgctxt "chex"
 msgid "STSTR_KFAADDED"
 msgstr "Super Zorch aggiunto"
 
-#, fuzzy
 msgctxt "chex"
 msgid "STSTR_CHOPPERS"
-msgstr "... Mangia I Chex(R)!"
+msgstr "…Mangia I Chex®!"
 
 msgctxt "chex"
 msgid "AMMO_CLIP"
@@ -2930,7 +2812,7 @@ msgid "SKILL_BABY"
 msgstr "Troppo giovane per morire."
 
 msgid "SKILL_EASY"
-msgstr "Ehi, non troppo duro!"
+msgstr "Ehi, non troppo duro."
 
 msgid "SKILL_NORMAL"
 msgstr "Fammi molto male."
@@ -2941,8 +2823,9 @@ msgstr "Ultra-violenza."
 msgid "SKILL_NIGHTMARE"
 msgstr "Incubo!"
 
+#, fuzzy
 msgid "CSKILL_BABY"
-msgstr "Facile no?"
+msgstr "Fai con calma"
 
 msgid "CSKILL_EASY"
 msgstr "Non così appiccicoso"
@@ -3301,19 +3184,19 @@ msgid "CMPTMNU_NODOORLIGHT"
 msgstr "Disabilitato l'effetto Boom della luce della porta"
 
 msgid "CMPTMNU_LIGHT"
-msgstr "Trova le luci vicine come in DOOM"
+msgstr "Trova le luci vicine come in Doom"
 
 msgid "CMPTMNU_SHORTTEX"
-msgstr "Trova le texture più piccole come in DOOM"
+msgstr "Trova le texture più piccole come in Doom"
 
 msgid "CMPTMNU_STAIRS"
 msgstr "Usa la struttura a scalinate più buggata"
 
 msgid "CMPTMNU_FLOORMOVE"
-msgstr "Adotta il comportamento di DOOM per il movimento sul pavimento"
+msgstr "Adotta il comportamento di Doom per il movimento sul pavimento"
 
 msgid "CMPTMNU_POINTONLINE"
-msgstr "Usa l'algoritmo del 'punto giacente sulla linea' di DOOM"
+msgstr "Usa l'algoritmo del 'punto giacente sulla linea' di Doom"
 
 msgid "CMPTMNU_MULTIEXIT"
 msgstr "L'uscita del livello può attivarsi più di una volta"
@@ -3325,7 +3208,7 @@ msgid "CMPTMNU_NOPASSOVER"
 msgstr "Gli attori sono infinitamente alti"
 
 msgid "CMPTMNU_BOOMSCROLL"
-msgstr "Le barre di scorrimento BOOM sono additivi"
+msgstr "Le barre di scorrimento Boom sono additivi"
 
 msgid "CMPTMNU_BADANGLES"
 msgstr "Non si può viaggiare esattamente nelle direzioni cardinali"
@@ -3340,10 +3223,10 @@ msgid "CMPTMNU_TRACE"
 msgstr "Settori autoreferenziati non bloccano i colpi"
 
 msgid "CMPTMNU_HITSCAN"
-msgstr "Usa il codice DOOM per il controllo sugli hitscan"
+msgstr "Usa il codice Doom per il controllo sugli hitscan"
 
 msgid "CMPTMNU_MISSILECLIP"
-msgstr "Usa le altezze di DOOM per il clipping del razzo"
+msgstr "Usa le altezze di Doom per il clipping del razzo"
 
 msgid "CMPTMNU_RENDERINGBEHAVIOR"
 msgstr "Comportamento della grafica"
@@ -3360,6 +3243,7 @@ msgstr "Ordinamento sprite invertito"
 msgid "CMPTMNU_SOUNDBEHAVIOR"
 msgstr "Comportamento suono"
 
+#, fuzzy
 msgid "CMPTMNU_SOUNDSLOTS"
 msgstr "Blocca il suono per il trucco del BFG silenzioso"
 
@@ -3371,9 +3255,6 @@ msgstr "I pavimenti istantanei in movimento non sono silenziosi"
 
 msgid "CMPTMNU_SECTORSOUNDS"
 msgstr "I suoni usano il centro dei settori come punto di sorgente"
-
-msgid "CMPTMNU_SOUNDCUTOFF"
-msgstr "I suoni si fermano quando gli attori svaniscono"
 
 msgid "CMPTMNU_SOUNDTARGET"
 msgstr "Targeting dei suoni in base all'algoritmo originale"
@@ -3394,7 +3275,7 @@ msgid "CMPTMNU_EXPLODE1"
 msgstr "Nessuna spinta verticale dalle esplosioni"
 
 msgid "CMPTMNU_EXPLODE2"
-msgstr "Usa l'originale comportamento dell'esplosione di DOOM"
+msgstr "Usa l'originale comportamento dell'esplosione di Doom"
 
 msgid "PLYRMNU_RED"
 msgstr "Rosso"
@@ -3640,7 +3521,7 @@ msgid "AUTOMAPMNU_TEXTURED"
 msgstr "Abilita la mostra texture"
 
 msgid "AUTOMAPMNU_SHOWITEMS"
-msgstr "Mostra il conteggio degli oggetti"
+msgstr "Mostra i conteggi degli oggetti"
 
 msgid "AUTOMAPMNU_SHOWMONSTERS"
 msgstr "Mostra il conteggio dei mostri"
@@ -3846,9 +3727,6 @@ msgstr "Usa l'effetto di fuzz"
 msgid "DSPLYMNU_OLDTRANS"
 msgstr "Trasparenza classica"
 
-msgid "DSPLYMNU_TRANSSOUL"
-msgstr "Trasparenza anima errante"
-
 msgid "DSPLYMNU_FAKECONTRAST"
 msgstr "Usa il falso contrasto"
 
@@ -4002,9 +3880,6 @@ msgstr "Opzioni network"
 msgid "NETMNU_LOCALOPTIONS"
 msgstr "Opzioni locali"
 
-msgid "NETMNU_MOVEPREDICTION"
-msgstr "Predizione movimenti"
-
 msgid "NETMNU_LINESPECIALPREDICTION"
 msgstr "Predizione azioni di linea"
 
@@ -4019,15 +3894,6 @@ msgstr "Opzioni ospitante"
 
 msgid "NETMNU_EXTRATICS"
 msgstr "Tics extra"
-
-msgid "NETMNU_TICBALANCE"
-msgstr "Bilanciamento latenza"
-
-msgid "OPTVAL_ORIGINAL"
-msgstr "Originale"
-
-msgid "OPTVAL_OPTIMIZED"
-msgstr "Ottimizzato"
 
 msgid "OPTVAL_CLASSIC"
 msgstr "Classico (più veloce)"
@@ -4085,25 +3951,16 @@ msgid "OPTVAL_BOTH"
 msgstr "Entrambi"
 
 msgid "OPTVAL_ZDOOM"
-msgstr ""
+msgstr "ZDoom"
 
 msgid "OPTVAL_STRIFE"
-msgstr ""
+msgstr "Strife"
 
 msgid "OPTVAL_PLAYER"
 msgstr "Giocatore"
 
 msgid "OPTVAL_MAP"
 msgstr "Mappa"
-
-msgid "OPTVAL_SCALETO640X400"
-msgstr "Scala a 640x400"
-
-msgid "OPTVAL_PIXELDOUBLE"
-msgstr "Pixel doppi"
-
-msgid "OPTVAL_PIXELQUADRUPLE"
-msgstr "Pixel quadrupli"
 
 msgid "OPTVAL_CURRENTWEAPON"
 msgstr "Arma corrente"
@@ -4160,7 +4017,7 @@ msgid "OPTVAL_ONLYLASTONE"
 msgstr "Solo l'ultimo"
 
 msgid "OPTVAL_TRADITIONALDOOM"
-msgstr "DOOM tradizionale"
+msgstr "Doom tradizionale"
 
 msgid "OPTVAL_TRADITIONALSTRIFE"
 msgstr "Strife tradizionale"
@@ -4198,15 +4055,6 @@ msgstr "Solo i colori definiti dalla mappa"
 msgid "OPTVAL_NODOORS"
 msgstr "Tutti eccetto le porte"
 
-msgid "OPTVAL_DOUBLE"
-msgstr "Doppio"
-
-msgid "OPTVAL_TRIPLE"
-msgstr "Triplo"
-
-msgid "OPTVAL_QUADRUPLE"
-msgstr "Quadruplo"
-
 msgid "OPTVAL_ITEMPICKUP"
 msgstr "Raccolta oggetto"
 
@@ -4223,40 +4071,37 @@ msgid "OPTVAL_ONLYMONSTERS"
 msgstr "Solo i mostri"
 
 msgid "OPTVAL_HEXEN"
-msgstr ""
+msgstr "Hexen"
 
 msgid "OPTVAL_OLD"
 msgstr "Vecchio"
 
 msgid "OPTVAL_DOOM"
-msgstr ""
+msgstr "Doom"
 
 msgid "OPTVAL_DOOMSTRICT"
 msgstr "Doom (rigoroso)"
 
 msgid "OPTVAL_BOOM"
-msgstr ""
+msgstr "Boom"
 
 msgid "OPTVAL_BOOMSTRICT"
 msgstr "Boom (rigoroso)"
 
 msgid "OPTVAL_MBF"
-msgstr ""
+msgstr "MBF"
 
 msgid "OPTVAL_MBFSTRICT"
 msgstr "MBF (rigoroso)"
 
 msgid "OPTVAL_MBF21"
-msgstr ""
+msgstr "MBF21"
 
 msgid "OPTVAL_MBF21STRICT"
 msgstr "MBF21 (rigoroso)"
 
 msgid "OPTVAL_ZDOOM2063"
 msgstr ""
-
-msgid "OPTVAL_ALLUNACKNOWLEDGED"
-msgstr "Tutti non riconosciuti"
 
 msgid "OPTVAL_ERRORS"
 msgstr "Errori"
@@ -4274,16 +4119,10 @@ msgid "OPTVAL_HWPOLY"
 msgstr "Accelerazione Hardware"
 
 msgid "OPTVAL_SWDOOM"
-msgstr "Rendering DOOM software"
+msgstr "Rendering Doom software"
 
 msgid "OPTVAL_SWDOOMTC"
 msgstr "Rendering software a pieni colori"
-
-msgid "OPTVAL_DEDICATED"
-msgstr "Prestazioni massime"
-
-msgid "OPTVAL_INTEGRATED"
-msgstr "Risparmio energetico"
 
 msgid "OPTVAL_VANILLA"
 msgstr ""
@@ -4293,12 +4132,6 @@ msgstr "ZDoom (forzato)"
 
 msgid "OPTVAL_VTFVANILLA"
 msgstr "Vanilla (forzato)"
-
-msgid "OPTVAL_VTAZDOOM"
-msgstr "Automatico (ZDoom preferito)"
-
-msgid "OPTVAL_VTAVANILLA"
-msgstr "Automatico (Vanilla preferito)"
 
 msgid "OPTVAL_SMALL"
 msgstr "Piccolo"
@@ -4388,21 +4221,15 @@ msgid "C_TEAL"
 msgstr "\\czverde acqua"
 
 msgid "OPTSTR_HERETIC"
-msgstr ""
+msgstr "Heretic"
 
 msgid "OPTSTR_CHEX"
-msgstr ""
-
-msgid "OPTSTR_NOSOUND"
-msgstr "Nessun suono"
+msgstr "Chex®"
 
 msgid "OPTSTR_NOINTERPOLATION"
 msgstr "No interpolazione"
 
 msgid "OPTSTR_SPLINE"
-msgstr ""
-
-msgid "OPTSTR_OPENAL"
 msgstr ""
 
 msgid "DSPLYMNU_GLOPT"
@@ -4412,16 +4239,10 @@ msgid "DSPLYMNU_SWOPT"
 msgstr "Rendering Software"
 
 msgid "GLMNU_TITLE"
-msgstr "Opzioni OpenGL"
+msgstr "Opzioni Rendering Hardware"
 
 msgid "GLMNU_DYNLIGHT"
 msgstr "Opzioni Luci Dinamiche"
-
-msgid "GLMNU_PREFS"
-msgstr "Preferenze"
-
-msgid "GLTEXMNU_TRIMSPREDGE"
-msgstr "Taglia gli spigoli agli sprite"
 
 msgid "GLTEXMNU_SORTDRAWLIST"
 msgstr "Ordina la lista draw per texture"
@@ -4430,10 +4251,7 @@ msgid "GLLIGHTMNU_TITLE"
 msgstr "Luci Dinamiche"
 
 msgid "GLLIGHTMNU_LIGHTSENABLED"
-msgstr "Luci Dinamiche (Hardware)"
-
-msgid "GLLIGHTMNU_LIGHTDEFS"
-msgstr "Abilita le definizioni GLDEFS"
+msgstr "Luci Dinamiche"
 
 msgid "GLLIGHTMNU_LIGHTSPRITES"
 msgstr "Le luci influiscono sugli sprite"
@@ -4475,7 +4293,7 @@ msgid "GLPREFMNU_SPRBILLBOARD"
 msgstr ""
 
 msgid "GLPREFMNU_SPRBILLFACECAMERA"
-msgstr "Gli sprite sono rivolti alla telecamera."
+msgstr "Gli sprite sono rivolti alla telecamera"
 
 msgid "GLPREFMNU_PARTICLESTYLE"
 msgstr "Stile particelle"
@@ -4528,9 +4346,6 @@ msgstr ""
 
 msgid "OPTVAL_SOFTWARE"
 msgstr ""
-
-msgid "OPTVAL_OPTIMAL"
-msgstr "Ottimale"
 
 msgid "OPTVAL_YAXIS"
 msgstr "Asse Y"
@@ -4607,9 +4422,6 @@ msgstr "Opzioni TrueColor"
 msgid "TCMNU_TITLE"
 msgstr "Opzioni TrueColor"
 
-msgid "TCMNU_TRUECOLOR"
-msgstr "Output true color"
-
 msgid "TCMNU_MINFILTER"
 msgstr "Filtro lineare per la riduzione"
 
@@ -4618,9 +4430,6 @@ msgstr "Filtro lineare per l'aumento"
 
 msgid "TCMNU_MIPMAP"
 msgstr "Usa le texture mipmapped"
-
-msgid "TCMNU_DYNLIGHTS"
-msgstr "Luci Dinamiche (Software)"
 
 msgid "AUTOMAPMNU_SHOWKEYS_ALWAYS"
 msgstr "Mostra sempre le chiavi"
@@ -4633,7 +4442,7 @@ msgid "TXT_JOINED_TEAM"
 msgstr "%s entra nel team %t"
 
 msgid "TXT_LONER"
-msgstr "%s è da solo"
+msgstr "%s è da solo."
 
 msgid "TXT_LEFTWITHFRAGS"
 msgstr "%s ha lasciato il gioco con %d frag"
@@ -4656,22 +4465,18 @@ msgstr "Il salvataggio '%s' proviene da una versione incompatibile."
 msgid "TXT_OTHERENGINESG"
 msgstr "Il salvataggio '%s' proviene da un altro motore basato su ZDoom:"
 
-#, fuzzy
 msgid "TXT_TOOOLDSG"
 msgstr ""
 "Il salvataggio '%s' proviene da una versione precedente: %d (%e è la più "
-"vecchia supportata)"
+"vecchia supportata)."
 
 # Shouldn’t this say “%e is the newest supported”?
-# 
 # — Undead
-# 
 # Ask Randi: The text is old. I won't change it.
-#, fuzzy
 msgid "TXT_TOONEWSG"
 msgstr ""
 "Il salvataggio '%s' proviene da una versione recente: %d (%e è la più "
-"recente supportata)"
+"recente supportata)."
 
 msgid "TXT_NOMAPSG"
 msgstr "Il salvataggio '%s' non contiene la mappa corrente."
@@ -4716,9 +4521,6 @@ msgstr "Mirino"
 msgid "MSGMNU_SUBTITLES"
 msgstr "Sottotitoli"
 
-msgid "GLPREFMNU_PALTONENOGREY"
-msgstr "Prevenire le ombre grigie"
-
 msgid "HUDMNU_FONTOPTIONS"
 msgstr "Opzioni per il tipo di carattere"
 
@@ -4737,7 +4539,6 @@ msgstr "Uscita rapida"
 msgid "DSPLYMNU_CUSTOMINVERTMAP"
 msgstr "Mappa inversa personalizzata"
 
-#, fuzzy
 msgid "DSPLYMNU_CUSTOMINVERTC1"
 msgstr "Colore inverso personalizzato scuro"
 
@@ -4764,11 +4565,6 @@ msgstr "Fattore di scala"
 msgid "SCALEMNU_RATIO"
 msgstr "Proporzioni"
 
-# as in "Build engine". This should not be translated unless there is a
-# translated name for the engine
-msgid "OPTVAL_BUILD"
-msgstr ""
-
 # sv_alwaystally
 msgid "MISCMNU_ALWAYSTALLY"
 msgstr "Mostra i punteggi alla fine del livello"
@@ -4792,6 +4588,7 @@ msgstr "ZDoom Classico"
 msgid "OPTVAL_MODERN"
 msgstr "Moderno (WASD)"
 
+#, fuzzy
 msgid "OPTVAL_MODERNLEFT"
 msgstr "Moderno (tastierino numerico)"
 
@@ -4915,14 +4712,12 @@ msgid "GMPLYMNU_NOLOCALDROP"
 msgstr "Disabilita il ritiro degli oggetti caduti dal lato client"
 
 # Disables autoloading save on death
-#, fuzzy
 msgid "MISCMNU_RESTARTONDEATH"
-msgstr "Riavvio del livello in caso di morte"
+msgstr "Riavvio con pistola in caso di morte"
 
 # Resets inventory on every map
-#, fuzzy
 msgid "GMPLYMNU_PISTOLSTART"
-msgstr "Avvio pistola"
+msgstr "Avvio con pistola su ogni mappa"
 
 msgid "CMPTMNU_VOODOOZOMBIES"
 msgstr ""
@@ -5060,7 +4855,7 @@ msgid "NETMNU_DISABLEPAUSE"
 msgstr ""
 
 msgid "OPTVAL_HOSTONLY"
-msgstr ""
+msgstr "Solo per Host"
 
 # Type of vote system to use to bypass intermissions when playing online.
 msgid "NETMNU_READYTYPE"
@@ -5083,9 +4878,6 @@ msgstr ""
 # Forces a cool down between chat messages for all players when playing
 # online.
 msgid "NETMNU_CHATSLOMO"
-msgstr ""
-
-msgid "JOYMNU_HAPTRIGGERS"
 msgstr ""
 
 msgid "OPTMNU_HAPTICS"
@@ -5124,22 +4916,22 @@ msgid "PAUSE_STRING"
 msgstr "Pausa"
 
 msgid "TAG_BACKPACK"
-msgstr ""
+msgstr "Zaino"
 
 msgid "TAG_ARMORBONUS"
 msgstr ""
 
 msgid "TAG_GREENARMOR"
-msgstr ""
+msgstr "Armatura della sicurezza"
 
 msgid "TAG_BLUEARMOR"
-msgstr ""
+msgstr "Armatura della battaglia"
 
 msgid "TAG_INVULSPHERE"
 msgstr ""
 
 msgid "TAG_SOULSPHERE"
-msgstr ""
+msgstr "Sfera dell'anima"
 
 msgid "TAG_MEGAPSHERE"
 msgstr ""
@@ -5265,3 +5057,114 @@ msgstr "Saturazione"
 
 msgid "OPTMNU_ACCESSIBILITY"
 msgstr "Opzioni Accessibilità"
+
+#, fuzzy
+msgid "OPTVAL_SMOOTH"
+msgstr "Liscio"
+
+#, fuzzy
+msgid "TAG_MAULER"
+msgstr "Pestatore"
+
+#, fuzzy
+msgid "TAG_GLAUNCHER"
+msgstr "Lanciagranate"
+
+msgid "HUDMNU_CROSSHAIRCOLORS"
+msgstr "Colore dell mirino dinamico"
+
+msgid "HUDMNU_CROSSHAIRCOLORMAX"
+msgstr "Colore dell mirino a salute massimi"
+
+msgid "HUDMNU_CROSSHAIRCOLORFULL"
+msgstr "Colore dell mirino a salute piena"
+
+msgid "HUDMNU_CROSSHAIRYOFFSET"
+msgstr "Posizione verticale per mirino"
+
+msgid "OPTVAL_ROCKETEXP_STYLE_TRANS"
+msgstr "Trasparente"
+
+msgid "OPTVAL_ROCKETEXP_STYLE_ADD"
+msgstr "Additivo"
+
+#, fuzzy
+msgid "OPTVAL_VTAVANILLA"
+msgstr "Automatico (Vanilla preferito)"
+
+#, fuzzy
+msgid "OPTVAL_VTAZDOOM"
+msgstr "Automatico (ZDoom preferito)"
+
+msgid "STSTR_DQD{ON|OFF}"
+msgstr "Modalità Invincibilità: {ATTIVA|SPENTA}"
+
+msgid "STSTR_DQD2{ON|OFF}"
+msgstr "Modalità Invincibilità Ultima: {ATTIVA|SPENTA}"
+
+msgid "STSTR_NC{ON|OFF}"
+msgstr "No Clipping: {ATTIVO|SPENTO}"
+
+msgid "STSTR_NC2{ON|OFF}"
+msgstr "3D No Clipping: {ATTIVO|SPENTO}"
+
+msgid "TXT_BUDDHA{ON|OFF}"
+msgstr "Modalità Buddha: {ATTIVA|SPENTA}"
+
+msgid "TXT_BUDDHA2{ON|OFF}"
+msgstr "Modalità Ultimo Buddha: {ATTIVA|SPENTA}"
+
+msgid "TXT_CHEATPOWER{ON|OFF}"
+msgstr "Potere: {ATTIVO|SPENTO}"
+
+msgid "TXT_CHEATSOUND{ON|OFF}"
+msgstr "Debug del suono: {ATTIVO|SPENTO}"
+
+msgid "TXT_CHEATTICKER{ON|OFF}"
+msgstr "Ticker: {ATTIVO|SPENTO}"
+
+msgid "TXT_FREEZE{ON|OFF}"
+msgstr "Modalità arresto del tempo: {ATTIVA|SPENTA}"
+
+msgid "TXT_LEADBOOTS{ON|OFF}"
+msgstr "Stivali di Piombo: {ATTIVI|SPENTI}"
+
+msgid "TXT_NOTARGET_{ON|OFF}"
+msgstr "Modalità Mostri ciechi e sordi: {ATTIVA|SPENTA}"
+
+msgid "TXT_CHASECAM_{ON|OFF}"
+msgstr "Modalità camera da inseguimento: {ATTIVA|SPENTA}"
+
+msgid "AMSTR_FOLLOW{ON|OFF}"
+msgstr "Modalità inseguimento: {ATTIVA|SPENTA}"
+
+msgid "AMSTR_GRID{ON|OFF}"
+msgstr "Griglia: {ATTIVA|SPENTA}"
+
+msgid "AMSTR_TEX{ON|OFF}"
+msgstr "Modalità Texture: {ATTIVA|SPENTA}"
+
+msgctxt "chex"
+msgid "STSTR_DQD{ON|OFF}"
+msgstr "Modalità invincibile: {ATTIVA|SPENTA}"
+
+msgid "MSG{ON|OFF}"
+msgstr "Messaggi: {ATTIVI|SPENTI}"
+
+msgid "OPTVAL_MONSTERS"
+msgstr "Monstri"
+
+msgid "AUTOMAPMNU_SHOWSEENDECORATIONS"
+msgstr "Mostra decorazioni"
+
+msgid "AUTOMAPMNU_SHOWSEENFRIENDLIES"
+msgstr "Mostra amichevole"
+
+msgid "AUTOMAPMNU_SHOWSEENCORPSES"
+msgstr "Mostra cadavere"
+
+msgid "AUTOMAPMNU_SHOWSEENMONSTERS"
+msgstr "Mostra i monstri"
+
+msgid "AUTOMAPMNU_SHOWSEENITEMS"
+msgstr "Mostra oggetti"

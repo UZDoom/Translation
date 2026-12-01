@@ -2,17 +2,15 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: 1.0\n"
-"PO-Revision-Date: 2026-02-17 23:10+0000\n"
-"Last-Translator: Marcus Minhorst <marcus.minhorst@gmail.com>\n"
-"Language-Team: Japanese <https://hosted.weblate.org/projects/uzdoom/zdoom-"
-"engine-strings/ja/>\n"
+"PO-Revision-Date: 2026-09-06 20:51+0000\n"
+"Last-Translator: Tim Richter <jank21976@gmail.com>\n"
+"Language-Team: Japanese <https://hosted.weblate.org/projects/uzdoom/zdoom-engine-strings/ja/>\n"
 "Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.16.1-dev\n"
-"X-HeaderCode: jp\n"
+"X-Generator: Weblate 2026.9.1.dev0\n"
 
 #, fuzzy
 msgid "PRESSKEY"
@@ -22,7 +20,7 @@ msgid "SECRETMESSAGE"
 msgstr "シークレットを解き明かした!"
 
 msgid "D_DEVSTR"
-msgstr "このモードは使わないでおけ。"
+msgstr "無駄なモード: オン"
 
 msgid "QUITMSG"
 msgstr ""
@@ -61,15 +59,16 @@ msgstr ""
 "本気か? このスキルは\n"
 "マトモな状態ではないぞ。\n"
 "\n"
-"Y か N で答えろ。"
+"YかNで答えろ。"
 
+#, fuzzy
 msgid "SWSTRING"
 msgstr ""
 "これは体験版だ。\n"
 "\n"
 "わかったら本体を買え。\n"
 "\n"
-"キーを押せば戻るぞ。"
+"何かキーを押せ。"
 
 msgid "NETEND"
 msgstr ""
@@ -81,7 +80,7 @@ msgid "ENDGAME"
 msgstr ""
 "本当にゲームを中断するのか?\n"
 "\n"
-"Y か N で答えろ。"
+"YかNで答えろ。"
 
 msgid "RAVENQUITMSG"
 msgstr "本当に終了するのか?"
@@ -98,6 +97,7 @@ msgstr ""
 "離れないでくれ!\n"
 "まだ獲物が残っているんだ!"
 
+#, fuzzy
 msgid "QUITMSG2"
 msgstr ""
 "まだ物足りないだろう?\n"
@@ -113,6 +113,7 @@ msgstr ""
 "貴方はこちらよりも\n"
 "デスクトップの方が好みらしいな?"
 
+#, fuzzy
 msgid "QUITMSG5"
 msgstr ""
 "待ってくれ!まだあそこの角に\n"
@@ -155,6 +156,7 @@ msgstr ""
 "おいおい待てよ、今やめたら\n"
 "殺したデーモンの数を数えられないぞ!"
 
+#, fuzzy
 msgid "QUITMSG13"
 msgstr ""
 "帰ればいいさ、君が戻ってきたときには、\n"
@@ -175,6 +177,7 @@ msgstr ""
 "大虐殺は寸止めされた…\n"
 "何という意地悪なやつだ!"
 
+#, fuzzy
 msgid "QUITMSG17"
 msgstr ""
 "それでもお前を信じている\n"
@@ -204,6 +207,7 @@ msgstr ""
 "まだやめないでくれ、にげだした\n"
 "フレモイドたちが のこっているんだから!"
 
+#, fuzzy
 msgid "QUITMSG24"
 msgstr ""
 "あきらめてはダメだ、フレモイドたちの\n"
@@ -214,7 +218,6 @@ msgstr ""
 "まだかえらないでくれ。われわれには\n"
 "きみのたすけが ひつようだ!"
 
-#, fuzzy
 msgid "QUITMSG26"
 msgstr ""
 "チェックス®パーティミックスを\n"
@@ -286,35 +289,11 @@ msgstr "music変更"
 msgid "STSTR_NOMUS"
 msgstr "その変更は不可能だ"
 
-msgid "STSTR_DQDON"
-msgstr "無敵モード: オン"
-
-msgid "STSTR_DQDOFF"
-msgstr "無敵モード: オフ"
-
-msgid "STSTR_DQD2ON"
-msgstr "究極無敵モード: オン"
-
-msgid "STSTR_DQD2OFF"
-msgstr "究極無敵モード: オフ"
-
 msgid "STSTR_KFAADDED"
 msgstr "とても満足する武器弾薬を受け取った"
 
 msgid "STSTR_FAADDED"
 msgstr "武器弾薬(鍵なし)を受け取った"
-
-msgid "STSTR_NCON"
-msgstr "壁抜けモード: オン"
-
-msgid "STSTR_NCOFF"
-msgstr "壁抜けモード: オフ"
-
-msgid "STSTR_NC2ON"
-msgstr "壁抜けモード2: オン"
-
-msgid "STSTR_NC2OFF"
-msgstr "壁抜けモード2: オフ"
 
 # “inVuln”: Invulnerability sphere
 # “Str”: Berserk
@@ -336,50 +315,18 @@ msgstr "… わるかぁねえぞ --gm"
 msgid "STSTR_CLEV"
 msgstr "場所を変更…"
 
-msgid "TXT_BUDDHAON"
-msgstr "ブッダモード: オン"
-
-msgid "TXT_BUDDHAOFF"
-msgstr "ブッダモード: オフ"
-
-msgid "TXT_BUDDHA2ON"
-msgstr "究極ブッダモード: オン"
-
-msgid "TXT_BUDDHA2OFF"
-msgstr "究極ブッダモード: オフ"
-
-msgid "TXT_CHEATPOWERON"
-msgstr "パワー オン"
-
-msgid "TXT_CHEATPOWEROFF"
-msgstr "パワー オフ"
-
 msgid "TXT_CHEATHEALTH"
 msgstr "ヘルス全回復"
 
 msgid "TXT_CHEATKEYS"
 msgstr "キー全部"
 
-#, fuzzy
-msgid "TXT_CHEATSOUNDON"
-msgstr "サウンドデバッグ オン"
-
-#, fuzzy
-msgid "TXT_CHEATSOUNDOFF"
-msgstr "サウンドデバッグ オフ"
-
 msgid "TXT_CHEATIDDQD"
 msgstr "その名を唱えたな? 褒美に死をやろう!"
 
+#, fuzzy
 msgid "TXT_CHEATIDKFA"
 msgstr "不届き者め、貴様が偉業を成すはずがない"
-
-msgid "TXT_CHEATTICKERON"
-msgstr "ティッカー オン"
-
-#, fuzzy
-msgid "TXT_CHEATTICKEROFF"
-msgstr "ティッカー オフ"
 
 msgid "TXT_CHEATARTIFACTS3"
 msgstr "それを渡そう"
@@ -390,13 +337,6 @@ msgstr "ミダス王の様だな、ベイビー"
 msgid "TXT_GOTSTUFF"
 msgstr "スタッフを手に入れた!"
 
-msgid "TXT_FREEZEON"
-msgstr "フリーズモード オン"
-
-#, fuzzy
-msgid "TXT_FREEZEOFF"
-msgstr "フリーズモード オフ"
-
 msgid "TXT_STRANGE"
 msgstr "これは奇妙な感じだな…"
 
@@ -406,36 +346,17 @@ msgstr "これはかなり奇妙だ。"
 msgid "TXT_NOTSTRANGE"
 msgstr "自分自身の様に感じている。"
 
-msgid "TXT_LEADBOOTSON"
-msgstr "足枷 オン"
-
-#, fuzzy
-msgid "TXT_LEADBOOTSOFF"
-msgstr "足枷 オフ"
-
 msgid "TXT_LIGHTER"
 msgstr "体が軽くなった"
 
 msgid "TXT_GRAVITY"
 msgstr "重力に従った"
 
-msgid "TXT_NOTARGET_ON"
-msgstr "ノーターゲット オン"
-
-msgid "TXT_NOTARGET_OFF"
-msgstr "ノーターゲット オフ"
-
 msgid "TXT_ANUBIS_ON"
-msgstr "恐れおののけ!"
+msgstr "「恐れおののけ!」"
 
 msgid "TXT_ANUBIS_OFF"
 msgstr "オーガアーマーはもう嫌"
-
-msgid "TXT_CHASECAM_ON"
-msgstr "チェイスカメラ オン"
-
-msgid "TXT_CHASECAM_OFF"
-msgstr "チェイスカメラ オフ"
 
 msgid "TXT_BADDIE_KILLED"
 msgstr "1 体 殺した"
@@ -458,27 +379,8 @@ msgstr "全アーティファクト!"
 msgid "TXT_WHAT_KILL"
 msgstr "ゲーム外で何を殺す気だ?"
 
-#, fuzzy
 msgid "TXT_NOT_FROZEN"
-msgstr "凍ったプレイヤーのプロパティを無効化"
-
-msgid "AMSTR_FOLLOWOFF"
-msgstr "追従モード: オフ"
-
-msgid "AMSTR_FOLLOWON"
-msgstr "追従モード: オン"
-
-msgid "AMSTR_GRIDON"
-msgstr "グリッド: オン"
-
-msgid "AMSTR_GRIDOFF"
-msgstr "グリッド: オフ"
-
-msgid "AMSTR_TEXON"
-msgstr "テクスチャーモード: オン"
-
-msgid "AMSTR_TEXOFF"
-msgstr "テクスチャーモード: オフ"
+msgstr "凍ったプレイヤーのプロパティ: オフ"
 
 msgid "AMSTR_MARKEDSPOT"
 msgstr "目標をマークした"
@@ -496,7 +398,7 @@ msgid "SPREEKILLSELF"
 msgstr "%o は自滅するまでなかなか良かったぞ!"
 
 msgid "SPREEOVER"
-msgstr "%k が %o の快進撃を断ち切った!"
+msgstr "%k が %o の快進撃を断ち切った"
 
 msgid "SPREE5"
 msgstr "%k が連続キル!"
@@ -1933,7 +1835,6 @@ msgstr "デグニン鉱石 取得。"
 msgid "TXT_SCANNER"
 msgstr "スキャナー 入手。"
 
-#, fuzzy
 msgid "TXT_NEEDMAP"
 msgstr "マップが無ければ スキャナーは機能しない!"
 
@@ -2171,7 +2072,7 @@ msgstr "マウラー"
 msgid "TAG_GLAUNCHER1"
 msgstr "グレネードランチャー"
 
-# White phosphorous grenade launcher 
+# White phosphorous grenade launcher
 msgid "TAG_GLAUNCHER2"
 msgstr "グレネードランチャー"
 
@@ -2592,12 +2493,11 @@ msgstr "助けを探せ"
 msgid "TXT_TRADE"
 msgstr "%u ゴールド"
 
-#, fuzzy
 msgid "GOTCHEXARMOR"
-msgstr "チェックス(R)アーマー をてにいれた。"
+msgstr "チェックス®アーマー をてにいれた。"
 
 msgid "GOTSUPERCHEXARMOR"
-msgstr "スーパーチェックス(R)アーマー をてにいれた!"
+msgstr "スーパーチェックス®アーマー をてにいれた!"
 
 msgid "GOTWATER"
 msgstr "コップいっぱいの みずをひろった。"
@@ -2791,13 +2691,14 @@ msgid "CE3TEXT"
 msgstr "ワンダフル!"
 
 msgid "CE4TEXT"
-msgstr "すばらしい!"
+msgstr "すばらしい"
 
+#, fuzzy
 msgid "CLOADNET"
 msgstr ""
 "オンラインモードでは セーブデータをロードできません\n"
 "\n"
-"なにか キーを おしてください。"
+"何かキーを押せ。"
 
 msgctxt "chex"
 msgid "QSPROMPT"
@@ -2806,14 +2707,14 @@ msgstr ""
 "\n"
 "\"%s\"\n"
 "\n"
-"Yes か No できめてください。"
+"YかNで答えろ。"
 
 msgctxt "chex"
 msgid "QLOADNET"
 msgstr ""
 "オンラインモードでは セーブデータをロードできません\n"
 "\n"
-"なにか キーを おしてください。"
+"何かキーを押せ。"
 
 msgctxt "chex"
 msgid "QLPROMPT"
@@ -2822,52 +2723,43 @@ msgstr ""
 "\n"
 "\"%s\"\n"
 "\n"
-"Y か N をおしてください。"
+"YかNで答えろ。"
 
 msgid "CNEWGAME"
 msgstr ""
 "オンラインモードでは\n"
 "セーブデータをロードできません\n"
 "\n"
-"なにか キーを おしてください。"
+"何かキーを押せ。"
 
 msgid "CNIGHTMARE"
 msgstr ""
 "きをつけて、これはすごく てごわい。\n"
 "ほんとうにはじめますか?\n"
 "\n"
-"Y か N をおしてください。"
+"YかNで答えろ。"
 
-#, fuzzy
 msgid "CSWSTRING"
 msgstr ""
-"これは チェックス(R)クエスト。\n"
+"これは チェックス®クエスト。\n"
 "\n"
-"つづきは doomwiki.org/wiki/Chex_Questからさがしてね。\n"
+"つづきは www.chexquest.comからさがしてね。\n"
 "\n"
-"なにか キーを おしてください。"
+"何かキーを押せ。"
 
 msgctxt "chex"
 msgid "NETEND"
 msgstr ""
 "オンラインモードでは タイトルがめんにはもどれません\n"
 "\n"
-"なにか キーを おしてください。"
+"何かキーを押せ。"
 
 msgctxt "chex"
 msgid "ENDGAME"
 msgstr ""
 "ほんとうに いまのぼうけんを おわらせますか?\n"
 "\n"
-"Y か N をおしてください。"
-
-msgctxt "chex"
-msgid "STSTR_DQDON"
-msgstr "むてきモード オン"
-
-msgctxt "chex"
-msgid "STSTR_DQDOFF"
-msgstr "むてきモード オフ"
+"YかNで答えろ。"
 
 msgctxt "chex"
 msgid "STSTR_FAADDED"
@@ -2877,10 +2769,9 @@ msgctxt "chex"
 msgid "STSTR_KFAADDED"
 msgstr "スーパーゾーチ ついか"
 
-#, fuzzy
 msgctxt "chex"
 msgid "STSTR_CHOPPERS"
-msgstr "...Chex(R)をたべよう!"
+msgstr "…チェックス®をたべよう!"
 
 msgctxt "chex"
 msgid "AMMO_CLIP"
@@ -3351,6 +3242,7 @@ msgstr "反転スプライトの並び替え"
 msgid "CMPTMNU_SOUNDBEHAVIOR"
 msgstr "音の挙動"
 
+#, fuzzy
 msgid "CMPTMNU_SOUNDSLOTS"
 msgstr "消音BFG技の為にサウンドを重複させない"
 
@@ -3362,9 +3254,6 @@ msgstr "即時稼働するFloorsの音を鳴らさない"
 
 msgid "CMPTMNU_SECTORSOUNDS"
 msgstr "Sectorサウンドをフロア中央で鳴らす"
-
-msgid "CMPTMNU_SOUNDCUTOFF"
-msgstr "アクター消滅で音を止める"
 
 msgid "CMPTMNU_SOUNDTARGET"
 msgstr "元のサウンドターゲット処理を使用"
@@ -3837,9 +3726,6 @@ msgstr "ファズエフェクトを使用"
 msgid "DSPLYMNU_OLDTRANS"
 msgstr "旧式の透明度"
 
-msgid "DSPLYMNU_TRANSSOUL"
-msgstr "ロストソウルの透明度"
-
 msgid "DSPLYMNU_FAKECONTRAST"
 msgstr "フェイクコントラストを使用"
 
@@ -3993,9 +3879,6 @@ msgstr "ネットワーク オプション"
 msgid "NETMNU_LOCALOPTIONS"
 msgstr "ローカル オプション"
 
-msgid "NETMNU_MOVEPREDICTION"
-msgstr "移動予測"
-
 msgid "NETMNU_LINESPECIALPREDICTION"
 msgstr "line actionsを予測する"
 
@@ -4010,15 +3893,6 @@ msgstr "ホスト オプション"
 
 msgid "NETMNU_EXTRATICS"
 msgstr "予備秒数"
-
-msgid "NETMNU_TICBALANCE"
-msgstr "レイテンシーバランス"
-
-msgid "OPTVAL_ORIGINAL"
-msgstr "オリジナル"
-
-msgid "OPTVAL_OPTIMIZED"
-msgstr "最適化"
 
 msgid "OPTVAL_CLASSIC"
 msgstr "旧式(速度重視)"
@@ -4076,25 +3950,16 @@ msgid "OPTVAL_BOTH"
 msgstr "両方"
 
 msgid "OPTVAL_ZDOOM"
-msgstr ""
+msgstr "ZDoom"
 
 msgid "OPTVAL_STRIFE"
-msgstr ""
+msgstr "Strife"
 
 msgid "OPTVAL_PLAYER"
 msgstr "プレイヤー"
 
 msgid "OPTVAL_MAP"
 msgstr "マップ"
-
-msgid "OPTVAL_SCALETO640X400"
-msgstr "640x400スケール"
-
-msgid "OPTVAL_PIXELDOUBLE"
-msgstr "ピクセル2倍"
-
-msgid "OPTVAL_PIXELQUADRUPLE"
-msgstr "ピクセル4倍"
 
 msgid "OPTVAL_CURRENTWEAPON"
 msgstr "使用中の武器"
@@ -4189,15 +4054,6 @@ msgstr "指定した色のみ"
 msgid "OPTVAL_NODOORS"
 msgstr "ドア以外全て"
 
-msgid "OPTVAL_DOUBLE"
-msgstr "ダブル"
-
-msgid "OPTVAL_TRIPLE"
-msgstr "トリプル"
-
-msgid "OPTVAL_QUADRUPLE"
-msgstr "クァッド"
-
 msgid "OPTVAL_ITEMPICKUP"
 msgstr "アイテム取得"
 
@@ -4214,40 +4070,37 @@ msgid "OPTVAL_ONLYMONSTERS"
 msgstr "モンスターのみ"
 
 msgid "OPTVAL_HEXEN"
-msgstr ""
+msgstr "Hexen"
 
 msgid "OPTVAL_OLD"
 msgstr "旧式"
 
 msgid "OPTVAL_DOOM"
-msgstr ""
+msgstr "Doom"
 
 msgid "OPTVAL_DOOMSTRICT"
 msgstr "Doom(厳密)"
 
 msgid "OPTVAL_BOOM"
-msgstr ""
+msgstr "Boom"
 
 msgid "OPTVAL_BOOMSTRICT"
 msgstr "Boom(厳密)"
 
 msgid "OPTVAL_MBF"
-msgstr ""
+msgstr "MBF"
 
 msgid "OPTVAL_MBFSTRICT"
 msgstr "MBF(厳密)"
 
 msgid "OPTVAL_MBF21"
-msgstr ""
+msgstr "MBF21"
 
 msgid "OPTVAL_MBF21STRICT"
 msgstr "MBF21(厳密)"
 
 msgid "OPTVAL_ZDOOM2063"
 msgstr ""
-
-msgid "OPTVAL_ALLUNACKNOWLEDGED"
-msgstr "未確認全て"
 
 msgid "OPTVAL_ERRORS"
 msgstr "エラー"
@@ -4270,12 +4123,6 @@ msgstr "Doom ソフトウェアレンダー"
 msgid "OPTVAL_SWDOOMTC"
 msgstr "トゥルーカラー SWレンダー"
 
-msgid "OPTVAL_DEDICATED"
-msgstr "ハイパフォーマンス"
-
-msgid "OPTVAL_INTEGRATED"
-msgstr "パワーセービング"
-
 msgid "OPTVAL_VANILLA"
 msgstr "バニラ"
 
@@ -4284,12 +4131,6 @@ msgstr "ZDoom(強制)"
 
 msgid "OPTVAL_VTFVANILLA"
 msgstr "バニラ(強制)"
-
-msgid "OPTVAL_VTAZDOOM"
-msgstr "自動(ZDoom優先)"
-
-msgid "OPTVAL_VTAVANILLA"
-msgstr "自動(バニラ優先)"
 
 msgid "OPTVAL_SMALL"
 msgstr "小"
@@ -4379,22 +4220,16 @@ msgid "C_TEAL"
 msgstr "\\cz碧"
 
 msgid "OPTSTR_HERETIC"
-msgstr ""
+msgstr "Heretic"
 
 msgid "OPTSTR_CHEX"
-msgstr ""
-
-msgid "OPTSTR_NOSOUND"
-msgstr "サウンドなし"
+msgstr "チェックス®"
 
 msgid "OPTSTR_NOINTERPOLATION"
 msgstr "補間無し"
 
 msgid "OPTSTR_SPLINE"
 msgstr "スプライン"
-
-msgid "OPTSTR_OPENAL"
-msgstr ""
 
 msgid "DSPLYMNU_GLOPT"
 msgstr "ハードウェア レンダラー"
@@ -4408,23 +4243,15 @@ msgstr "ハードウェアレンダリング オプション"
 msgid "GLMNU_DYNLIGHT"
 msgstr "ダイナミックライト オプション"
 
-msgid "GLMNU_PREFS"
-msgstr "環境設定"
-
-msgid "GLTEXMNU_TRIMSPREDGE"
-msgstr "スプライトの角を取る"
-
 msgid "GLTEXMNU_SORTDRAWLIST"
 msgstr "テクスチャーから描画リストを分類"
 
 msgid "GLLIGHTMNU_TITLE"
 msgstr "ダイナミックライト"
 
+#, fuzzy
 msgid "GLLIGHTMNU_LIGHTSENABLED"
-msgstr "ダイナミックライト(OpenGL)"
-
-msgid "GLLIGHTMNU_LIGHTDEFS"
-msgstr "ライト定義 許可"
+msgstr "ダイナミックライト(ハードウェア)"
 
 msgid "GLLIGHTMNU_LIGHTSPRITES"
 msgstr "ライトがスプライトに影響"
@@ -4520,9 +4347,6 @@ msgstr ""
 msgid "OPTVAL_SOFTWARE"
 msgstr "ソフトウェア"
 
-msgid "OPTVAL_OPTIMAL"
-msgstr "最適"
-
 msgid "OPTVAL_YAXIS"
 msgstr "縦軸"
 
@@ -4598,9 +4422,6 @@ msgstr "トゥルーカラー オプション"
 msgid "TCMNU_TITLE"
 msgstr "トゥルーカラー オプション"
 
-msgid "TCMNU_TRUECOLOR"
-msgstr "トゥルーカラー出力"
-
 msgid "TCMNU_MINFILTER"
 msgstr "縮小時のリニアフィルター"
 
@@ -4609,9 +4430,6 @@ msgstr "拡大時のリニアフィルター"
 
 msgid "TCMNU_MIPMAP"
 msgstr "ミップマップテクスチャを使用"
-
-msgid "TCMNU_DYNLIGHTS"
-msgstr "ダイナミックライト (ソフトウェア)"
 
 msgid "AUTOMAPMNU_SHOWKEYS_ALWAYS"
 msgstr "常にキーを表示"
@@ -4647,18 +4465,11 @@ msgstr "%s' は互換性の無いバージョンのセーブデータだ。"
 msgid "TXT_OTHERENGINESG"
 msgstr "%s' は別のZDoom型のセーブデータだ。"
 
-#, fuzzy
 msgid "TXT_TOOOLDSG"
-msgstr "%s' はバージョンが合わないセーブデータだ: %d(%e は旧式版の物)"
+msgstr "%s' はバージョンが合わないセーブデータだ: %d(%e は旧式版の物)。"
 
-# Shouldn’t this say “%e is the newest supported”?
-# 
-# — Undead
-# 
-# Ask Randi: The text is old. I won't change it.
-#, fuzzy
 msgid "TXT_TOONEWSG"
-msgstr "%s' はバージョンが合わないセーブデータだ: %d(%e は最新版の物)"
+msgstr "%s' はバージョンが合わないセーブデータだ: %d(%e は最新版の物)。"
 
 msgid "TXT_NOMAPSG"
 msgstr "セーブデータ '%s'に現在のマップはない。"
@@ -4673,7 +4484,7 @@ msgid "TXT_SAVEPENDING"
 msgstr "セーブ中だ。"
 
 msgid "TXT_NOTSAVEABLE"
-msgstr "セーブ可能なゲームではない"
+msgstr "セーブ可能なゲームではない。"
 
 msgid "TXT_NOTINLEVEL"
 msgstr "レベル内ではない"
@@ -4703,9 +4514,6 @@ msgstr "クロスヘア"
 msgid "MSGMNU_SUBTITLES"
 msgstr "サブタイトル"
 
-msgid "GLPREFMNU_PALTONENOGREY"
-msgstr "グレイシャドウを防ぐ"
-
 msgid "HUDMNU_FONTOPTIONS"
 msgstr "フォント オプション"
 
@@ -4721,7 +4529,6 @@ msgstr "終了メッセージ無し"
 msgid "DSPLYMNU_CUSTOMINVERTMAP"
 msgstr "マップ反転色カスタム"
 
-#, fuzzy
 msgid "DSPLYMNU_CUSTOMINVERTC1"
 msgstr "反転色カスタム 暗"
 
@@ -4747,11 +4554,6 @@ msgstr "スケーリング倍率"
 msgid "SCALEMNU_RATIO"
 msgstr "アスペクト比"
 
-# as in "Build engine". This should not be translated unless there is a
-# translated name for the engine
-msgid "OPTVAL_BUILD"
-msgstr ""
-
 # sv_alwaystally
 msgid "MISCMNU_ALWAYSTALLY"
 msgstr "Exit時にタリー画面を表示"
@@ -4775,6 +4577,7 @@ msgstr "従来のZDOOM"
 msgid "OPTVAL_MODERN"
 msgstr "現代的(WASD)"
 
+#, fuzzy
 msgid "OPTVAL_MODERNLEFT"
 msgstr "現代的(Keypad)"
 
@@ -4785,7 +4588,7 @@ msgid "MISCMNU_WIPERCENT"
 msgstr "集計画面でパーセント表示"
 
 msgid "MISCMNU_CLEANSTAT"
-msgstr "集計画面で従来のZDスケール"
+msgstr "集計画面で従来のZDoomスケール"
 
 # Called "citizens" according to Doomwiki
 msgid "TAG_STRIFEZOMBIE"
@@ -5068,9 +4871,6 @@ msgstr "投票クールダウン間隔 (秒数)"
 msgid "NETMNU_CHATSLOMO"
 msgstr "チャット遅延モード (秒数)"
 
-msgid "JOYMNU_HAPTRIGGERS"
-msgstr "Hapticトリガー 有効"
-
 msgid "OPTMNU_HAPTICS"
 msgstr "Hapticオプション"
 
@@ -5184,11 +4984,12 @@ msgstr "朝食スーパーチャージ"
 msgid "TAG_REPELLENT"
 msgstr "スライム はんぱつざい"
 
+#, fuzzy
 msgid "TAG_CHEXARMOR"
-msgstr "チェックス(R)アーマー"
+msgstr "チェックス®アーマー"
 
 msgid "TAG_SUPERCHEXARMOR"
-msgstr "スーパーチェックス(R)アーマー"
+msgstr "スーパーチェックス®アーマー"
 
 msgid "TAG_CHEXMAP"
 msgstr "コンピューターエリアマップ"
@@ -5245,3 +5046,82 @@ msgstr "コントラスト"
 
 msgid "DSPLYMNU_SATURATION"
 msgstr "サチュレーション"
+
+#, fuzzy
+msgid "OPTVAL_SMOOTH"
+msgstr "スムーズ"
+
+msgid "TAG_MACIL"
+msgstr "マシル"
+
+#, fuzzy
+msgid "TAG_MAULER"
+msgstr "マウラー"
+
+#, fuzzy
+msgid "TAG_GLAUNCHER"
+msgstr "グレネードランチャー"
+
+#, fuzzy
+msgid "OPTVAL_VTAVANILLA"
+msgstr "自動(バニラ優先)"
+
+#, fuzzy
+msgid "OPTVAL_VTAZDOOM"
+msgstr "自動(ZDoom優先)"
+
+msgid "STSTR_DQD{ON|OFF}"
+msgstr "無敵モード: {オン|オフ}"
+
+msgid "STSTR_DQD2{ON|OFF}"
+msgstr "究極無敵モード: {オン|オフ}"
+
+msgid "STSTR_NC{ON|OFF}"
+msgstr "壁抜けモード: {オン|オフ}"
+
+#, fuzzy
+msgid "STSTR_NC2{ON|OFF}"
+msgstr "壁抜けモード2: {オン|オフ}"
+
+msgid "TXT_BUDDHA{ON|OFF}"
+msgstr "ブッダモード: {オン|オフ}"
+
+msgid "TXT_BUDDHA2{ON|OFF}"
+msgstr "究極ブッダモード: {オン|オフ}"
+
+msgid "TXT_CHEATPOWER{ON|OFF}"
+msgstr "パワー: {オン|オフ}"
+
+msgid "TXT_CHEATSOUND{ON|OFF}"
+msgstr "サウンドデバッグ: {オン|オフ}"
+
+msgid "TXT_CHEATTICKER{ON|OFF}"
+msgstr "ティッカー: {オン|オフ}"
+
+msgid "TXT_FREEZE{ON|OFF}"
+msgstr "フリーズモード: {オン|オフ}"
+
+msgid "TXT_LEADBOOTS{ON|OFF}"
+msgstr "足枷: {オン|オフ}"
+
+msgid "TXT_NOTARGET_{ON|OFF}"
+msgstr "ノーターゲット: {オン|オフ}"
+
+msgid "TXT_CHASECAM_{ON|OFF}"
+msgstr "チェイスカメラ: {オン|オフ}"
+
+msgid "AMSTR_FOLLOW{ON|OFF}"
+msgstr "追従モード: {オン|オフ}"
+
+msgid "AMSTR_GRID{ON|OFF}"
+msgstr "グリッド: {オン|オフ}"
+
+msgid "AMSTR_TEX{ON|OFF}"
+msgstr "テクスチャーモード: {オン|オフ}"
+
+msgctxt "chex"
+msgid "STSTR_DQD{ON|OFF}"
+msgstr "むてきモード: {オン|オフ}"
+
+msgid "MSG{ON|OFF}"
+msgstr "メッセージ: {オン|オフ}"

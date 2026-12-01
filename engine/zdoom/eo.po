@@ -2,17 +2,15 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: 1.0\n"
-"PO-Revision-Date: 2026-02-20 23:11+0000\n"
-"Last-Translator: Marcus Minhorst <marcus.minhorst@gmail.com>\n"
-"Language-Team: Esperanto <https://hosted.weblate.org/projects/uzdoom/zdoom-"
-"engine-strings/eo/>\n"
+"PO-Revision-Date: 2026-09-27 14:51+0000\n"
+"Last-Translator: Tim Richter <raymond_fry@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Esperanto <https://hosted.weblate.org/projects/uzdoom/zdoom-engine-strings/eo/>\n"
 "Language: eo\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16.1-dev\n"
-"X-HeaderCode: eo\n"
+"X-Generator: Weblate 2026.10.dev0\n"
 
 msgid "PRESSKEY"
 msgstr "Premu klavon."
@@ -21,7 +19,7 @@ msgid "SECRETMESSAGE"
 msgstr "Vi trovis sekretejon!"
 
 msgid "D_DEVSTR"
-msgstr "Senutila reĝimo ŜALTITA."
+msgstr "Senutila reĝimo: ŜALTITA"
 
 msgid "QUITMSG"
 msgstr ""
@@ -97,6 +95,7 @@ msgstr ""
 "Bonvolu ne foriri, estas pliaj\n"
 "rostindaj demonoj!"
 
+#, fuzzy
 msgid "QUITMSG2"
 msgstr ""
 "Ni forlasu, ĉi tio iĝas\n"
@@ -112,6 +111,7 @@ msgstr ""
 "Vi provas diri, ke MS-DOS\n"
 "estas pli bona ol mi, ĉu?"
 
+#, fuzzy
 msgid "QUITMSG5"
 msgstr ""
 "Ne foriru ankoraŭ, estas\n"
@@ -154,6 +154,7 @@ msgstr ""
 "Rigardu, ulo. Se vi nun foriros,\n"
 "vi rezignos vian mortig-nombron!"
 
+#, fuzzy
 msgid "QUITMSG13"
 msgstr ""
 "Nur foriru. Kiam vi revenos,\n"
@@ -174,10 +175,11 @@ msgstr ""
 "Buĉado \"interruptus\"…\n"
 "Kia inciteto!"
 
+#, fuzzy
 msgid "QUITMSG17"
 msgstr ""
-"Sed vi estas la espero...\n"
-"Mia ununura ŝanco!!"
+"Sed vi estas la espero\n"
+"—Mia ununura ŝanco!!"
 
 msgid "QUITMSG18"
 msgstr "Neniu forlasas Merlon."
@@ -203,6 +205,7 @@ msgstr ""
 "Ne nun foriru, ankoraŭ\n"
 "estas mukuloj amoke!"
 
+#, fuzzy
 msgid "QUITMSG24"
 msgstr ""
 "Ne rezignu. La mukuloj\n"
@@ -284,35 +287,11 @@ msgstr "Muzikŝanĝo"
 msgid "STSTR_NOMUS"
 msgstr "Malebla Elektaĵo"
 
-msgid "STSTR_DQDON"
-msgstr "Nevundebla Reĝimo ŜALTITA"
-
-msgid "STSTR_DQDOFF"
-msgstr "Nevundebla Reĝimo MALŜALT"
-
-msgid "STSTR_DQD2ON"
-msgstr "Pleja Nevundebla Reĝimo ŜALTITA"
-
-msgid "STSTR_DQD2OFF"
-msgstr "Pleja Nevundebla Reĝimo MALŜALTITA"
-
 msgid "STSTR_KFAADDED"
 msgstr "Tre Feliĉa Municio Aldonita"
 
 msgid "STSTR_FAADDED"
 msgstr "Municio (neniuj ŝlosiloj) Aldonita"
-
-msgid "STSTR_NCON"
-msgstr "Reĝimo de Neniu Tondado ŜALTITA"
-
-msgid "STSTR_NCOFF"
-msgstr "Reĝimo de Neniu Tondado MALŜALTITA"
-
-msgid "STSTR_NC2ON"
-msgstr "Reĝimo de Neniu Tondado 2 ŜALTITA"
-
-msgid "STSTR_NC2OFF"
-msgstr "Reĝimo de Neniu Tondado 2 MALŜALTITA"
 
 # “inVuln”: Invulnerability sphere
 # “Str”: Berserk
@@ -334,50 +313,18 @@ msgstr "… ne aĉas - GM"
 msgid "STSTR_CLEV"
 msgstr "Ŝanĝante Nivelon…"
 
-msgid "TXT_BUDDHAON"
-msgstr "Budha reĝimo ŜALTITA"
-
-msgid "TXT_BUDDHAOFF"
-msgstr "Budha reĝimo MALŜALTITA"
-
-msgid "TXT_BUDDHA2ON"
-msgstr "Pleja Budha Reĝimo ŜALTITA"
-
-msgid "TXT_BUDDHA2OFF"
-msgstr "Pleja Budha Reĝimo MALŜALTITA"
-
-msgid "TXT_CHEATPOWERON"
-msgstr "Povo ŜALTITA"
-
-msgid "TXT_CHEATPOWEROFF"
-msgstr "Povo MALŜALTITA"
-
 msgid "TXT_CHEATHEALTH"
 msgstr "Plena sano"
 
 msgid "TXT_CHEATKEYS"
 msgstr "Ĉiuj ŝlosiloj"
 
-#, fuzzy
-msgid "TXT_CHEATSOUNDON"
-msgstr "Sono-sencimiga reĝimo ŝaltita"
-
-#, fuzzy
-msgid "TXT_CHEATSOUNDOFF"
-msgstr "Sono-sencimiga reĝimo malŝaltita"
-
 msgid "TXT_CHEATIDDQD"
 msgstr "Provas trompi, ĉu vi? Nun vi mortas!"
 
-msgid "TXT_CHEATIDKFA"
-msgstr "Trompanto - vi ne meritas armilojn"
-
-msgid "TXT_CHEATTICKERON"
-msgstr "Nombrilo ŝaltita"
-
 #, fuzzy
-msgid "TXT_CHEATTICKEROFF"
-msgstr "Nombrilo malŝaltita"
+msgid "TXT_CHEATIDKFA"
+msgstr "Trompanto—vi ne meritas armilojn"
 
 msgid "TXT_CHEATARTIFACTS3"
 msgstr "Vi akiris ĝin"
@@ -388,16 +335,8 @@ msgstr "Vi akiris la Tuŝon de Midas, kara"
 msgid "TXT_GOTSTUFF"
 msgstr "Vi akiris la aĵojn!"
 
-msgid "TXT_FREEZEON"
-msgstr "Movhalta reĝimo ŝaltita"
-
-#, fuzzy
-msgid "TXT_FREEZEOFF"
-msgstr "Movhalta reĝimo malŝaltita"
-
-#, fuzzy
 msgid "TXT_STRANGE"
-msgstr "Vi sentas vin strange..."
+msgstr "Vi sentas vin strange…"
 
 msgid "TXT_STRANGER"
 msgstr "Vi sentas vin eĉ pli strange."
@@ -405,36 +344,17 @@ msgstr "Vi sentas vin eĉ pli strange."
 msgid "TXT_NOTSTRANGE"
 msgstr "Vi denove sentas vin kiel vi mem."
 
-msgid "TXT_LEADBOOTSON"
-msgstr "Botoj el plumbo ŝaltita"
-
-#, fuzzy
-msgid "TXT_LEADBOOTSOFF"
-msgstr "Botoj el plumbo malŝaltita"
-
 msgid "TXT_LIGHTER"
 msgstr "Vi sentas vin pli malpeza"
 
 msgid "TXT_GRAVITY"
 msgstr "Gravito pezigas vin"
 
-msgid "TXT_NOTARGET_ON"
-msgstr "Neniu Celo ŜALTITA"
-
-msgid "TXT_NOTARGET_OFF"
-msgstr "Neniu Celo MALŜALTITA"
-
 msgid "TXT_ANUBIS_ON"
 msgstr "\"Tremu pro timo!\""
 
 msgid "TXT_ANUBIS_OFF"
 msgstr "Ne plu Ogrokiraso"
-
-msgid "TXT_CHASECAM_ON"
-msgstr "Ĉaskamerao ŜALTITA"
-
-msgid "TXT_CHASECAM_OFF"
-msgstr "Ĉaskamerao MALŜALTITA"
 
 msgid "TXT_BADDIE_KILLED"
 msgstr "1 malbonulo mortigita"
@@ -449,9 +369,7 @@ msgid "TXT_MONSTERS_KILLED"
 msgstr "%d monstroj mortigitaj"
 
 msgid "TXT_NO_RESURRECT"
-msgstr ""
-"Nerevivigebla. La ludanto ne plu\n"
-"estas konektita al sia korpo."
+msgstr "Nerevivigebla. La ludanto ne pluestas konektita al sia korpo."
 
 msgid "TXT_ALL_ARTIFACTS"
 msgstr "Ĉiuj Artefaktoj!"
@@ -459,27 +377,8 @@ msgstr "Ĉiuj Artefaktoj!"
 msgid "TXT_WHAT_KILL"
 msgstr "Kion vi volas mortigi ekster ludo?"
 
-#, fuzzy
 msgid "TXT_NOT_FROZEN"
-msgstr "Atributoj de movhaltitaj ludantoj malŝaltitaj"
-
-msgid "AMSTR_FOLLOWOFF"
-msgstr "Sekvigreĝimo MALŜALTITA"
-
-msgid "AMSTR_FOLLOWON"
-msgstr "Sekvigreĝimo ŜALTITA"
-
-msgid "AMSTR_GRIDON"
-msgstr "Krado ŜALTITA"
-
-msgid "AMSTR_GRIDOFF"
-msgstr "Krado MALŜALTITA"
-
-msgid "AMSTR_TEXON"
-msgstr "Tekstura Reĝimo ŜALTITA"
-
-msgid "AMSTR_TEXOFF"
-msgstr "Tekstura Reĝimo MALŜALTITA"
+msgstr "Atributoj de movhaltitaj ludantoj: MALŜALTITA"
 
 msgid "AMSTR_MARKEDSPOT"
 msgstr "Loko Markita"
@@ -1499,7 +1398,7 @@ msgid "TXT_ARTIPUZZGEAR"
 msgstr "Dentrado de Horloĝo"
 
 msgid "TXT_USEPUZZLEFAILED"
-msgstr "Vi ne povas uzi ĉi tion ĉi tie."
+msgstr "Vi ne povas uzi ĉi tion ĉi tie"
 
 msgid "TXT_ARMOR1"
 msgstr "Marŝkiraso"
@@ -1895,7 +1794,7 @@ msgid "TXT_SHADOWARMOR"
 msgstr "Vi trovis ombran armaĵon."
 
 msgid "TXT_ENVSUIT"
-msgstr "Vi trovis medi-ŝirman veston"
+msgstr "Vi trovis medi-ŝirman veston."
 
 msgid "TXT_GUARDUNIFORM"
 msgstr "Vi havas la uniformon de gardisto."
@@ -1933,7 +1832,6 @@ msgstr "Vi trovis degninan minaĵon."
 msgid "TXT_SCANNER"
 msgstr "Vi trovis skanilon."
 
-#, fuzzy
 msgid "TXT_NEEDMAP"
 msgstr "La skanilo ne funkcias sen mapo!"
 
@@ -1998,7 +1896,7 @@ msgid "TXT_SILVERKEY"
 msgstr "Vi havas arĝentan ŝlosilon."
 
 msgid "TXT_ORACLEKEY"
-msgstr "Vi havas ŝlosilon de la Orakolo"
+msgstr "Vi havas ŝlosilon de la Orakolo."
 
 msgid "TXT_MILITARYID"
 msgstr "Vi havas militan identigilon."
@@ -2016,7 +1914,7 @@ msgid "TXT_REDCRYSTAL"
 msgstr "Vi trovis la ruĝkristalan ŝlosilon."
 
 msgid "TXT_BLUECRYSTAL"
-msgstr "Vi trovis la blukristalan ŝlosilon"
+msgstr "Vi trovis la blukristalan ŝlosilon."
 
 msgid "TXT_CHAPELKEY"
 msgstr "Vi trovis la ŝlosilon de la kapelo."
@@ -2078,17 +1976,14 @@ msgstr "Vi trovis elektrajn sagojn."
 msgid "TXT_AMMOSATCHEL"
 msgstr "Vi trovis munici-sakon."
 
-#, fuzzy
 msgid "MSG_TALISMANRED"
-msgstr "Vi sentas, ke vi ne devis tuŝi ĝin..."
+msgstr "Vi sentas, ke vi ne devis tuŝi ĝin…"
 
-#, fuzzy
 msgid "MSG_TALISMANGREEN"
-msgstr "Tio ajn, kio ĝi estas, ĝi ne apartenas al ĉi tiu mondo..."
+msgstr "Tio ajn, kio ĝi estas, ĝi ne apartenas al ĉi tiu mondo…"
 
-#, fuzzy
 msgid "MSG_TALISMANBLUE"
-msgstr "Ĝi devas fari ion..."
+msgstr "Ĝi devas fari ion…"
 
 msgid "MSG_TALISMANPOWER"
 msgstr "Vi havas superan forton!"
@@ -2174,7 +2069,7 @@ msgstr "Polvigilo (fortega)"
 msgid "TAG_GLAUNCHER1"
 msgstr "Grenadĵetilo (eksplodeg-pova)"
 
-# White phosphorous grenade launcher 
+# White phosphorous grenade launcher
 msgid "TAG_GLAUNCHER2"
 msgstr "Grenadĵetilo (fosfora)"
 
@@ -2582,28 +2477,24 @@ msgstr "Vi ŝajnas havi sufiĉe!"
 msgid "TXT_GOAWAY"
 msgstr "Foriru!"
 
-#, fuzzy
 msgid "TXT_COMM0"
-msgstr "Alvenas mesaĝo..."
+msgstr "Alvenas mesaĝo…"
 
-#, fuzzy
 msgid "TXT_COMM1"
-msgstr "Alvenas mesaĝo de Merlo..."
+msgstr "Alvenas mesaĝo de Merlo…"
 
 msgid "TXT_FINDHELP"
-msgstr "Trovu helpon."
+msgstr "Trovu helpon"
 
 # As in for %u amount of money.
 msgid "TXT_TRADE"
-msgstr "kontraŭ %u da oro."
+msgstr "kontraŭ %u da oro"
 
-#, fuzzy
 msgid "GOTCHEXARMOR"
-msgstr "Prenis la Chex(R)-kirason."
+msgstr "Prenis la Chex®-kirason."
 
-#, fuzzy
 msgid "GOTSUPERCHEXARMOR"
-msgstr "Prenis la superan Chex(R)-kirason!"
+msgstr "Prenis la superan Chex®-kirason!"
 
 msgid "GOTWATER"
 msgstr "Prenis glason de akvo."
@@ -2633,16 +2524,16 @@ msgid "GOTVEGETABLES"
 msgstr "Prenis bovlon de legomoj."
 
 msgid "GOTSLIMESUIT"
-msgstr "Trovis muk-imunan kompleton."
+msgstr "Trovis muk-imunan kompleton"
 
 msgid "GOTCHEXMAP"
-msgstr "Trovis komputilan regionmapon."
+msgstr "Trovis komputilan regionmapon"
 
 msgid "GOTZORCHRECHARGE"
 msgstr "Prenis zorĉreŝargeton."
 
 msgid "GOTMINIZORCHPACK"
-msgstr "Prenis zorĉpaketon"
+msgstr "Prenis zorĉpaketon."
 
 msgid "GOTPROPULSORRECHARGE"
 msgstr "Prenis zorĉpropulsilo-reŝargon."
@@ -2651,7 +2542,7 @@ msgid "GOTPROPULSORPACK"
 msgstr "Prenis zorĉpropulsilo-pakon."
 
 msgid "GOTPHASINGZORCHERRECHARGE"
-msgstr "Prenis fluktuantzorĉilo-reŝargon."
+msgstr "Prenis fluktuantzorĉilo-reŝargon"
 
 msgid "GOTPHASINGZORCHERPACK"
 msgstr "Prenis fluktuantzorĉilo-pakon."
@@ -2681,7 +2572,7 @@ msgid "GOTPHASINGZORCHER"
 msgstr "Vi prenis la Fluktuantzorĉilon!"
 
 msgid "GOTLARGEZORCHER"
-msgstr "Vi prenis la Grandzorĉilon"
+msgstr "Vi prenis la Grandzorĉilon!"
 
 msgid "GOTSUPERLARGEZORCHER"
 msgstr "Vi prenis la Grandegzorĉilon!"
@@ -2777,7 +2668,6 @@ msgstr "E1M4: Arbejo"
 msgid "CHUSTR_E1M5"
 msgstr "E1M5: Kavernoj de Bazojko"
 
-#, fuzzy
 msgid "CE1TEXT"
 msgstr ""
 "Misio elfarita.\n"
@@ -2789,7 +2679,7 @@ msgstr ""
 "\n"
 "\n"
 "\n"
-"Premu la eskapan klavon por daŭri..."
+"Premu la eskapan klavon por daŭri…"
 
 msgid "CE2TEXT"
 msgstr "Vi sukcesis!"
@@ -2800,6 +2690,7 @@ msgstr "Mirindan Laboron!"
 msgid "CE4TEXT"
 msgstr "Mirinda"
 
+#, fuzzy
 msgid "CLOADNET"
 msgstr ""
 "Vi ne povas ŝargi dum ret-serĉo!\n"
@@ -2845,10 +2736,9 @@ msgstr ""
 "\n"
 "Premu Y aŭ N."
 
-#, fuzzy
 msgid "CSWSTRING"
 msgstr ""
-"Ĉi tio estas Chex(R) Quest. Serĉu\n"
+"Ĉi tio estas Chex® Quest. Serĉu\n"
 "\n"
 "novajn nivelojn ĉe www.chexquest.com.\n"
 "\n"
@@ -2869,14 +2759,6 @@ msgstr ""
 "Premu Y aŭ N."
 
 msgctxt "chex"
-msgid "STSTR_DQDON"
-msgstr "Nevenkebla-reĝimo ŜALTITA"
-
-msgctxt "chex"
-msgid "STSTR_DQDOFF"
-msgstr "Nevenkebla-reĝimo MALŜALTITA"
-
-msgctxt "chex"
 msgid "STSTR_FAADDED"
 msgstr "Zorĉo Aldonita"
 
@@ -2884,10 +2766,9 @@ msgctxt "chex"
 msgid "STSTR_KFAADDED"
 msgstr "Supera Zorĉo Aldonita"
 
-#, fuzzy
 msgctxt "chex"
 msgid "STSTR_CHOPPERS"
-msgstr "... Manĝu Chex(R)-on!"
+msgstr "…Manĝu Chex®-on!"
 
 msgctxt "chex"
 msgid "AMMO_CLIP"
@@ -3357,6 +3238,7 @@ msgstr "Inversigi ordigadon de mov-rastrumoj"
 msgid "CMPTMNU_SOUNDBEHAVIOR"
 msgstr "Sonkonduto"
 
+#, fuzzy
 msgid "CMPTMNU_SOUNDSLOTS"
 msgstr "Kripligi sonon por lertaĵo de silenta BFG"
 
@@ -3368,9 +3250,6 @@ msgstr "Tujaj movantaj plankoj ne estas silentaj"
 
 msgid "CMPTMNU_SECTORSOUNDS"
 msgstr "Sektorsonoj uzas centron kiel fonto"
-
-msgid "CMPTMNU_SOUNDCUTOFF"
-msgstr "Sonoj ĉesas, kiam aktoro malaperas"
 
 msgid "CMPTMNU_SOUNDTARGET"
 msgstr "Uzi originalan manipuladon por soncelo"
@@ -3451,7 +3330,7 @@ msgid "CNTRLMNU_KEYBOARDLOOK"
 msgstr "Klavar-rigardo"
 
 msgid "CNTRLMNU_POPUPS_TITLE"
-msgstr "Ŝprucfenestraĵoj de Strife"
+msgstr "Regiloj pro Ŝprucfenestraĵoj de Strife"
 
 msgid "CNTRLMNU_TEAMSAY"
 msgstr "Teama diro"
@@ -3843,9 +3722,6 @@ msgstr "Uzi barblano-efekton"
 msgid "DSPLYMNU_OLDTRANS"
 msgstr "Klasika Travidebleco"
 
-msgid "DSPLYMNU_TRANSSOUL"
-msgstr "Diafaneco de Perdita Animo"
-
 msgid "DSPLYMNU_FAKECONTRAST"
 msgstr "Uzi malveran kontraston"
 
@@ -3999,9 +3875,6 @@ msgstr "Reta Agordoj"
 msgid "NETMNU_LOCALOPTIONS"
 msgstr "Lokaj agordoj"
 
-msgid "NETMNU_MOVEPREDICTION"
-msgstr "Movprognozado"
-
 msgid "NETMNU_LINESPECIALPREDICTION"
 msgstr "Prognozi linio-agojn"
 
@@ -4016,15 +3889,6 @@ msgstr "Agordoj de Gastiganto"
 
 msgid "NETMNU_EXTRATICS"
 msgstr "Ekstraj Tikoj"
-
-msgid "NETMNU_TICBALANCE"
-msgstr "Respondotempo-balancado"
-
-msgid "OPTVAL_ORIGINAL"
-msgstr "Originala"
-
-msgid "OPTVAL_OPTIMIZED"
-msgstr "Optimumigita"
 
 msgid "OPTVAL_CLASSIC"
 msgstr "Klasika (Pli rapide)"
@@ -4092,15 +3956,6 @@ msgstr "Ludanto"
 
 msgid "OPTVAL_MAP"
 msgstr "Mapo"
-
-msgid "OPTVAL_SCALETO640X400"
-msgstr "Skali al 640x400"
-
-msgid "OPTVAL_PIXELDOUBLE"
-msgstr "Bilderon duobligi"
-
-msgid "OPTVAL_PIXELQUADRUPLE"
-msgstr "Bilderon kvarobligi"
 
 msgid "OPTVAL_CURRENTWEAPON"
 msgstr "Nuntempa armilo"
@@ -4195,15 +4050,6 @@ msgstr "Nur mapaj difinitaj koloroj"
 msgid "OPTVAL_NODOORS"
 msgstr "Ĉiom krom pordoj"
 
-msgid "OPTVAL_DOUBLE"
-msgstr "Duobligi"
-
-msgid "OPTVAL_TRIPLE"
-msgstr "Triobligi"
-
-msgid "OPTVAL_QUADRUPLE"
-msgstr "Kvarobligi"
-
 msgid "OPTVAL_ITEMPICKUP"
 msgstr "Objektoprenado"
 
@@ -4252,9 +4098,6 @@ msgstr "MBF21 (severa)"
 msgid "OPTVAL_ZDOOM2063"
 msgstr "ZDoom 2.0.63"
 
-msgid "OPTVAL_ALLUNACKNOWLEDGED"
-msgstr "Ĉiuj neagnoskitaj"
-
 msgid "OPTVAL_ERRORS"
 msgstr "Eraroj"
 
@@ -4276,12 +4119,6 @@ msgstr "Programar-bildigilo de Doom"
 msgid "OPTVAL_SWDOOMTC"
 msgstr "Programar-bildigilo kun plenkoloro"
 
-msgid "OPTVAL_DEDICATED"
-msgstr "Alta rendimento"
-
-msgid "OPTVAL_INTEGRATED"
-msgstr "Energikonservo"
-
 msgid "OPTVAL_VANILLA"
 msgstr "Originala ludversio"
 
@@ -4290,12 +4127,6 @@ msgstr "ZDoom (devigita)"
 
 msgid "OPTVAL_VTFVANILLA"
 msgstr "Originala ludversio (devigita)"
-
-msgid "OPTVAL_VTAZDOOM"
-msgstr "Aŭtomata (preferata de ZDoom)"
-
-msgid "OPTVAL_VTAVANILLA"
-msgstr "Aŭtomata (preferata de la originala)"
 
 msgid "OPTVAL_SMALL"
 msgstr "Malgranda"
@@ -4388,19 +4219,13 @@ msgid "OPTSTR_HERETIC"
 msgstr "Heretic"
 
 msgid "OPTSTR_CHEX"
-msgstr "Chex"
-
-msgid "OPTSTR_NOSOUND"
-msgstr "Neniu sono"
+msgstr "Chex®"
 
 msgid "OPTSTR_NOINTERPOLATION"
 msgstr "Neniu interpolado"
 
 msgid "OPTSTR_SPLINE"
 msgstr "Splajno"
-
-msgid "OPTSTR_OPENAL"
-msgstr "OpenAL"
 
 msgid "DSPLYMNU_GLOPT"
 msgstr "Aparatara bildigilo"
@@ -4409,16 +4234,10 @@ msgid "DSPLYMNU_SWOPT"
 msgstr "Programara bildigilo"
 
 msgid "GLMNU_TITLE"
-msgstr "Agordoj de OpenGL (aparatara bildigilo)"
+msgstr "Agordoj de aparatara bildigilo"
 
 msgid "GLMNU_DYNLIGHT"
 msgstr "Agordoj de dinamikaj lumoj"
-
-msgid "GLMNU_PREFS"
-msgstr "Preferoj"
-
-msgid "GLTEXMNU_TRIMSPREDGE"
-msgstr "Ĉirkaŭtranĉi randojn de mov-rastrumoj"
 
 msgid "GLTEXMNU_SORTDRAWLIST"
 msgstr "Ordigi desegnado-listojn laŭ teksturo"
@@ -4427,10 +4246,7 @@ msgid "GLLIGHTMNU_TITLE"
 msgstr "Dinamikaj lumoj"
 
 msgid "GLLIGHTMNU_LIGHTSENABLED"
-msgstr "Dinamikaj lumoj (Aparataro)"
-
-msgid "GLLIGHTMNU_LIGHTDEFS"
-msgstr "Ŝalti lumdifinojn"
+msgstr "Dinamikaj lumoj"
 
 msgid "GLLIGHTMNU_LIGHTSPRITES"
 msgstr "Lumoj efikas mov-rastrumojn"
@@ -4526,9 +4342,6 @@ msgstr "Doom Legacy"
 msgid "OPTVAL_SOFTWARE"
 msgstr "Programa bildigilo"
 
-msgid "OPTVAL_OPTIMAL"
-msgstr "Optima"
-
 msgid "OPTVAL_YAXIS"
 msgstr "Y-Akso"
 
@@ -4604,9 +4417,6 @@ msgstr "Plenkolora Agordoj"
 msgid "TCMNU_TITLE"
 msgstr "Plenkolora Agordoj"
 
-msgid "TCMNU_TRUECOLOR"
-msgstr "Plenkolora eligo"
-
 msgid "TCMNU_MINFILTER"
 msgstr "Linia filtro kiam subskali"
 
@@ -4615,9 +4425,6 @@ msgstr "Linia filtro kima superskali"
 
 msgid "TCMNU_MIPMAP"
 msgstr "Uzi mipmapajn teksturojn"
-
-msgid "TCMNU_DYNLIGHTS"
-msgstr "Dinamikaj lumoj (Programbildigilo)"
 
 msgid "AUTOMAPMNU_SHOWKEYS_ALWAYS"
 msgstr "Ĉiam montri ŝlosilojn"
@@ -4653,22 +4460,18 @@ msgstr "Konservita ludado '%s' estas el nekongrua versio."
 msgid "TXT_OTHERENGINESG"
 msgstr "Konservita ludado '%s' estas el alia ZDoom-bazita modulo:"
 
-#, fuzzy
 msgid "TXT_TOOOLDSG"
 msgstr ""
 "Konservita ludado '%s' estas el pli malnova versio: %d (%e estas la plej "
-"malnova subtenata)"
+"malnova subtenata)."
 
 # Shouldn’t this say “%e is the newest supported”?
-# 
 # — Undead
-# 
 # Ask Randi: The text is old. I won't change it.
-#, fuzzy
 msgid "TXT_TOONEWSG"
 msgstr ""
 "Konservita ludado '%s' estas el pli nova versio: %d (%e estas la plej nova "
-"subtenata)"
+"subtenata)."
 
 msgid "TXT_NOMAPSG"
 msgstr "Al la konservita ludado '%s' mankas la nuna mapo."
@@ -4713,9 +4516,6 @@ msgstr "Reteto"
 msgid "MSGMNU_SUBTITLES"
 msgstr "Subtekstoj"
 
-msgid "GLPREFMNU_PALTONENOGREY"
-msgstr "Preventi grizajn ombrojn"
-
 msgid "HUDMNU_FONTOPTIONS"
 msgstr "Tiparo-agordoj"
 
@@ -4731,7 +4531,6 @@ msgstr "Rapida eliro"
 msgid "DSPLYMNU_CUSTOMINVERTMAP"
 msgstr "Agordi inversan mapon"
 
-#, fuzzy
 msgid "DSPLYMNU_CUSTOMINVERTC1"
 msgstr "Agordi inversan malhelan koloron"
 
@@ -4757,11 +4556,6 @@ msgstr "Skalfaktoro"
 msgid "SCALEMNU_RATIO"
 msgstr "Proporcio"
 
-# as in "Build engine". This should not be translated unless there is a
-# translated name for the engine
-msgid "OPTVAL_BUILD"
-msgstr "Build"
-
 # sv_alwaystally
 msgid "MISCMNU_ALWAYSTALLY"
 msgstr "Montri kalkul-ekranon post fino de nivelo"
@@ -4785,6 +4579,7 @@ msgstr "Klasika ZDoom"
 msgid "OPTVAL_MODERN"
 msgstr "Moderna (WASD)"
 
+#, fuzzy
 msgid "OPTVAL_MODERNLEFT"
 msgstr "Moderna (Cifera klavaro)"
 
@@ -5078,9 +4873,6 @@ msgstr "Tempo de voĉdono-ĝisnombrado (sekundoj)"
 msgid "NETMNU_CHATSLOMO"
 msgstr "Malrapida babilo-reĝimo (sekundoj)"
 
-msgid "JOYMNU_HAPTRIGGERS"
-msgstr "Ŝalti tuŝ-ekagilojn"
-
 msgid "OPTMNU_HAPTICS"
 msgstr "Tuŝo-agordoj"
 
@@ -5194,11 +4986,12 @@ msgstr "Ŝargega matenmanĝo"
 msgid "TAG_REPELLENT"
 msgstr "Muk-forigilo"
 
+#, fuzzy
 msgid "TAG_CHEXARMOR"
-msgstr "Chex(R)-kiraso"
+msgstr "Chex®-kiraso"
 
 msgid "TAG_SUPERCHEXARMOR"
-msgstr "Supera Chex(R)-kiraso"
+msgstr "Supera Chex®-kiraso"
 
 msgid "TAG_CHEXMAP"
 msgstr "Komputila regionmapo"
@@ -5273,12 +5066,7 @@ msgstr ""
 "Ĉi tiu estas ekzempla ŝpruchelpilo.\n"
 "Jen iom da aldona teksto.\n"
 "…\n"
-"Jen tre longa tekstlinio, kiu ŝajnas daŭri senfine sen iam ajn havi ion "
-"interesan por diri, ŝajne nur tiel longa ĉar la programistoj malfacile "
-"klarigas, kion faras opcio."
-
-msgid "OPTMNU_RESETALL"
-msgstr "Restarigi ĉiujn"
+"Jen tre longa tekstlinio, kiu ŝajnas daŭri senfine sen iam ajn havi ion interesan por diri, ŝajne nur tiel longa ĉar la programistoj malfacile klarigas, kion faras opcio."
 
 msgid "OPTVAL_STRICT"
 msgstr "Severa"
@@ -5309,9 +5097,6 @@ msgstr "Bildo-kalibro"
 
 msgid "DSPLYMNU_BLACKPOINT"
 msgstr "Kompenso de nigropunkto"
-
-msgid "DSPLYMNU_WHITEPOINT"
-msgstr "Kompenso de blankopunkto"
 
 msgid "DSPLYMNU_IMAGEADJUST_BOTTOM"
 msgstr "Agordu ĉi tiun ĝis ĝi aspektas kiel unuforma griza koloro."
@@ -5359,17 +5144,11 @@ msgstr ""
 "dissolvas. Ne uzu ĉi tiun por briligi la ludon, nur uzi ĝin certigi, ke la "
 "bildo estas kalibrita por via agordaĵo."
 
-msgid "DSPLYMNU_TOOLTIP_WHITEPOINT"
-msgstr ""
-"Kompensas por ekranoj, kiuj ne vidigas helajn bilderojn ĝuste. Agordu ĝis la "
-"diagonalaj nigraj blokoj dissolvas. Ne uzu ĉi tiun por briligi la ludon, nur "
-"uzi ĝin certigi, ke la bildo estas kalibrita por via agordaĵo."
-
 msgid "DSPLYMNU_TOOLTIP_BLACKPOINT"
 msgstr ""
-"Kompensas por ekranoj, kiuj ne vidigas malhelajn bilderojn ĝuste. Agordu ĝis "
-"la diagonalaj blankaj blokoj dissolvas. Ne uzu ĉi tiun por briligi la ludon, "
-"nur uzi ĝin certigi, ke la bildo estas kalibrita por via agordaĵo."
+"Kompensas por ekranoj, kiuj ne vidigas malhelajn bilderojn ĝuste. Agordu ĝis"
+" la diagonalaj blankaj blokoj dissolvas. Ne uzu ĉi tiun por briligi la "
+"ludon, nur uzi ĝin certigi, ke la bildo estas kalibrita por via agordaĵo."
 
 msgid "DSPLYMNU_TOOLTIP_IMAGEADJUST_RESET"
 msgstr "Restartigas ĉiujn opciojn en ĉi tiu menuo al defaŭltaj agordoj."
@@ -5388,3 +5167,320 @@ msgid "DSPLYMNU_TOOLTIP_BRIGHTNESS"
 msgstr ""
 "Aplikas linian heleco-ĝustigon. Agordu laŭ via prefero, aŭ por vidi en la "
 "mallumo."
+
+msgid "ACTION_COPYTOCLIPBOARD"
+msgstr "Kopii al tondujo"
+
+msgid "ACTION_RESTART"
+msgstr "Restartigi"
+
+msgid "ACTION_ABORT"
+msgstr "Ĉesigi"
+
+msgid "ACTION_STARTGAME"
+msgstr "Startigi ludon"
+
+msgid "ACTION_KICK"
+msgstr "Forpeli"
+
+msgid "ACTION_BAN"
+msgstr "Forbari"
+
+msgid "ERRORMNU_SAVE"
+msgstr "Konservi raporton"
+
+msgid "ERROR_FATAL"
+msgstr "Neriparebla eraro"
+
+msgid "ERROR_ABORT"
+msgstr "Plenumo ne povis daŭrigi."
+
+msgid "FILEPICKER_ANY"
+msgstr "Ĉiuj dosieroj"
+
+msgid "FILEPICKER_REPORTS"
+msgstr "Zip-dosieroj de prikolapsa raporto"
+
+msgid "HAPMNU_TITLE"
+msgstr "Tuŝ-retrokupladaj agordoj"
+
+msgid "CMPTMNU_AUTO"
+msgstr "Aŭtomate detekti kongruo-agordojn"
+
+msgid "DSPLYMNU_POWERUPFADE"
+msgstr "Intenseco de plifortigaĵo-nuancon"
+
+msgid "PICKER_PLAYERCLASS"
+msgstr "Ludanta klaso"
+
+msgid "OPTVAL_SBSLETTERBOX"
+msgstr "Flankalflanke leterkestita"
+
+#, fuzzy
+msgid "OPTVAL_SMOOTH"
+msgstr "Glata"
+
+#, fuzzy
+msgid "TAG_MACIL"
+msgstr "Macil"
+
+#, fuzzy
+msgid "TAG_MAULER"
+msgstr "Polvigilo"
+
+#, fuzzy
+msgid "TAG_GLAUNCHER"
+msgstr "Grenadĵetilo"
+
+#, fuzzy
+msgid "SNDMNU_NOMIDIOPTIONS"
+msgstr "MIDI-aparato ne videbligas iujn ajn opciojn."
+
+msgid "CMPTMNU_EMULATEMIKOPORTALS"
+msgstr "Imiti mikoportalojn"
+
+#, fuzzy
+msgid "ACTION_OPENWADDIR"
+msgstr "Foliumi WAD-ojn"
+
+#, fuzzy
+msgid "ACTION_OPENCONFIGDIR"
+msgstr "Foliumi agordajn dosierojn"
+
+#, fuzzy
+msgid "OPTMNU_OPENWADS"
+msgstr "Foliumi IWAD-dosierujon"
+
+#, fuzzy
+msgid "OPTVAL_VTAVANILLA"
+msgstr "Aŭtomata (preferata de la originala)"
+
+#, fuzzy
+msgid "OPTVAL_VTAZDOOM"
+msgstr "Aŭtomata (preferata de ZDoom)"
+
+msgid "STSTR_DQD{ON|OFF}"
+msgstr "Nevundebla Reĝimo: {ŜALTITA|MALŜALTITA}"
+
+msgid "STSTR_DQD2{ON|OFF}"
+msgstr "Pleja Nevundebla Reĝimo: {ŜALTITA|MALŜALTITA}"
+
+msgid "STSTR_NC{ON|OFF}"
+msgstr "Reĝimo de Neniu Tondado: {ŜALTITA|MALŜALTITA}"
+
+#, fuzzy
+msgid "STSTR_NC2{ON|OFF}"
+msgstr "Reĝimo de Neniu Tondado 2: {ŜALTITA|MALŜALTITA}"
+
+msgid "TXT_BUDDHA{ON|OFF}"
+msgstr "Budha reĝimo: {ŜALTITA|MALŜALTITA}"
+
+msgid "TXT_BUDDHA2{ON|OFF}"
+msgstr "Pleja Budha Reĝimo: {ŜALTITA|MALŜALTITA}"
+
+msgid "TXT_CHEATPOWER{ON|OFF}"
+msgstr "Povo: {ŜALTITA|MALŜALTITA}"
+
+msgid "TXT_CHEATSOUND{ON|OFF}"
+msgstr "Sono-sencimiga reĝimo: {ŜALTITA|MALŜALTITA}"
+
+msgid "TXT_CHEATTICKER{ON|OFF}"
+msgstr "Nombrilo: {ŜALTITA|MALŜALTITA}"
+
+msgid "TXT_FREEZE{ON|OFF}"
+msgstr "Movhalta reĝimo: {ŜALTITA|MALŜALTITA}"
+
+msgid "TXT_LEADBOOTS{ON|OFF}"
+msgstr "Botoj el plumbo: {ŜALTITA|MALŜALTITA}"
+
+msgid "TXT_NOTARGET_{ON|OFF}"
+msgstr "Neniu Celo: {ŜALTITA|MALŜALTITA}"
+
+msgid "TXT_CHASECAM_{ON|OFF}"
+msgstr "Ĉaskamerao: {ŜALTITA|MALŜALTITA}"
+
+msgid "AMSTR_FOLLOW{ON|OFF}"
+msgstr "Sekvigreĝimo: {ŜALTITA|MALŜALTITA}"
+
+msgid "AMSTR_GRID{ON|OFF}"
+msgstr "Krado: {ŜALTITA|MALŜALTITA}"
+
+msgid "AMSTR_TEX{ON|OFF}"
+msgstr "Tekstura Reĝimo: {ŜALTITA|MALŜALTITA}"
+
+msgctxt "chex"
+msgid "STSTR_DQD{ON|OFF}"
+msgstr "Nevenkebla-reĝimo: {ŜALTITA|MALŜALTITA}"
+
+msgid "MSG{ON|OFF}"
+msgstr "Mesaĝoj: {ŜALTITA|MALŜALTITA}"
+
+msgid "OPTVAL_LIGHT"
+msgstr "Hela"
+
+msgid "PICKER_THEME"
+msgstr "Temo"
+
+msgid "TXT_CONFIRM"
+msgstr "Konfermi"
+
+msgid "TXT_SKIP"
+msgstr "Preterlasi"
+
+msgid "TXT_DISMISS"
+msgstr "Ignori"
+
+msgid "TXT_BACK"
+msgstr "Reen"
+
+msgid "TXT_CANCELLED"
+msgstr "Rezignita"
+
+msgid "TXT_UPDATED"
+msgstr "Ĝisdatigita"
+
+msgid "TXT_UPDATE"
+msgstr "Ĝisdatigi"
+
+msgid "TXT_EXPERIMENTAL"
+msgstr "Eksperimenta"
+
+msgid "TXT_DOWNLOADING"
+msgstr "Elŝutata"
+
+msgid "TXT_OK"
+msgstr "OK"
+
+msgid "OPTVAL_MONTHLY"
+msgstr "Monate"
+
+msgid "OPTVAL_WEEKLY"
+msgstr "Semajne"
+
+msgid "OPTVAL_DAILY"
+msgstr "Tage"
+
+msgid "OPTVAL_NOTIFY"
+msgstr "Sciigi"
+
+msgid "OPTVAL_DISABLE"
+msgstr "Malvalidigi"
+
+#, fuzzy
+msgid "CMPTMNU_TRANSFERSECRET"
+msgstr "La specialaĵo de BOOM pri ŝanĝado de plankoj transmetas sekreton."
+
+msgid "AUTOMAPMNU_MATCHSTATUSBAR"
+msgstr "Kongrui statobreton de HUD"
+
+msgid "UPDATER_NOT_A_DIR"
+msgstr "'{}' ne estas dosierulo"
+
+msgid "ACCMNU_DOUBLECLICK_THRESHOLD"
+msgstr "Sojlo de duobla alklako"
+
+msgid "ACCMNU_TOOLTIP_DOUBLECLICK_THRESHOLD"
+msgstr "Tempo inter subsekvencaj klavopremoj por ekagigi duobla-alklakan eventon"
+
+msgid "MAPCOLORMNU_SECTORFILLALPHA"
+msgstr "Plenigi opakon"
+
+msgid "MAPCOLORMNU_SECTORFILLCOLOR"
+msgstr "Plenigi koloron"
+
+msgid "UPDATER_CHECK_FOR_UPDATES"
+msgstr "Kontroli por trovi ĝisdatigojn"
+
+msgid "UPDATER_PROMPT_TO_INSTALL"
+msgstr "Instigi por instali"
+
+msgid "UPDATER_SETTINGS"
+msgstr "Ĝisdatigaj agordoj"
+
+msgid "UPDATER_INTERVAL"
+msgstr "Kontroli ĉiu:"
+
+msgid "UPDATER_UPDATE_AVAILABLE"
+msgstr "Nova ĝisdatigo disponebla"
+
+msgid "UPDATER_UPDATE_SKIP"
+msgstr "Preterlasi ĝisdatigon"
+
+msgid "UPDATER_TITLE"
+msgstr "Ĝisdatiga kontrolilo"
+
+msgid "UPDATER_DISABLE"
+msgstr "Malvalidigi ĝisdatigan kontrolilon"
+
+msgid "UPDATER_CHECK_FAILED"
+msgstr "Kontrolo por ĝisdatigo malsukcesis"
+
+msgid "UPDATER_UPDATE_FAILED"
+msgstr "Ĝisdatigo malsukcesis"
+
+msgid "UPDATER_YES_PROMPT"
+msgstr "Jes, kaj instigi por instali ĝisdatigojn"
+
+msgid "UPDATER_DISMISS_UPDATE"
+msgstr "Ĉu ignori ĝisdatigon?"
+
+msgid "UPDATER_ASK_AUTO"
+msgstr ""
+"Ĉu vi ŝatus aŭtomate kontroli por trovi ĝisdatigojn?\n"
+"(ĉi tiu elekto povas esti ŝangita poste en la langeto de agordoj)"
+
+msgid "UPDATER_ASK_INTERVAL"
+msgstr ""
+"Kiom ofte vi ŝatus kontroli por trovi ĝisdatigojn?\n"
+"(ĉi tiu elekto povas esti ŝangita poste en la langeto de agordoj)"
+
+msgid "UPDATER_ZIP_FAIL"
+msgstr "Malsukcesis malfermi ZIP-dosieron"
+
+msgid "UPDATER_ZIP_ERROR"
+msgstr "Malsukcesis altiri ZIP-dosieron. Eraro: '{}' dum skribado de la dosiero '{}'"
+
+msgid "UPDATER_UPDATING"
+msgstr "Ĝisdatigante..."
+
+msgid "UPDATER_STARTING"
+msgstr "Elŝutaĵo komenciĝas..."
+
+msgid "UPDATER_SUCCESS"
+msgstr "Ĝisdatigo sukcesis, la lanĉilo nun rekomencos."
+
+msgid "UPDATER_UP_TO_DATE"
+msgstr "Ĝisdate!"
+
+msgid "UPDATER_CANCELLED"
+msgstr "Ĝisdatigo estis nuligita"
+
+msgid "UPDATER_INVALID_JSON"
+msgstr "Nevalida ĝisdatiga JSON-dosiero"
+
+msgid "CNTRLMNU_ADJUST_LIGHTS"
+msgstr "Ĝustigo de lumigo"
+
+msgid "OPTVAL_DIRECTMIX"
+msgstr "Senpera mikso"
+
+msgid "OPTVAL_SUPERSTEREO"
+msgstr "Super-stereofonia"
+
+msgid "OPENALMNU_MUSICMODE"
+msgstr "Musika reĝimo"
+
+msgid "OPENALMNU_SUPERSTEREOWIDTH"
+msgstr "Larĝeco de super-stereofonio"
+
+msgid "HUDMNU_CROSSHAIRCOLORFULL"
+msgstr "Retetokoloro ĉe plena sano"
+
+msgid "HUDMNU_CROSSHAIRCOLORMAX"
+msgstr "Retetokoloro ĉe maksimuma sano"
+
+msgid "HUDMNU_CROSSHAIRCOLORS"
+msgstr "Dinamikaj retetokoloroj"
+
+msgid "HUDMNU_CROSSHAIRYOFFSET"
+msgstr "Vertikala deŝovo de reteto"

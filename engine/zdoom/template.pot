@@ -23,8 +23,6 @@ msgstr ""
 msgid "QUITMSG"
 msgstr "\n"
 
-# In some languages, it may make more sense to translate “Press a key” as
-# “Press any key.”
 msgid "LOADNET"
 msgstr ""
 "\n"
@@ -100,12 +98,9 @@ msgstr "\n"
 msgid "QUITMSG7"
 msgstr ""
 
-# More info here.
 msgid "QUITMSG8"
 msgstr "\n"
 
-# A “dimensional shambler” is a creature appearing in the works of H. P.
-# Lovecraft.
 msgid "QUITMSG9"
 msgstr ""
 "\n"
@@ -222,72 +217,22 @@ msgstr ""
 msgid "STSTR_NOMUS"
 msgstr ""
 
-msgid "STSTR_DQDON"
-msgstr ""
-
-msgid "STSTR_DQDOFF"
-msgstr ""
-
-msgid "STSTR_DQD2ON"
-msgstr ""
-
-msgid "STSTR_DQD2OFF"
-msgstr ""
-
 msgid "STSTR_KFAADDED"
 msgstr ""
 
 msgid "STSTR_FAADDED"
 msgstr ""
 
-msgid "STSTR_NCON"
-msgstr ""
-
-msgid "STSTR_NCOFF"
-msgstr ""
-
-msgid "STSTR_NC2ON"
-msgstr ""
-
-msgid "STSTR_NC2OFF"
-msgstr ""
-
-# “inVuln”: Invulnerability sphere
-# “Str”: Berserk
-# “Inviso”: Blur sphere
-# “Rad”: Radiation-shielding suit
-# “Allmap”: Computer area map
-# “Lite-amp”: Light-amplification visor
 msgid "STSTR_BEHOLD"
 msgstr ""
 
 msgid "STSTR_BEHOLDX"
 msgstr ""
 
-# Printed when entering the idchoppers cheat, which gives the player a
-# chainsaw
 msgid "STSTR_CHOPPERS"
 msgstr ""
 
 msgid "STSTR_CLEV"
-msgstr ""
-
-msgid "TXT_BUDDHAON"
-msgstr ""
-
-msgid "TXT_BUDDHAOFF"
-msgstr ""
-
-msgid "TXT_BUDDHA2ON"
-msgstr ""
-
-msgid "TXT_BUDDHA2OFF"
-msgstr ""
-
-msgid "TXT_CHEATPOWERON"
-msgstr ""
-
-msgid "TXT_CHEATPOWEROFF"
 msgstr ""
 
 msgid "TXT_CHEATHEALTH"
@@ -296,22 +241,10 @@ msgstr ""
 msgid "TXT_CHEATKEYS"
 msgstr ""
 
-msgid "TXT_CHEATSOUNDON"
-msgstr ""
-
-msgid "TXT_CHEATSOUNDOFF"
-msgstr ""
-
 msgid "TXT_CHEATIDDQD"
 msgstr ""
 
 msgid "TXT_CHEATIDKFA"
-msgstr ""
-
-msgid "TXT_CHEATTICKERON"
-msgstr ""
-
-msgid "TXT_CHEATTICKEROFF"
 msgstr ""
 
 msgid "TXT_CHEATARTIFACTS3"
@@ -323,12 +256,6 @@ msgstr ""
 msgid "TXT_GOTSTUFF"
 msgstr ""
 
-msgid "TXT_FREEZEON"
-msgstr ""
-
-msgid "TXT_FREEZEOFF"
-msgstr ""
-
 msgid "TXT_STRANGE"
 msgstr ""
 
@@ -338,34 +265,16 @@ msgstr ""
 msgid "TXT_NOTSTRANGE"
 msgstr ""
 
-msgid "TXT_LEADBOOTSON"
-msgstr ""
-
-msgid "TXT_LEADBOOTSOFF"
-msgstr ""
-
 msgid "TXT_LIGHTER"
 msgstr ""
 
 msgid "TXT_GRAVITY"
 msgstr ""
 
-msgid "TXT_NOTARGET_ON"
-msgstr ""
-
-msgid "TXT_NOTARGET_OFF"
-msgstr ""
-
 msgid "TXT_ANUBIS_ON"
 msgstr ""
 
 msgid "TXT_ANUBIS_OFF"
-msgstr ""
-
-msgid "TXT_CHASECAM_ON"
-msgstr ""
-
-msgid "TXT_CHASECAM_OFF"
 msgstr ""
 
 msgid "TXT_BADDIE_KILLED"
@@ -390,24 +299,6 @@ msgid "TXT_WHAT_KILL"
 msgstr ""
 
 msgid "TXT_NOT_FROZEN"
-msgstr ""
-
-msgid "AMSTR_FOLLOWOFF"
-msgstr ""
-
-msgid "AMSTR_FOLLOWON"
-msgstr ""
-
-msgid "AMSTR_GRIDON"
-msgstr ""
-
-msgid "AMSTR_GRIDOFF"
-msgstr ""
-
-msgid "AMSTR_TEXON"
-msgstr ""
-
-msgid "AMSTR_TEXOFF"
 msgstr ""
 
 msgid "AMSTR_MARKEDSPOT"
@@ -576,7 +467,6 @@ msgstr ""
 msgid "OB_FRIENDLY1"
 msgstr ""
 
-# English was changed to remove problematic pronoun referencing the killer
 msgid "OB_FRIENDLY2"
 msgstr ""
 
@@ -769,11 +659,9 @@ msgstr ""
 msgid "CC_ZOMBIE"
 msgstr ""
 
-# a.k.a. (former human) sergeant
 msgid "CC_SHOTGUN"
 msgstr ""
 
-# a.k.a. former commando
 msgid "CC_HEAVY"
 msgstr ""
 
@@ -1146,11 +1034,9 @@ msgstr ""
 msgid "FN_CHICKEN"
 msgstr ""
 
-# Wordplay: werewolf
 msgid "FN_BEAST"
 msgstr ""
 
-# Wordplay: sabre-tooth
 msgid "FN_CLINK"
 msgstr ""
 
@@ -1863,7 +1749,7 @@ msgid "TXT_SCANNER"
 msgstr ""
 
 msgid "TXT_NEEDMAP"
-msgstr "\n"
+msgstr ""
 
 msgid "TXT_PRISONPASS"
 msgstr ""
@@ -2072,11 +1958,9 @@ msgstr ""
 msgid "TAG_PUNCHDAGGER"
 msgstr ""
 
-# Crossbow with electric bolts
 msgid "TAG_STRIFECROSSBOW1"
 msgstr ""
 
-# Crossbow with poison bolts
 msgid "TAG_STRIFECROSSBOW2"
 msgstr ""
 
@@ -2095,11 +1979,9 @@ msgstr ""
 msgid "TAG_MAULER2"
 msgstr ""
 
-# High-explosive grenade launcher
 msgid "TAG_GLAUNCHER1"
 msgstr ""
 
-# White phosphorous grenade launcher 
 msgid "TAG_GLAUNCHER2"
 msgstr ""
 
@@ -2223,7 +2105,6 @@ msgstr ""
 msgid "TAG_AMMOSATCHEL"
 msgstr ""
 
-# In-game key list. Use short strings.
 msgid "TAG_BASEKEY"
 msgstr ""
 
@@ -2305,7 +2186,6 @@ msgstr ""
 msgid "TAG_NEWKEY5"
 msgstr ""
 
-# End of key list.
 msgid "TAG_ORACLEPASS"
 msgstr ""
 
@@ -2516,7 +2396,6 @@ msgstr ""
 msgid "TXT_FINDHELP"
 msgstr ""
 
-# As in for %u amount of money.
 msgid "TXT_TRADE"
 msgstr ""
 
@@ -2778,14 +2657,6 @@ msgstr ""
 "\n"
 
 msgctxt "chex"
-msgid "STSTR_DQDON"
-msgstr ""
-
-msgctxt "chex"
-msgid "STSTR_DQDOFF"
-msgstr ""
-
-msgctxt "chex"
 msgid "STSTR_FAADDED"
 msgstr ""
 
@@ -2828,7 +2699,6 @@ msgstr ""
 msgid "MNU_QUITGAME"
 msgstr ""
 
-# This text is extremely space limited!
 msgid "MNU_CHOOSESKILL"
 msgstr ""
 
@@ -3277,9 +3147,6 @@ msgstr ""
 msgid "CMPTMNU_SECTORSOUNDS"
 msgstr ""
 
-msgid "CMPTMNU_SOUNDCUTOFF"
-msgstr ""
-
 msgid "CMPTMNU_SOUNDTARGET"
 msgstr ""
 
@@ -3565,6 +3432,9 @@ msgstr ""
 msgid "AUTOMAPMNU_SHOWMAPLABEL"
 msgstr ""
 
+msgid "AUTOMAPMNU_MATCHSTATUSBAR"
+msgstr ""
+
 msgid "AUTOMAPMNU_DRAWMAPBACK"
 msgstr ""
 
@@ -3575,6 +3445,21 @@ msgid "AUTOMAPMNU_SHOWTRIGGERLINES"
 msgstr ""
 
 msgid "AUTOMAPMNU_SHOWTHINGSPRITES"
+msgstr ""
+
+msgid "AUTOMAPMNU_SHOWSEENITEMS"
+msgstr ""
+
+msgid "AUTOMAPMNU_SHOWSEENMONSTERS"
+msgstr ""
+
+msgid "AUTOMAPMNU_SHOWSEENCORPSES"
+msgstr ""
+
+msgid "AUTOMAPMNU_SHOWSEENFRIENDLIES"
+msgstr ""
+
+msgid "AUTOMAPMNU_SHOWSEENDECORATIONS"
 msgstr ""
 
 msgid "AUTOMAPMNU_PTOVERLAY"
@@ -3751,9 +3636,6 @@ msgstr ""
 msgid "DSPLYMNU_OLDTRANS"
 msgstr ""
 
-msgid "DSPLYMNU_TRANSSOUL"
-msgstr ""
-
 msgid "DSPLYMNU_FAKECONTRAST"
 msgstr ""
 
@@ -3907,9 +3789,6 @@ msgstr ""
 msgid "NETMNU_LOCALOPTIONS"
 msgstr ""
 
-msgid "NETMNU_MOVEPREDICTION"
-msgstr ""
-
 msgid "NETMNU_LINESPECIALPREDICTION"
 msgstr ""
 
@@ -3923,15 +3802,6 @@ msgid "NETMNU_HOSTOPTIONS"
 msgstr ""
 
 msgid "NETMNU_EXTRATICS"
-msgstr ""
-
-msgid "NETMNU_TICBALANCE"
-msgstr ""
-
-msgid "OPTVAL_ORIGINAL"
-msgstr ""
-
-msgid "OPTVAL_OPTIMIZED"
 msgstr ""
 
 msgid "OPTVAL_CLASSIC"
@@ -3961,10 +3831,6 @@ msgstr ""
 msgid "OPTVAL_CROSSFADE"
 msgstr ""
 
-# This setting is duplicated in order to allow for different grammatical
-# gender endings in the Russian language (and any other language that depends
-# on a grammatical gender system). In English, due to the lack of a
-# grammatical gender system, both option values are the same.
 msgid "OPTVAL_SMOOTH_1"
 msgstr ""
 
@@ -3989,6 +3855,9 @@ msgstr ""
 msgid "OPTVAL_BOTH"
 msgstr ""
 
+msgid "OPTVAL_MONSTERS"
+msgstr ""
+
 msgid "OPTVAL_ZDOOM"
 msgstr ""
 
@@ -3999,15 +3868,6 @@ msgid "OPTVAL_PLAYER"
 msgstr ""
 
 msgid "OPTVAL_MAP"
-msgstr ""
-
-msgid "OPTVAL_SCALETO640X400"
-msgstr ""
-
-msgid "OPTVAL_PIXELDOUBLE"
-msgstr ""
-
-msgid "OPTVAL_PIXELQUADRUPLE"
 msgstr ""
 
 msgid "OPTVAL_CURRENTWEAPON"
@@ -4103,15 +3963,6 @@ msgstr ""
 msgid "OPTVAL_NODOORS"
 msgstr ""
 
-msgid "OPTVAL_DOUBLE"
-msgstr ""
-
-msgid "OPTVAL_TRIPLE"
-msgstr ""
-
-msgid "OPTVAL_QUADRUPLE"
-msgstr ""
-
 msgid "OPTVAL_ITEMPICKUP"
 msgstr ""
 
@@ -4160,9 +4011,6 @@ msgstr ""
 msgid "OPTVAL_ZDOOM2063"
 msgstr ""
 
-msgid "OPTVAL_ALLUNACKNOWLEDGED"
-msgstr ""
-
 msgid "OPTVAL_ERRORS"
 msgstr ""
 
@@ -4184,12 +4032,6 @@ msgstr ""
 msgid "OPTVAL_SWDOOMTC"
 msgstr ""
 
-msgid "OPTVAL_DEDICATED"
-msgstr ""
-
-msgid "OPTVAL_INTEGRATED"
-msgstr ""
-
 msgid "OPTVAL_VANILLA"
 msgstr ""
 
@@ -4197,12 +4039,6 @@ msgid "OPTVAL_VTFZDOOM"
 msgstr ""
 
 msgid "OPTVAL_VTFVANILLA"
-msgstr ""
-
-msgid "OPTVAL_VTAZDOOM"
-msgstr ""
-
-msgid "OPTVAL_VTAVANILLA"
 msgstr ""
 
 msgid "OPTVAL_SMALL"
@@ -4298,16 +4134,10 @@ msgstr ""
 msgid "OPTSTR_CHEX"
 msgstr ""
 
-msgid "OPTSTR_NOSOUND"
-msgstr ""
-
 msgid "OPTSTR_NOINTERPOLATION"
 msgstr ""
 
 msgid "OPTSTR_SPLINE"
-msgstr ""
-
-msgid "OPTSTR_OPENAL"
 msgstr ""
 
 msgid "DSPLYMNU_GLOPT"
@@ -4322,12 +4152,6 @@ msgstr ""
 msgid "GLMNU_DYNLIGHT"
 msgstr ""
 
-msgid "GLMNU_PREFS"
-msgstr ""
-
-msgid "GLTEXMNU_TRIMSPREDGE"
-msgstr ""
-
 msgid "GLTEXMNU_SORTDRAWLIST"
 msgstr ""
 
@@ -4335,9 +4159,6 @@ msgid "GLLIGHTMNU_TITLE"
 msgstr ""
 
 msgid "GLLIGHTMNU_LIGHTSENABLED"
-msgstr ""
-
-msgid "GLLIGHTMNU_LIGHTDEFS"
 msgstr ""
 
 msgid "GLLIGHTMNU_LIGHTSPRITES"
@@ -4427,14 +4248,10 @@ msgstr ""
 msgid "OPTVAL_DARK"
 msgstr ""
 
-# This refers to the Doom Legacy port, not a legacy lighting style!
 msgid "OPTVAL_LEGACY"
 msgstr ""
 
 msgid "OPTVAL_SOFTWARE"
-msgstr ""
-
-msgid "OPTVAL_OPTIMAL"
 msgstr ""
 
 msgid "OPTVAL_YAXIS"
@@ -4512,9 +4329,6 @@ msgstr ""
 msgid "TCMNU_TITLE"
 msgstr ""
 
-msgid "TCMNU_TRUECOLOR"
-msgstr ""
-
 msgid "TCMNU_MINFILTER"
 msgstr ""
 
@@ -4524,16 +4338,12 @@ msgstr ""
 msgid "TCMNU_MIPMAP"
 msgstr ""
 
-msgid "TCMNU_DYNLIGHTS"
-msgstr ""
-
 msgid "AUTOMAPMNU_SHOWKEYS_ALWAYS"
 msgstr ""
 
 msgid "TXT_NO_TEAM_CHANGE"
 msgstr ""
 
-# %s is the player and gender sensitive
 msgid "TXT_JOINED_TEAM"
 msgstr ""
 
@@ -4564,11 +4374,6 @@ msgstr ""
 msgid "TXT_TOOOLDSG"
 msgstr ""
 
-# Shouldn’t this say “%e is the newest supported”?
-#
-# — Undead
-#
-# Ask Randi: The text is old. I won't change it.
 msgid "TXT_TOONEWSG"
 msgstr ""
 
@@ -4599,7 +4404,6 @@ msgstr ""
 msgid "TXT_SCREENSHOTERR"
 msgstr ""
 
-# As in paused by player %s.
 msgid "TXT_BY"
 msgstr ""
 
@@ -4613,9 +4417,6 @@ msgid "HUDMNU_CROSSHAIRON"
 msgstr ""
 
 msgid "MSGMNU_SUBTITLES"
-msgstr ""
-
-msgid "GLPREFMNU_PALTONENOGREY"
 msgstr ""
 
 msgid "HUDMNU_FONTOPTIONS"
@@ -4634,7 +4435,7 @@ msgid "DSPLYMNU_CUSTOMINVERTMAP"
 msgstr ""
 
 msgid "DSPLYMNU_CUSTOMINVERTC1"
-msgstr "\n"
+msgstr ""
 
 msgid "DSPLYMNU_CUSTOMINVERTC2"
 msgstr ""
@@ -4642,7 +4443,6 @@ msgstr ""
 msgid "DSPLYMNU_BOBFIRE"
 msgstr ""
 
-# HUD->Scaling Options
 msgid "SCALEMNU_SCALECLASSIC"
 msgstr ""
 
@@ -4658,16 +4458,9 @@ msgstr ""
 msgid "SCALEMNU_RATIO"
 msgstr ""
 
-# as in "Build engine". This should not be translated unless there is a
-# translated name for the engine
-msgid "OPTVAL_BUILD"
-msgstr ""
-
-# sv_alwaystally
 msgid "MISCMNU_ALWAYSTALLY"
 msgstr ""
 
-# this is '==0'
 msgid "OPTVAL_MODDEFINED"
 msgstr ""
 
@@ -4698,14 +4491,12 @@ msgstr ""
 msgid "MISCMNU_CLEANSTAT"
 msgstr ""
 
-# Called "citizens" according to Doomwiki
 msgid "TAG_STRIFEZOMBIE"
 msgstr ""
 
 msgid "TAG_CEILINGTURRET"
 msgstr ""
 
-# Names need to match the obituaries!
 msgid "TAG_CRUSADER"
 msgstr ""
 
@@ -4745,11 +4536,9 @@ msgstr ""
 msgid "DSPLYMNU_SPRITESHADOW"
 msgstr ""
 
-# Will enable sprite shadows for monster and player sprites
 msgid "OPTVAL_SPRSHADALWAYS"
 msgstr ""
 
-# the FOV slider
 msgid "DSPLYMNU_FOV"
 msgstr ""
 
@@ -4783,36 +4572,27 @@ msgstr ""
 msgid "ALTHUDMNU_SWAPHEALTHARMOR"
 msgstr ""
 
-# hud_oldscale
 msgid "SCALEMNU_HUD_OLDSCALE"
 msgstr ""
 
-# hud_scalefactor
 msgid "SCALEMNU_HUD_SCALEFACTOR"
 msgstr ""
 
-# Any Actor that only appears in co-op is disabled
 msgid "GMPLYMNU_COOPTHINGS"
 msgstr ""
 
-# Items that only appear in co-op are disabled
 msgid "GMPLYMNU_COOPITEMS"
 msgstr ""
 
-# Items are picked up client-side rather than fully taken by the client who
-# picked it up
 msgid "GMPLYMNU_LOCALITEMS"
 msgstr ""
 
-# Drops from Actors aren't picked up locally
 msgid "GMPLYMNU_NOLOCALDROP"
 msgstr ""
 
-# Disables autoloading save on death
 msgid "MISCMNU_RESTARTONDEATH"
 msgstr ""
 
-# Resets inventory on every map
 msgid "GMPLYMNU_PISTOLSTART"
 msgstr ""
 
@@ -4822,9 +4602,6 @@ msgstr ""
 msgid "CMPTMNU_FDTELEPORT"
 msgstr ""
 
-# Hardware Sprite Clipping mode that gives the illusion of a sprite being in a
-# different position than it really is, allowing it to be rendered under the
-# floor despite clipping
 msgid "OPTVAL_ANAMORPHIC"
 msgstr ""
 
@@ -4834,7 +4611,6 @@ msgstr ""
 msgid "ID24_GOTINCINERATOR"
 msgstr ""
 
-# Also known as Heatwave Generator.
 msgid "ID24_GOTCALAMITYBLADE"
 msgstr ""
 
@@ -4862,7 +4638,6 @@ msgstr ""
 msgid "ID24_CC_BANSHEE"
 msgstr ""
 
-# Also known as Plasmaguy.
 msgid "ID24_CC_SHOCKTROOPER"
 msgstr ""
 
@@ -4896,8 +4671,6 @@ msgstr ""
 msgid "AUTOMAPMNU_SHOWLEVELNAME"
 msgstr ""
 
-# As seen in Options - Customize Controls - Inventory for Heretic, Hexen and
-# Strife
 msgid "CNTRLMNU_INVENTORY_HOTKEYS"
 msgstr ""
 
@@ -4916,7 +4689,6 @@ msgstr ""
 msgid "OPTVAL_QUADRATIC"
 msgstr ""
 
-# The type of chat messages the player wants to be visible to them.
 msgid "NETMNU_CHATTYPE"
 msgstr ""
 
@@ -4929,22 +4701,18 @@ msgstr ""
 msgid "OPTVAL_GLOBALCHAT"
 msgstr ""
 
-# Disables /me functionality in chat when displaying.
 msgid "NETMNU_NOBOLDCHAT"
 msgstr ""
 
-# Turns off the sound that plays when someone receives a message.
 msgid "NETMNU_NOCHATSND"
 msgstr ""
 
-# Tries to make online games less stuttery.
 msgid "NETMNU_BALANCETICS"
 msgstr ""
 
 msgid "NETMNU_LIMITCONVO"
 msgstr ""
 
-# Helps stop things like e.g. door open/close spam when playing online.
 msgid "NETMNU_REPEATCOOLDOWN"
 msgstr ""
 
@@ -4954,7 +4722,6 @@ msgstr ""
 msgid "OPTVAL_HOSTONLY"
 msgstr ""
 
-# Type of vote system to use to bypass intermissions when playing online.
 msgid "NETMNU_READYTYPE"
 msgstr ""
 
@@ -4964,26 +4731,18 @@ msgstr ""
 msgid "OPTVAL_ANYONE"
 msgstr ""
 
-# If this percent of players or more are ready, starts a countdown when in
-# Vote intermission skip mode.
 msgid "NETMNU_READYPERCENT"
 msgstr ""
 
 msgid "NETMNU_READYCOUNTDOWN"
 msgstr ""
 
-# Forces a cool down between chat messages for all players when playing
-# online.
 msgid "NETMNU_CHATSLOMO"
-msgstr ""
-
-msgid "JOYMNU_HAPTRIGGERS"
 msgstr ""
 
 msgid "OPTMNU_HAPTICS"
 msgstr ""
 
-# How the engine should handle haptics in old mods
 msgid "HAPMNU_COMPAT"
 msgstr ""
 
@@ -4996,19 +4755,15 @@ msgstr ""
 msgid "HAPMNU_OPTIONS"
 msgstr ""
 
-# Rumble when using ui elements
 msgid "HAPMNU_OPT_MENU"
 msgstr ""
 
-# Rumble when doing things such as pressing buttons and firing weapon
 msgid "HAPMNU_OPT_ACTION"
 msgstr ""
 
-# Rumble when dying and getting hurt
 msgid "HAPMNU_OPT_DAMAGE"
 msgstr ""
 
-# Rumble from bumping into things, crossing lines, and quakes
 msgid "HAPMNU_OPT_WORLD"
 msgstr ""
 
@@ -5117,14 +4872,9 @@ msgstr ""
 msgid "TAG_CREDKEY"
 msgstr ""
 
-# Option to make the view weapon sprites be lit exactly as the sector's
-# brightness. Without this option, weapon sprites are generally brighter
-# compared to the sector's brightness
 msgid "GLPREFMNU_WPNPURELIGHT"
 msgstr ""
 
-# Mark the player as ready to advance during the intermission in multiplayer
-# games
 msgid "NET_CONTINUE_MKB"
 msgstr ""
 
@@ -5167,6 +4917,7 @@ msgstr ""
 msgid "ACCMNU_TOOLTIP_SCALE"
 msgstr ""
 
+#, fuzzy
 msgid "ACCMNU_TOOLTIP_EXAMPLE"
 msgstr ""
 "\n"
@@ -5228,15 +4979,6 @@ msgid "DSPLYMNU_BLACKPOINT"
 msgstr ""
 
 msgid "DSPLYMNU_TOOLTIP_BLACKPOINT"
-msgstr ""
-
-msgid "DSPLYMNU_WHITEPOINT"
-msgstr ""
-
-msgid "DSPLYMNU_TOOLTIP_WHITEPOINT"
-msgstr ""
-
-msgid "OPTMNU_RESETALL"
 msgstr ""
 
 msgid "DSPLYMNU_TOOLTIP_IMAGEADJUST_RESET"
@@ -5305,6 +5047,24 @@ msgstr ""
 msgid "CMPTMNU_AUTO"
 msgstr ""
 
+msgid "CMPTMNU_IGNOREWAD"
+msgstr ""
+
+msgid "CMPTMNU_MAP_YES"
+msgstr ""
+
+msgid "CMPTMNU_MAP_NO"
+msgstr ""
+
+msgid "CMPTMNU_AUTO_YES"
+msgstr ""
+
+msgid "CMPTMNU_MAP_YES_IGN"
+msgstr ""
+
+msgid "CMPTMNU_MAP_NO_IGN"
+msgstr ""
+
 msgid "DSPLYMNU_POWERUPFADE"
 msgstr ""
 
@@ -5312,4 +5072,302 @@ msgid "PICKER_PLAYERCLASS"
 msgstr ""
 
 msgid "OPTVAL_SBSLETTERBOX"
+msgstr ""
+
+msgid "OPTVAL_DIRECTMIX"
+msgstr ""
+
+msgid "OPTVAL_SUPERSTEREO"
+msgstr ""
+
+msgid "OPENALMNU_MUSICMODE"
+msgstr ""
+
+msgid "OPENALMNU_SUPERSTEREOWIDTH"
+msgstr ""
+
+msgid "CNTRLMNU_ADJUST_LIGHTS"
+msgstr ""
+
+msgid "OPTVAL_SMOOTH"
+msgstr ""
+
+msgid "TAG_MACIL"
+msgstr ""
+
+msgid "TAG_MAULER"
+msgstr ""
+
+msgid "TAG_GLAUNCHER"
+msgstr ""
+
+msgid "ACTION_OPENWADDIR"
+msgstr ""
+
+msgid "ACTION_OPENCONFIGDIR"
+msgstr ""
+
+msgid "OPTMNU_OPENWADS"
+msgstr ""
+
+msgid "SNDMNU_NOMIDIOPTIONS"
+msgstr ""
+
+msgid "CMPTMNU_EMULATEMIKOPORTALS"
+msgstr ""
+
+msgid "HUDMNU_CROSSHAIRCOLORFULL"
+msgstr ""
+
+msgid "HUDMNU_CROSSHAIRCOLORMAX"
+msgstr ""
+
+msgid "HUDMNU_CROSSHAIRCOLORS"
+msgstr ""
+
+msgid "HUDMNU_CROSSHAIRYOFFSET"
+msgstr ""
+
+msgid "VALFORMAT_DB"
+msgstr ""
+
+msgid "VALFORMAT_DB_P_METER"
+msgstr ""
+
+msgid "VALFORMAT_DEGREES"
+msgstr ""
+
+msgid "VALFORMAT_FPS"
+msgstr ""
+
+msgid "VALFORMAT_HZ"
+msgstr ""
+
+msgid "VALFORMAT_METER"
+msgstr ""
+
+msgid "VALFORMAT_MSECOND"
+msgstr ""
+
+msgid "VALFORMAT_MULTIPLIER"
+msgstr ""
+
+msgid "VALFORMAT_PERCENT"
+msgstr ""
+
+msgid "VALFORMAT_SECOND"
+msgstr ""
+
+msgid "MAPCOLORMNU_SECTORFILLALPHA"
+msgstr ""
+
+msgid "MAPCOLORMNU_SECTORFILLCOLOR"
+msgstr ""
+
+msgid "ACCMNU_DOUBLECLICK_THRESHOLD"
+msgstr ""
+
+msgid "ACCMNU_TOOLTIP_DOUBLECLICK_THRESHOLD"
+msgstr ""
+
+msgid "OPTVAL_VTAZDOOM"
+msgstr ""
+
+msgid "OPTVAL_VTAVANILLA"
+msgstr ""
+
+msgid "UPDATER_CHECK_FOR_UPDATES"
+msgstr ""
+
+msgid "UPDATER_PROMPT_TO_INSTALL"
+msgstr ""
+
+msgid "UPDATER_SETTINGS"
+msgstr ""
+
+msgid "UPDATER_INTERVAL"
+msgstr ""
+
+msgid "UPDATER_UPDATE_AVAILABLE"
+msgstr ""
+
+msgid "UPDATER_UPDATE_SKIP"
+msgstr ""
+
+msgid "UPDATER_TITLE"
+msgstr ""
+
+msgid "UPDATER_DISABLE"
+msgstr ""
+
+msgid "UPDATER_CHECK_FAILED"
+msgstr ""
+
+msgid "UPDATER_UPDATE_FAILED"
+msgstr ""
+
+msgid "UPDATER_YES_PROMPT"
+msgstr ""
+
+msgid "UPDATER_DISMISS_UPDATE"
+msgstr ""
+
+msgid "UPDATER_ASK_AUTO"
+msgstr "\n"
+
+msgid "UPDATER_ASK_INTERVAL"
+msgstr "\n"
+
+msgid "UPDATER_ZIP_FAIL"
+msgstr ""
+
+msgid "UPDATER_ZIP_ERROR"
+msgstr ""
+
+msgid "UPDATER_UPDATING"
+msgstr ""
+
+msgid "UPDATER_STARTING"
+msgstr ""
+
+msgid "UPDATER_SUCCESS"
+msgstr ""
+
+msgid "UPDATER_UP_TO_DATE"
+msgstr ""
+
+msgid "UPDATER_CANCELLED"
+msgstr ""
+
+msgid "UPDATER_INVALID_JSON"
+msgstr ""
+
+msgid "UPDATER_NOT_A_DIR"
+msgstr ""
+
+msgid "OPTVAL_DISABLE"
+msgstr ""
+
+msgid "OPTVAL_NOTIFY"
+msgstr ""
+
+msgid "OPTVAL_DAILY"
+msgstr ""
+
+msgid "OPTVAL_WEEKLY"
+msgstr ""
+
+msgid "OPTVAL_MONTHLY"
+msgstr ""
+
+msgid "TXT_DOWNLOADING"
+msgstr ""
+
+msgid "TXT_EXPERIMENTAL"
+msgstr ""
+
+msgid "TXT_UPDATE"
+msgstr ""
+
+msgid "TXT_UPDATED"
+msgstr ""
+
+msgid "TXT_CANCELLED"
+msgstr ""
+
+msgid "TXT_BACK"
+msgstr ""
+
+msgid "TXT_DISMISS"
+msgstr ""
+
+msgid "TXT_SKIP"
+msgstr ""
+
+msgid "TXT_CONFIRM"
+msgstr ""
+
+msgid "TXT_OK"
+msgstr ""
+
+msgid "CMPTMNU_TRANSFERSECRET"
+msgstr ""
+
+msgid "CMPTMNU_HITSCANSWITCHES"
+msgstr ""
+
+msgid "CMPTMNU_MONSTERPROJLINES"
+msgstr ""
+
+msgid "CMPTMNU_INFINITEMELEE"
+msgstr ""
+
+msgid "CMPTMNU_BOOMUSEBLOCKING"
+msgstr ""
+
+msgid "CMPTMNU_BOOMSCROLLSTRICT"
+msgstr ""
+
+msgid "CMPTMNU_NOSOULCEILBOUNCE"
+msgstr ""
+
+msgid "PICKER_THEME"
+msgstr ""
+
+msgid "OPTVAL_LIGHT"
+msgstr ""
+
+msgid "STSTR_DQD{ON|OFF}"
+msgstr ""
+
+msgid "STSTR_DQD2{ON|OFF}"
+msgstr ""
+
+msgid "STSTR_NC{ON|OFF}"
+msgstr ""
+
+msgid "STSTR_NC2{ON|OFF}"
+msgstr ""
+
+msgid "TXT_BUDDHA{ON|OFF}"
+msgstr ""
+
+msgid "TXT_BUDDHA2{ON|OFF}"
+msgstr ""
+
+msgid "TXT_CHEATPOWER{ON|OFF}"
+msgstr ""
+
+msgid "TXT_CHEATSOUND{ON|OFF}"
+msgstr ""
+
+msgid "TXT_CHEATTICKER{ON|OFF}"
+msgstr ""
+
+msgid "TXT_FREEZE{ON|OFF}"
+msgstr ""
+
+msgid "TXT_LEADBOOTS{ON|OFF}"
+msgstr ""
+
+msgid "TXT_NOTARGET_{ON|OFF}"
+msgstr ""
+
+msgid "TXT_CHASECAM_{ON|OFF}"
+msgstr ""
+
+msgid "AMSTR_FOLLOW{ON|OFF}"
+msgstr ""
+
+msgid "AMSTR_GRID{ON|OFF}"
+msgstr ""
+
+msgid "AMSTR_TEX{ON|OFF}"
+msgstr ""
+
+msgctxt "chex"
+msgid "STSTR_DQD{ON|OFF}"
+msgstr ""
+
+msgid "MSG{ON|OFF}"
 msgstr ""

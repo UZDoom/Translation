@@ -2,18 +2,15 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: 1.0\n"
-"PO-Revision-Date: 2026-02-17 23:10+0000\n"
-"Last-Translator: Marcus Minhorst <marcus.minhorst@gmail.com>\n"
-"Language-Team: Romanian <https://hosted.weblate.org/projects/uzdoom/zdoom-"
-"engine-strings/ro/>\n"
+"PO-Revision-Date: 2026-09-25 09:52+0000\n"
+"Last-Translator: Automatic translation add-on <noreply-addon-autotranslate@weblate.org>\n"
+"Language-Team: Romanian <https://hosted.weblate.org/projects/uzdoom/zdoom-engine-strings/ro/>\n"
 "Language: ro\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
-"20)) ? 1 : 2;\n"
-"X-Generator: Weblate 5.16.1-dev\n"
-"X-HeaderCode: ro\n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < 20)) ? 1 : 2;\n"
+"X-Generator: Weblate 2026.10.dev0\n"
 
 msgid "PRESSKEY"
 msgstr "Apasă o tastă."
@@ -22,7 +19,7 @@ msgid "SECRETMESSAGE"
 msgstr "Ai găsit un secret!"
 
 msgid "D_DEVSTR"
-msgstr "Modul inutil ACTIVAT."
+msgstr "Modul inutil: PORNIT"
 
 #, fuzzy
 msgid "QUITMSG"
@@ -36,26 +33,26 @@ msgid "LOADNET"
 msgstr ""
 "Nu poți face o încărcare în timpul unui joc în rețea!\n"
 "\n"
-"Apasă orice tastă."
+"Apasă o tastă."
 
 msgid "QLOADNET"
 msgstr ""
-"Nu poți face o încărcare rapidă în\n"
-"timpul unui joc în rețea!\n"
-"Apasă orice tastă."
+"Nu poți face o încărcare rapidă în timpul unui joc în rețea!\n"
+"\n"
+"Apasă o tastă."
 
 msgid "QSAVESPOT"
 msgstr ""
 "Nu ai ales un slot pentru încărcare rapidă încă!\n"
 "\n"
-"Apasă orice tastă."
+"Apasă o tastă."
 
 msgid "NEWGAME"
 msgstr ""
 "Nu poți începe un joc nou în timpul unui joc în\n"
 "rețea.\n"
 "\n"
-"Apasă orice tastă."
+"Apasă o tastă."
 
 msgid "NIGHTMARE"
 msgstr ""
@@ -70,13 +67,13 @@ msgstr ""
 "\n"
 "Trebuie să comanzi întreaga trilogie.\n"
 "\n"
-"Apasă orice tastă."
+"Apasă o tastă."
 
 msgid "NETEND"
 msgstr ""
 "Nu poți încheia brusc o sesiune în rețea!\n"
 "\n"
-"Apasă orice tastă."
+"Apasă o tastă."
 
 msgid "ENDGAME"
 msgstr ""
@@ -99,6 +96,7 @@ msgstr ""
 "Te rog nu ieși, mai sunt\n"
 "demoni care trebuie prăjiți!"
 
+#, fuzzy
 msgid "QUITMSG2"
 msgstr ""
 "S-o lăsăm baltă—\n"
@@ -114,6 +112,7 @@ msgstr ""
 "Încerci să spui că-ți place sistemul DOS mai mult\n"
 "decât de mine, așa-i?"
 
+#, fuzzy
 msgid "QUITMSG5"
 msgstr ""
 "Nu pleca încă—e un\n"
@@ -156,6 +155,7 @@ msgstr ""
 "Uite, amice, pleci acum și renunți la numărul de\n"
 "cadavre!"
 
+#, fuzzy
 msgid "QUITMSG13"
 msgstr ""
 "Doar pleacă. Când te întorci o să te aștept cu o\n"
@@ -176,6 +176,7 @@ msgstr ""
 "Carnagiu întrerupt…\n"
 "Ce mai tachinare!"
 
+#, fuzzy
 msgid "QUITMSG17"
 msgstr ""
 "Dar tu ești speranța\n"
@@ -205,6 +206,7 @@ msgstr ""
 "Nu ieși acum, încă mai\n"
 "sunt flemoizi liberi!"
 
+#, fuzzy
 msgid "QUITMSG24"
 msgstr ""
 "Nu renunța—flemoizii\n"
@@ -286,35 +288,11 @@ msgstr "Schimbă Muzica"
 msgid "STSTR_NOMUS"
 msgstr "Selecție Imposibilă"
 
-msgid "STSTR_DQDON"
-msgstr "Modul Invincibil PORNIT"
-
-msgid "STSTR_DQDOFF"
-msgstr "Modul Invincibil OPRIT"
-
-msgid "STSTR_DQD2ON"
-msgstr "Analfabetismul total este PORNIT"
-
-msgid "STSTR_DQD2OFF"
-msgstr "Analfabetismul total este OPRIT"
-
 msgid "STSTR_KFAADDED"
 msgstr "Muniția pentru fericire a fost reumplută"
 
 msgid "STSTR_FAADDED"
 msgstr "Muniție reîncărcată (fără chei)"
-
-msgid "STSTR_NCON"
-msgstr "Modul fără Coliziune PORNIT"
-
-msgid "STSTR_NCOFF"
-msgstr "Modul fără Coliziune OPRIT"
-
-msgid "STSTR_NC2ON"
-msgstr "Modul fără Coliziune 2 PORNIT"
-
-msgid "STSTR_NC2OFF"
-msgstr "Modul fără Coliziune 2 OPRIT"
 
 # “inVuln”: Invulnerability sphere
 # “Str”: Berserk
@@ -336,50 +314,18 @@ msgstr "…nu e de rahat - GM"
 msgid "STSTR_CLEV"
 msgstr "Schimbare Hartă…"
 
-msgid "TXT_BUDDHAON"
-msgstr "Modul Buddha PORNIT"
-
-msgid "TXT_BUDDHAOFF"
-msgstr "Modul Buddha OPRIT"
-
-msgid "TXT_BUDDHA2ON"
-msgstr "Modul Buddha Suprem PORNIT"
-
-msgid "TXT_BUDDHA2OFF"
-msgstr "Modul Buddha Suprem OPRIT"
-
-msgid "TXT_CHEATPOWERON"
-msgstr "Putere PORNIT"
-
-msgid "TXT_CHEATPOWEROFF"
-msgstr "Putere OPRIT"
-
 msgid "TXT_CHEATHEALTH"
 msgstr "Sănătate întreagă"
 
 msgid "TXT_CHEATKEYS"
 msgstr "Toate cheile"
 
-#, fuzzy
-msgid "TXT_CHEATSOUNDON"
-msgstr "Debug sunet activat"
-
-#, fuzzy
-msgid "TXT_CHEATSOUNDOFF"
-msgstr "Debug sunet dezactivat"
-
 msgid "TXT_CHEATIDDQD"
 msgstr "Încerci să trișezi, ei? Acum mori!"
 
-msgid "TXT_CHEATIDKFA"
-msgstr "Trișor - Nu meriți arme"
-
-msgid "TXT_CHEATTICKERON"
-msgstr "Ticăitoare activată"
-
 #, fuzzy
-msgid "TXT_CHEATTICKEROFF"
-msgstr "Ticăitoare dezactivată"
+msgid "TXT_CHEATIDKFA"
+msgstr "Trișor—Nu meriți arme"
 
 msgid "TXT_CHEATARTIFACTS3"
 msgstr "Ai ce trebuie"
@@ -390,16 +336,8 @@ msgstr "Ai Atingerea lui Midas, dragule"
 msgid "TXT_GOTSTUFF"
 msgstr "Ai tot ce-ți trebuie!"
 
-msgid "TXT_FREEZEON"
-msgstr "Modul înghețat pornit"
-
-#, fuzzy
-msgid "TXT_FREEZEOFF"
-msgstr "Modul înghețat oprit"
-
-#, fuzzy
 msgid "TXT_STRANGE"
-msgstr "Te simți ciudat..."
+msgstr "Te simți ciudat…"
 
 msgid "TXT_STRANGER"
 msgstr "Te simți și mai ciudat."
@@ -407,36 +345,17 @@ msgstr "Te simți și mai ciudat."
 msgid "TXT_NOTSTRANGE"
 msgstr "Ți-ai revenit în simțiri."
 
-msgid "TXT_LEADBOOTSON"
-msgstr "Bocanci de plumb activați"
-
-#, fuzzy
-msgid "TXT_LEADBOOTSOFF"
-msgstr "Bocanci de plumb dezactivați"
-
 msgid "TXT_LIGHTER"
 msgstr "Te simți mai ușor"
 
 msgid "TXT_GRAVITY"
 msgstr "Gravitația te trage în jos"
 
-msgid "TXT_NOTARGET_ON"
-msgstr "Modul Ascuns PORNIT"
-
-msgid "TXT_NOTARGET_OFF"
-msgstr "Modul Ascuns OPRIT"
-
 msgid "TXT_ANUBIS_ON"
 msgstr "\"Tremură de Frică!\""
 
 msgid "TXT_ANUBIS_OFF"
 msgstr "Gata cu Armura de Căpcăun"
-
-msgid "TXT_CHASECAM_ON"
-msgstr "Perspectivă la Persoana a 3-a PORNITĂ"
-
-msgid "TXT_CHASECAM_OFF"
-msgstr "Perspectivă la Persoana a 3-a OPRITĂ"
 
 msgid "TXT_BADDIE_KILLED"
 msgstr "1 slab ucis"
@@ -459,27 +378,8 @@ msgstr "Toate Artefactele!"
 msgid "TXT_WHAT_KILL"
 msgstr "Ce vrei să ucizi în afara jocului?"
 
-#, fuzzy
 msgid "TXT_NOT_FROZEN"
-msgstr "Proprietăți jucători înghețați DEZACTIVATE"
-
-msgid "AMSTR_FOLLOWOFF"
-msgstr "Mod Urmărire OPRIT"
-
-msgid "AMSTR_FOLLOWON"
-msgstr "Mod Urmărire PORNIT"
-
-msgid "AMSTR_GRIDON"
-msgstr "Grilă ACTIVATĂ"
-
-msgid "AMSTR_GRIDOFF"
-msgstr "Grilă DEZACTIVATĂ"
-
-msgid "AMSTR_TEXON"
-msgstr "Modul Texturat ACTIVAT"
-
-msgid "AMSTR_TEXOFF"
-msgstr "Modul Netexturat DEZACTIVAT"
+msgstr "Proprietăți jucători înghețați: OPRITE"
 
 msgid "AMSTR_MARKEDSPOT"
 msgstr "Loc Marcat"
@@ -674,9 +574,7 @@ msgid "GOTSTIM"
 msgstr "Ai ridicat un kit de prim-ajutor mic."
 
 msgid "GOTMEDINEED"
-msgstr ""
-"Ai ridicat un kit de prim-ajutor de care CHIAR aveai\n"
-"nevoie!"
+msgstr "Ai ridicat un kit de prim-ajutor de care CHIAR aveai nevoie!"
 
 msgid "GOTMEDIKIT"
 msgstr "Ai ridicat un kit de prim-ajutor."
@@ -826,7 +724,7 @@ msgid "PD_BLUEC"
 msgstr "Ai nevoie de un card albastru pentru a activa ușa"
 
 msgid "PD_REDC"
-msgstr "Ai nevoie de un card galben pentru a activa ușa"
+msgstr "Ai nevoie de un card roșu pentru a activa ușa"
 
 msgid "PD_YELLOWC"
 msgstr "Ai nevoie de un card galben pentru a activa ușa"
@@ -860,6 +758,7 @@ msgstr ""
 msgid "CC_LOST"
 msgstr "Suflet Pierdut"
 
+#, fuzzy
 msgid "CC_CACO"
 msgstr "Cacodemon"
 
@@ -1310,9 +1209,7 @@ msgid "OB_IRONLICH"
 msgstr "%o a fost devastat de cadavrul de fier."
 
 msgid "OB_IRONLICHHIT"
-msgstr ""
-"%o s-a apropiat prea mult de un \n"
-"cadavru de fier."
+msgstr "%o s-a apropiat prea mult de un cadavru de fier."
 
 msgid "OB_BONEKNIGHT"
 msgstr "%o a primit un topor de la războinicul nemort."
@@ -1369,17 +1266,13 @@ msgid "OB_MPPSTAFF"
 msgstr "%o a fost făcut felii de bastonul încărcat al lui %k."
 
 msgid "OB_MPPGAUNTLETS"
-msgstr ""
-"%o a fost stors până la ultima picătură de sânge\n"
-"de mănușile lui %k."
+msgstr "%o a fost stors până la ultima picătură de sânge de mănușile lui %k."
 
 msgid "OB_MPPGOLDWAND"
 msgstr "%o a fost luat cu asalt de togaiul lui %k."
 
 msgid "OB_MPPCROSSBOW"
-msgstr ""
-"%o a fost pus la proțap de arbaleta lui\n"
-"%k."
+msgstr "%o a fost pus la proțap de arbaleta lui %k."
 
 msgid "OB_MPPBLASTER"
 msgstr "%k a fost făcut bucăți de gheara lui %k."
@@ -1868,9 +1761,7 @@ msgid "OB_MPMWEAPLIGHTNING"
 msgstr "%o a avut parte de o revelație șocantă de la %k."
 
 msgid "OB_MPMWEAPBLOODSCOURGE"
-msgstr ""
-"%o a fost ras de pe fața universului de\n"
-"Flagelul lui %k."
+msgstr "%o a fost ras de pe fața universului de Flagelul lui %k."
 
 msgid "TXT_METALARMOR"
 msgstr "Ai ridicat Armura de Metal."
@@ -1944,7 +1835,6 @@ msgstr "Ai ridicat Minereul de Degnin."
 msgid "TXT_SCANNER"
 msgstr "Ai ridicat scannerul."
 
-#, fuzzy
 msgid "TXT_NEEDMAP"
 msgstr "Scannerul nu poate funcționa fără o hartă!"
 
@@ -2089,17 +1979,14 @@ msgstr "Ai ridicat bolțurile electrice."
 msgid "TXT_AMMOSATCHEL"
 msgstr "Ai ridicat sacoșa de muniție."
 
-#, fuzzy
 msgid "MSG_TALISMANRED"
-msgstr "Ai sentimentul că nu trebuia atinsă..."
+msgstr "Ai sentimentul că nu trebuia atinsă…"
 
-#, fuzzy
 msgid "MSG_TALISMANGREEN"
-msgstr "Orice ar fi, nu are ce căuta în lumea asta..."
+msgstr "Orice ar fi, nu are ce căuta în lumea asta…"
 
-#, fuzzy
 msgid "MSG_TALISMANBLUE"
-msgstr "Trebuie să fie bun la ceva..."
+msgstr "Trebuie să fie bun la ceva…"
 
 msgid "MSG_TALISMANPOWER"
 msgstr "Ai super forță!"
@@ -2186,7 +2073,7 @@ msgstr "Sfâșietor"
 msgid "TAG_GLAUNCHER1"
 msgstr "Lansator de Grenade"
 
-# White phosphorous grenade launcher 
+# White phosphorous grenade launcher
 msgid "TAG_GLAUNCHER2"
 msgstr "Lansator de Grenade"
 
@@ -2526,9 +2413,7 @@ msgid "OB_MPPOISONBOLT"
 msgstr "%o a primit o doză letală din furia lui %k."
 
 msgid "OB_MPASSAULTGUN"
-msgstr ""
-"%o a fost umplut de găuri de pușca lui\n"
-"%k."
+msgstr "%o a fost umplut de găuri de pușca lui %k."
 
 msgid "OB_MPMINIMISSILELAUNCHER"
 msgstr "%o a înghițit proiectilul lui %k."
@@ -2585,10 +2470,10 @@ msgid "TXT_KILLED_LOREMASTER"
 msgstr "L-ai omorât pe Maestrul Cunoștințelor!"
 
 msgid "TXT_YOUFOOL"
-msgstr "Nesăbuitule! Ai declanșat alarma!"
+msgstr "Nesăbuitule! Ai declanșat alarma."
 
 msgid "TXT_YOUREDEAD"
-msgstr "Ești mort! Ai declanșat alarma!"
+msgstr "Ești mort! Ai declanșat alarma."
 
 msgid "TXT_HAVEENOUGH"
 msgstr "Pare că ai destule!"
@@ -2596,13 +2481,11 @@ msgstr "Pare că ai destule!"
 msgid "TXT_GOAWAY"
 msgstr "Pleacă!"
 
-#, fuzzy
 msgid "TXT_COMM0"
-msgstr "Mesaj în recepționare..."
+msgstr "Mesaj în recepționare…"
 
-#, fuzzy
 msgid "TXT_COMM1"
-msgstr "Recepționare mesaj de la BlackBird..."
+msgstr "Recepționare mesaj de la BlackBird…"
 
 msgid "TXT_FINDHELP"
 msgstr "Găsește ajutor"
@@ -2611,13 +2494,11 @@ msgstr "Găsește ajutor"
 msgid "TXT_TRADE"
 msgstr "pentru %u"
 
-#, fuzzy
 msgid "GOTCHEXARMOR"
-msgstr "Ai ridicat Armura Chex(R)."
+msgstr "Ai ridicat Armura Chex®."
 
-#, fuzzy
 msgid "GOTSUPERCHEXARMOR"
-msgstr "Ai ridicat Super Armura Chex(R)!"
+msgstr "Ai ridicat Super Armura Chex®!"
 
 msgid "GOTWATER"
 msgstr "Ai ridicat un pahar de apă."
@@ -2650,7 +2531,7 @@ msgid "GOTSLIMESUIT"
 msgstr "Ai ridicat un Costum Rezistent la Mâzgă"
 
 msgid "GOTCHEXMAP"
-msgstr "Ai ridicat o Hartă Computerizată a Zonei."
+msgstr "Ai ridicat o Hartă Computerizată a Zonei"
 
 msgid "GOTZORCHRECHARGE"
 msgstr "Ai ridicat o mini încărcătură pentru zorch."
@@ -2668,9 +2549,7 @@ msgid "GOTPHASINGZORCHERRECHARGE"
 msgstr "Ai ridicat o încărcătură fazată pentru zorcher"
 
 msgid "GOTPHASINGZORCHERPACK"
-msgstr ""
-"Ai ridicat un pachet de încărcături fazate pentru \n"
-"zorcher."
+msgstr "Ai ridicat un pachet de încărcături fazate pentru zorcher."
 
 msgid "GOTLARGEZORCHERRECHARGE"
 msgstr "Ai ridicat o încărcătură mare pentru zorcher."
@@ -2793,7 +2672,6 @@ msgstr ""
 msgid "CHUSTR_E1M5"
 msgstr "E1M5: Cavernele lui Bazoik"
 
-#, fuzzy
 msgid "CE1TEXT"
 msgstr ""
 "Misiune îndeplinită.\n"
@@ -2805,7 +2683,7 @@ msgstr ""
 "\n"
 "\n"
 "\n"
-"Apasă Escape pentru a continua..."
+"Apasă Escape pentru a continua…"
 
 msgid "CE2TEXT"
 msgstr "Ai reușit!"
@@ -2816,11 +2694,12 @@ msgstr "Bună treabă!"
 msgid "CE4TEXT"
 msgstr ""
 
+#, fuzzy
 msgid "CLOADNET"
 msgstr ""
 "Nu poți face o încărcare în timpul unei căutări!\n"
 "\n"
-"Apasă orice tastă."
+"Apasă o tastă."
 
 msgctxt "chex"
 msgid "QSPROMPT"
@@ -2836,7 +2715,7 @@ msgid "QLOADNET"
 msgstr ""
 "Nu poți faci o încărcare rapidă în timpul unei căutări!\n"
 "\n"
-"Apasă orice tastă."
+"Apasă o tastă."
 
 msgctxt "chex"
 msgid "QLPROMPT"
@@ -2849,9 +2728,10 @@ msgstr ""
 
 msgid "CNEWGAME"
 msgstr ""
-"Nu poți începe o căutare nouă în timpul unei căutări!\n"
+"Nu poți începe o căutare nouă\n"
+"în timpul unei căutări!\n"
 "\n"
-"Apasă orice tastă."
+"Apasă o tastă."
 
 msgid "CNIGHTMARE"
 msgstr ""
@@ -2860,21 +2740,20 @@ msgstr ""
 "\n"
 "Apasă Y sau N."
 
-#, fuzzy
 msgid "CSWSTRING"
 msgstr ""
-"Acesta este Chex(R) Quest, pentru mai multe\n"
+"Acesta este Chex® Quest, pentru mai multe\n"
 "\n"
 "niveluri vizitează www.chexquest.com.\n"
 "\n"
-"Apasă orice tastă."
+"Apasă o tastă."
 
 msgctxt "chex"
 msgid "NETEND"
 msgstr ""
 "Nu poți încheia brusc o căutare în rețea!\n"
 "\n"
-"Apasă orice tastă."
+"Apasă o tastă."
 
 msgctxt "chex"
 msgid "ENDGAME"
@@ -2884,14 +2763,6 @@ msgstr ""
 "Apasă Y sau N."
 
 msgctxt "chex"
-msgid "STSTR_DQDON"
-msgstr "Modul Invincibil ACTIVAT"
-
-msgctxt "chex"
-msgid "STSTR_DQDOFF"
-msgstr "Modul Invincibil DEZACTIVAT"
-
-msgctxt "chex"
 msgid "STSTR_FAADDED"
 msgstr "Zorcher Adăugat"
 
@@ -2899,10 +2770,9 @@ msgctxt "chex"
 msgid "STSTR_KFAADDED"
 msgstr "Super Lingură Adăugată"
 
-#, fuzzy
 msgctxt "chex"
 msgid "STSTR_CHOPPERS"
-msgstr "... Mănâncă Chex(R)!"
+msgstr "…Mănâncă Chex®!"
 
 msgctxt "chex"
 msgid "AMMO_CLIP"
@@ -3338,7 +3208,7 @@ msgid "CMPTMNU_NOPASSOVER"
 msgstr "Actorii au înălțime infinită"
 
 msgid "CMPTMNU_BOOMSCROLL"
-msgstr "Elementele derulante BOOM sunt aditive"
+msgstr "Elementele derulante Boom sunt aditive"
 
 msgid "CMPTMNU_BADANGLES"
 msgstr "Interzice deplasarea liniară NSEW"
@@ -3373,6 +3243,7 @@ msgstr "Inversare sortare sprite-uri"
 msgid "CMPTMNU_SOUNDBEHAVIOR"
 msgstr "Comportament Sunet"
 
+#, fuzzy
 msgid "CMPTMNU_SOUNDSLOTS"
 msgstr "Taie sunetul pentru trucul BFG-ului silențios"
 
@@ -3384,9 +3255,6 @@ msgstr "Podelele care se mișcă instant nu sunt silențioase"
 
 msgid "CMPTMNU_SECTORSOUNDS"
 msgstr "Sunetele sectoarelor au ca sursă centrul"
-
-msgid "CMPTMNU_SOUNDCUTOFF"
-msgstr "Sunetele se opresc când actorul sursă dispare"
 
 msgid "CMPTMNU_SOUNDTARGET"
 msgstr "Procesare originală pentru sursele de sunet"
@@ -3407,7 +3275,7 @@ msgid "CMPTMNU_EXPLODE1"
 msgstr "Fără împingere verticală la explozii"
 
 msgid "CMPTMNU_EXPLODE2"
-msgstr "Utilizează comportamentul original la explozii"
+msgstr "Utilizează comportamentul original al exploziilor din Doomie"
 
 msgid "PLYRMNU_RED"
 msgstr "Roșu"
@@ -3859,9 +3727,6 @@ msgstr "Mod efect de strălucire"
 msgid "DSPLYMNU_OLDTRANS"
 msgstr "Transparență Clasică"
 
-msgid "DSPLYMNU_TRANSSOUL"
-msgstr "Transparență Suflete Pierdute"
-
 msgid "DSPLYMNU_FAKECONTRAST"
 msgstr "Utilizează contrast fals"
 
@@ -4015,9 +3880,6 @@ msgstr "Setări de Rețea"
 msgid "NETMNU_LOCALOPTIONS"
 msgstr "Setări Locale"
 
-msgid "NETMNU_MOVEPREDICTION"
-msgstr "Anticipare mișcare"
-
 msgid "NETMNU_LINESPECIALPREDICTION"
 msgstr "Anticipează acționarea liniilor"
 
@@ -4032,15 +3894,6 @@ msgstr "Setări gazdă"
 
 msgid "NETMNU_EXTRATICS"
 msgstr "Ticăituri suplimentare"
-
-msgid "NETMNU_TICBALANCE"
-msgstr "Întârzierea echilibrării"
-
-msgid "OPTVAL_ORIGINAL"
-msgstr ""
-
-msgid "OPTVAL_OPTIMIZED"
-msgstr "Optimizat"
 
 msgid "OPTVAL_CLASSIC"
 msgstr "Clasic (Mai rapid)"
@@ -4098,25 +3951,16 @@ msgid "OPTVAL_BOTH"
 msgstr "Ambele"
 
 msgid "OPTVAL_ZDOOM"
-msgstr ""
+msgstr "ZDoom"
 
 msgid "OPTVAL_STRIFE"
-msgstr ""
+msgstr "Strife"
 
 msgid "OPTVAL_PLAYER"
 msgstr "Jucător"
 
 msgid "OPTVAL_MAP"
 msgstr "Hartă"
-
-msgid "OPTVAL_SCALETO640X400"
-msgstr "Dimensionare la 640x480"
-
-msgid "OPTVAL_PIXELDOUBLE"
-msgstr "Dublare pixeli"
-
-msgid "OPTVAL_PIXELQUADRUPLE"
-msgstr "Împătrire pixeli"
 
 msgid "OPTVAL_CURRENTWEAPON"
 msgstr "Arma curentă"
@@ -4211,15 +4055,6 @@ msgstr "Doar culori definite de hartă"
 msgid "OPTVAL_NODOORS"
 msgstr "Cu excepția ușilor"
 
-msgid "OPTVAL_DOUBLE"
-msgstr "Dublu"
-
-msgid "OPTVAL_TRIPLE"
-msgstr "Triplu"
-
-msgid "OPTVAL_QUADRUPLE"
-msgstr "Cvadruplu"
-
 msgid "OPTVAL_ITEMPICKUP"
 msgstr "Ridicare Obiecte"
 
@@ -4236,40 +4071,37 @@ msgid "OPTVAL_ONLYMONSTERS"
 msgstr "Doar monștrilor"
 
 msgid "OPTVAL_HEXEN"
-msgstr ""
+msgstr "Hexen"
 
 msgid "OPTVAL_OLD"
 msgstr "Vechi"
 
 msgid "OPTVAL_DOOM"
-msgstr ""
+msgstr "Doom"
 
 msgid "OPTVAL_DOOMSTRICT"
 msgstr ""
 
 msgid "OPTVAL_BOOM"
-msgstr ""
+msgstr "Boom"
 
 msgid "OPTVAL_BOOMSTRICT"
 msgstr ""
 
 msgid "OPTVAL_MBF"
-msgstr ""
+msgstr "MBF"
 
 msgid "OPTVAL_MBFSTRICT"
 msgstr ""
 
 msgid "OPTVAL_MBF21"
-msgstr ""
+msgstr "MBF21"
 
 msgid "OPTVAL_MBF21STRICT"
 msgstr ""
 
 msgid "OPTVAL_ZDOOM2063"
 msgstr ""
-
-msgid "OPTVAL_ALLUNACKNOWLEDGED"
-msgstr "Toate necunoscute"
 
 msgid "OPTVAL_ERRORS"
 msgstr "Erori"
@@ -4287,16 +4119,10 @@ msgid "OPTVAL_HWPOLY"
 msgstr "Accelerat Hardware"
 
 msgid "OPTVAL_SWDOOM"
-msgstr "Software"
+msgstr "Randare software Doom"
 
 msgid "OPTVAL_SWDOOMTC"
 msgstr "Software Color Complet"
-
-msgid "OPTVAL_DEDICATED"
-msgstr "De înaltă Performanță"
-
-msgid "OPTVAL_INTEGRATED"
-msgstr "Economie de Energie"
 
 msgid "OPTVAL_VANILLA"
 msgstr "Original"
@@ -4306,12 +4132,6 @@ msgstr "ZDoom (Forțat)"
 
 msgid "OPTVAL_VTFVANILLA"
 msgstr "Original (Forțat)"
-
-msgid "OPTVAL_VTAZDOOM"
-msgstr "Auto (ZDoom preferat)"
-
-msgid "OPTVAL_VTAVANILLA"
-msgstr "Auto (Original preferat)"
 
 msgid "OPTVAL_SMALL"
 msgstr "Mic"
@@ -4401,13 +4221,10 @@ msgid "C_TEAL"
 msgstr "\\czMare"
 
 msgid "OPTSTR_HERETIC"
-msgstr ""
+msgstr "Heretic"
 
 msgid "OPTSTR_CHEX"
-msgstr ""
-
-msgid "OPTSTR_NOSOUND"
-msgstr "Fără Sunet"
+msgstr "Chex®"
 
 msgid "OPTSTR_NOINTERPOLATION"
 msgstr "Fără interpolare"
@@ -4415,26 +4232,17 @@ msgstr "Fără interpolare"
 msgid "OPTSTR_SPLINE"
 msgstr ""
 
-msgid "OPTSTR_OPENAL"
-msgstr ""
-
 msgid "DSPLYMNU_GLOPT"
-msgstr "Setări Mod OpenGL"
+msgstr "Rendare Hardware"
 
 msgid "DSPLYMNU_SWOPT"
-msgstr "Setări Mod Software"
+msgstr "Rendare Software"
 
 msgid "GLMNU_TITLE"
-msgstr "Setări Rendare OpenGL"
+msgstr "Setări Rendare Hardware"
 
 msgid "GLMNU_DYNLIGHT"
 msgstr "Setări Lumini Dinamice"
-
-msgid "GLMNU_PREFS"
-msgstr "Preferințe"
-
-msgid "GLTEXMNU_TRIMSPREDGE"
-msgstr "Tundere margini sprite-uri"
 
 msgid "GLTEXMNU_SORTDRAWLIST"
 msgstr "Sortează listele de texturi"
@@ -4442,11 +4250,9 @@ msgstr "Sortează listele de texturi"
 msgid "GLLIGHTMNU_TITLE"
 msgstr "Lumini Dinamice"
 
+#, fuzzy
 msgid "GLLIGHTMNU_LIGHTSENABLED"
 msgstr "Lumini Dinamice (Hardware)"
-
-msgid "GLLIGHTMNU_LIGHTDEFS"
-msgstr "Activează definițiile pentru lumini"
 
 msgid "GLLIGHTMNU_LIGHTSPRITES"
 msgstr "Luminile afectează sprite-urile"
@@ -4542,9 +4348,6 @@ msgstr ""
 msgid "OPTVAL_SOFTWARE"
 msgstr ""
 
-msgid "OPTVAL_OPTIMAL"
-msgstr "Optim"
-
 msgid "OPTVAL_YAXIS"
 msgstr "Axa Y"
 
@@ -4620,9 +4423,6 @@ msgstr "Setări Mod Culori Complete"
 msgid "TCMNU_TITLE"
 msgstr "Setări Mod Culori Complete"
 
-msgid "TCMNU_TRUECOLOR"
-msgstr "Putere Mod Culori Complete"
-
 msgid "TCMNU_MINFILTER"
 msgstr "Filtru liniar la micșorare"
 
@@ -4631,9 +4431,6 @@ msgstr "Filtru liniar la mărire"
 
 msgid "TCMNU_MIPMAP"
 msgstr "Aplicați mipmapping"
-
-msgid "TCMNU_DYNLIGHTS"
-msgstr "Lumini Dinamice (Software)"
 
 msgid "AUTOMAPMNU_SHOWKEYS_ALWAYS"
 msgstr "Afișează mereu cheile"
@@ -4646,7 +4443,7 @@ msgid "TXT_JOINED_TEAM"
 msgstr "%s s-a alăturat echipei %t"
 
 msgid "TXT_LONER"
-msgstr "%s este singur acum"
+msgstr "%s este singur acum."
 
 msgid "TXT_LEFTWITHFRAGS"
 msgstr "%s a părăsit jocul cu %d victime"
@@ -4658,7 +4455,7 @@ msgid "TXT_COULDNOTREAD"
 msgstr "Salvarea '%s' nu a putut fi citită."
 
 msgid "TXT_NOINFOJSON"
-msgstr "%s' nu este o salvare validă. Lipsește 'info.json'"
+msgstr "%s' nu este o salvare validă. Lipsește 'info.json'."
 
 msgid "TXT_FAILEDTOREADSG"
 msgstr "Nu s-au putut accesa informațiile din salvarea '%s'."
@@ -4669,22 +4466,18 @@ msgstr "Salvarea '%s' este dintr-o versiune incompatibilă."
 msgid "TXT_OTHERENGINESG"
 msgstr "Salvarea '%s' este dintr-un alt motor care are ca bază ZDoom:"
 
-#, fuzzy
 msgid "TXT_TOOOLDSG"
 msgstr ""
 "Salvarea '%s' este dintr-o versiune mai veche: %d (%e e cea mai veche "
-"suportată)"
+"suportată)."
 
 # Shouldn’t this say “%e is the newest supported”?
-# 
 # — Undead
-# 
 # Ask Randi: The text is old. I won't change it.
-#, fuzzy
 msgid "TXT_TOONEWSG"
 msgstr ""
 "Salvarea '%s' e dintr-o versiune mai nouă: %d (%e este cea mai nouă "
-"suportată)"
+"suportată)."
 
 msgid "TXT_NOMAPSG"
 msgstr "Salvării '%s' îi lipsește harta actuală."
@@ -4729,9 +4522,6 @@ msgstr "Țintă"
 msgid "MSGMNU_SUBTITLES"
 msgstr "Subtitrări"
 
-msgid "GLPREFMNU_PALTONENOGREY"
-msgstr "Prevenire umbre gri"
-
 msgid "HUDMNU_FONTOPTIONS"
 msgstr "Setări Font"
 
@@ -4747,7 +4537,6 @@ msgstr "Ieșire Rapidă"
 msgid "DSPLYMNU_CUSTOMINVERTMAP"
 msgstr "Personalizați culorile când sunteți invulnerabil"
 
-#, fuzzy
 msgid "DSPLYMNU_CUSTOMINVERTC1"
 msgstr "Culoare închisă"
 
@@ -4774,11 +4563,6 @@ msgstr "Factor de scalare"
 msgid "SCALEMNU_RATIO"
 msgstr "Aspect imagine"
 
-# as in "Build engine". This should not be translated unless there is a
-# translated name for the engine
-msgid "OPTVAL_BUILD"
-msgstr ""
-
 # sv_alwaystally
 msgid "MISCMNU_ALWAYSTALLY"
 msgstr "Afișează Totalul la Ieșirea din Nivel"
@@ -4802,6 +4586,7 @@ msgstr "ZDoom Clasic"
 msgid "OPTVAL_MODERN"
 msgstr "Modernă (WASD)"
 
+#, fuzzy
 msgid "OPTVAL_MODERNLEFT"
 msgstr "Modernă (Tastatură)"
 
@@ -4876,7 +4661,7 @@ msgid "ALTHUDMNU_SHOWTIMESTAT"
 msgstr "Afișare ceas"
 
 msgid "CMPTMNU_VILEGHOSTS"
-msgstr "Monștrii striviți sunt readuși la viață ca fantome."
+msgstr "Monștrii striviți sunt readuși la viață ca fantome"
 
 msgid "MISCMNU_FVIEWBOB"
 msgstr "Mișcare cameră în timpul zborului"
@@ -5096,9 +4881,6 @@ msgstr "Timpul cronometrului de votare (secunde)"
 msgid "NETMNU_CHATSLOMO"
 msgstr "Mod chat lent (secunde)"
 
-msgid "JOYMNU_HAPTRIGGERS"
-msgstr "Activează declanșatoarele haptice"
-
 msgid "OPTMNU_HAPTICS"
 msgstr "Setări sistem haptic"
 
@@ -5213,10 +4995,10 @@ msgid "TAG_REPELLENT"
 msgstr "Repelent de Mucus"
 
 msgid "TAG_CHEXARMOR"
-msgstr "Armură Chex"
+msgstr "Armură Chex®"
 
 msgid "TAG_SUPERCHEXARMOR"
-msgstr "Super Armură Chex"
+msgstr "Super Armură Chex®"
 
 msgid "TAG_CHEXMAP"
 msgstr "Hartă Computerizată Zonă"
@@ -5270,3 +5052,82 @@ msgstr "Gamma"
 
 msgid "DSPLYMNU_SATURATION"
 msgstr "Saturație"
+
+#, fuzzy
+msgid "OPTVAL_SMOOTH"
+msgstr "Fin"
+
+#, fuzzy
+msgid "TAG_MAULER"
+msgstr "Sfâșietor"
+
+#, fuzzy
+msgid "TAG_GLAUNCHER"
+msgstr "Lansator de Grenade"
+
+#, fuzzy
+msgid "OPTVAL_VTAVANILLA"
+msgstr "Auto (Original preferat)"
+
+#, fuzzy
+msgid "OPTVAL_VTAZDOOM"
+msgstr "Auto (ZDoom preferat)"
+
+msgid "STSTR_DQD{ON|OFF}"
+msgstr "Modul Invincibil: {PORNIT|OPRIT}"
+
+msgid "STSTR_DQD2{ON|OFF}"
+msgstr "Analfabetismul total este: {PORNIT|OPRIT}"
+
+msgid "STSTR_NC{ON|OFF}"
+msgstr "Modul fără Coliziune: {PORNIT|OPRIT}"
+
+#, fuzzy
+msgid "STSTR_NC2{ON|OFF}"
+msgstr "Modul fără Coliziune 2: {PORNIT|OPRIT}"
+
+msgid "TXT_BUDDHA{ON|OFF}"
+msgstr "Modul Buddha: {PORNIT|OPRIT}"
+
+msgid "TXT_BUDDHA2{ON|OFF}"
+msgstr "Modul Buddha Suprem: {PORNIT|OPRIT}"
+
+msgid "TXT_CHEATPOWER{ON|OFF}"
+msgstr "Putere: {PORNIT|OPRIT}"
+
+msgid "TXT_CHEATSOUND{ON|OFF}"
+msgstr "Debug sunet: {PORNIT|OPRIT}"
+
+msgid "TXT_CHEATTICKER{ON|OFF}"
+msgstr "Ticăitoare: {PORNITE|OPRIT}"
+
+msgid "TXT_FREEZE{ON|OFF}"
+msgstr "Modul înghețat: {PORNIT|OPRIT}"
+
+msgid "TXT_LEADBOOTS{ON|OFF}"
+msgstr "Bocanci de plumb: {PORNIȚI|OPRIȚI}"
+
+msgid "TXT_NOTARGET_{ON|OFF}"
+msgstr "Modul Ascuns: {PORNIT|OPRIT}"
+
+msgid "TXT_CHASECAM_{ON|OFF}"
+msgstr "Perspectivă la Persoana a 3-a: {PORNITĂ|OPRITĂ}"
+
+msgid "AMSTR_FOLLOW{ON|OFF}"
+msgstr "Mod Urmărire: {PORNIT|OPRIT}"
+
+msgid "AMSTR_GRID{ON|OFF}"
+msgstr "Grilă: {PORNITĂ|OPRITĂ}"
+
+msgid "AMSTR_TEX{ON|OFF}"
+msgstr "Modul Texturat: {PORNIT|OPRIT}"
+
+msgctxt "chex"
+msgid "STSTR_DQD{ON|OFF}"
+msgstr "Modul Invincibil: {PORNIT|OPRIT}"
+
+msgid "MSG{ON|OFF}"
+msgstr "Mesaje: {PORNITE|OPRITE}"
+
+msgid "OPTMNU_ACCESSIBILITY"
+msgstr "Setări Accesibilitate"

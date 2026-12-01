@@ -2,17 +2,15 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: 1.0\n"
-"PO-Revision-Date: 2026-02-20 23:10+0000\n"
-"Last-Translator: Marcus Minhorst <marcus.minhorst@gmail.com>\n"
-"Language-Team: Bashkir <https://hosted.weblate.org/projects/uzdoom/zdoom-"
-"engine-strings/ba/>\n"
+"PO-Revision-Date: 2026-09-06 11:51+0000\n"
+"Last-Translator: Tim Richter <jank21976@gmail.com>\n"
+"Language-Team: Bashkir <https://hosted.weblate.org/projects/uzdoom/zdoom-engine-strings/ba/>\n"
 "Language: ba\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16.1-dev\n"
-"X-HeaderCode: ba\n"
+"X-Generator: Weblate 2026.9.1.dev0\n"
 
 msgid "PRESSKEY"
 msgstr "Pritisnite tipku."
@@ -21,7 +19,7 @@ msgid "SECRETMESSAGE"
 msgstr "Tajna je otkrivena!"
 
 msgid "D_DEVSTR"
-msgstr "Beskorisni način je UKLJ."
+msgstr "Beskorisni način je: ҠАБЫҘ"
 
 #, fuzzy
 msgid "QUITMSG"
@@ -75,7 +73,7 @@ msgid "NETEND"
 msgstr ""
 "Ne možete završiti mrežnu igru!\n"
 "\n"
-"Pritisni tipku."
+"Pritisnite tipku."
 
 msgid "ENDGAME"
 msgstr ""
@@ -98,6 +96,7 @@ msgstr ""
 "Molimo vas da neodete, ima još\n"
 "džavola da popržite ko prženice!"
 
+#, fuzzy
 msgid "QUITMSG2"
 msgstr ""
 "Bježimo! Ovo se\n"
@@ -113,6 +112,7 @@ msgstr ""
 "Zar bogme želite reći da\n"
 "volite DOS više od mene?"
 
+#, fuzzy
 msgid "QUITMSG5"
 msgstr ""
 "Nemojte još otići!\n"
@@ -155,6 +155,7 @@ msgstr ""
 "Gle, buraz. Ako sada odeš,\n"
 "predaješ i svoj broj strvi!"
 
+#, fuzzy
 msgid "QUITMSG13"
 msgstr ""
 "Ajd odi. Kad se vratiš,\n"
@@ -175,6 +176,7 @@ msgstr ""
 "Strvus prekidius…\n"
 "Koja zafrkancija!"
 
+#, fuzzy
 msgid "QUITMSG17"
 msgstr ""
 "Al ti si nada\n"
@@ -204,6 +206,7 @@ msgstr ""
 "Nemoj sad izaći!\n"
 "Ima još flemoida na slobodi!"
 
+#, fuzzy
 msgid "QUITMSG24"
 msgstr ""
 "Ne odustaj—flemoidi\n"
@@ -285,42 +288,11 @@ msgstr "Promjena glazbe"
 msgid "STSTR_NOMUS"
 msgstr "Nemogući odabir"
 
-#, fuzzy
-msgid "STSTR_DQDON"
-msgstr "Način bezstupnjevnosti ҠАБЫҘ"
-
-#, fuzzy
-msgid "STSTR_DQDOFF"
-msgstr "Način bezstupnjevnosti ҺҮНДЕР"
-
-#, fuzzy
-msgid "STSTR_DQD2ON"
-msgstr "Način krajnje bezstupnjevnosti ҠАБЫҘ"
-
-#, fuzzy
-msgid "STSTR_DQD2OFF"
-msgstr "Način krajnje bezstupnjevnosti ҺҮНДЕР"
-
 msgid "STSTR_KFAADDED"
 msgstr "Jako sretna municija je dodana"
 
 msgid "STSTR_FAADDED"
 msgstr "Municija (bez ključeva) je dodana"
-
-#, fuzzy
-msgid "STSTR_NCON"
-msgstr "Lebdoprozirni mod ҠАБЫҘ"
-
-msgid "STSTR_NCOFF"
-msgstr "Lebdoprozirni mod ISKLJ"
-
-#, fuzzy
-msgid "STSTR_NC2ON"
-msgstr "Lebdoprozirni mod 2 ҠАБЫҘ"
-
-#, fuzzy
-msgid "STSTR_NC2OFF"
-msgstr "Lebdoprozirni mod 2 ҺҮНДЕР"
 
 # “inVuln”: Invulnerability sphere
 # “Str”: Berserk
@@ -345,53 +317,21 @@ msgstr "… nije sranje - GM"
 msgid "STSTR_CLEV"
 msgstr "Promjena razine…"
 
-msgid "TXT_BUDDHAON"
-msgstr "Način Bude UKLJ"
-
-msgid "TXT_BUDDHAOFF"
-msgstr "Način Bude ISKLJ"
-
-msgid "TXT_BUDDHA2ON"
-msgstr "Ultimativni način Bude UKLJ"
-
-msgid "TXT_BUDDHA2OFF"
-msgstr "Ultimativni način Bude ISKLJ"
-
-msgid "TXT_CHEATPOWERON"
-msgstr "Energija UKLJ"
-
-msgid "TXT_CHEATPOWEROFF"
-msgstr "Energija ISKLJ"
-
 msgid "TXT_CHEATHEALTH"
 msgstr "Puno zdravlje"
 
 msgid "TXT_CHEATKEYS"
 msgstr "Svi ključevi"
 
-#, fuzzy
-msgid "TXT_CHEATSOUNDON"
-msgstr "Debug zvuka UKLJ."
-
-#, fuzzy
-msgid "TXT_CHEATSOUNDOFF"
-msgstr "Debug zvuka ISKLJ."
-
 msgid "TXT_CHEATIDDQD"
 msgstr "Pokušavaš varati, ha? Evo ti smrt na!"
 
-msgid "TXT_CHEATIDKFA"
-msgstr "Varalico! Ajd sad bez oružja se dirkaj!"
-
-msgid "TXT_CHEATTICKERON"
-msgstr "Brojač UKLJ."
-
 #, fuzzy
-msgid "TXT_CHEATTICKEROFF"
-msgstr "Brojač ISKLJ."
+msgid "TXT_CHEATIDKFA"
+msgstr "Varalico! Ajd sad bez oružja se dirkaj"
 
 msgid "TXT_CHEATARTIFACTS3"
-msgstr "Možeš ti to!"
+msgstr "Možeš ti to"
 
 msgid "TXT_MIDASTOUCH"
 msgstr "Imaš Midasov dodir, zlato"
@@ -399,29 +339,14 @@ msgstr "Imaš Midasov dodir, zlato"
 msgid "TXT_GOTSTUFF"
 msgstr "Ti si frajer!"
 
-msgid "TXT_FREEZEON"
-msgstr "Zamrznuti mod UKLJ."
-
-#, fuzzy
-msgid "TXT_FREEZEOFF"
-msgstr "Zamrznuti mod ISKLJ."
-
-#, fuzzy
 msgid "TXT_STRANGE"
-msgstr "Osječaš se čudno..."
+msgstr "Osječaš se čudno…"
 
 msgid "TXT_STRANGER"
-msgstr "Osječaš se još čudnije..."
+msgstr "Osječaš se još čudnije."
 
 msgid "TXT_NOTSTRANGE"
 msgstr "Osječaš se opet ko ti."
-
-msgid "TXT_LEADBOOTSON"
-msgstr "Olovne čizme UKLJ."
-
-#, fuzzy
-msgid "TXT_LEADBOOTSOFF"
-msgstr "Olovne čizme ISKLJ."
 
 msgid "TXT_LIGHTER"
 msgstr "Osječaš se laganije"
@@ -429,23 +354,11 @@ msgstr "Osječaš se laganije"
 msgid "TXT_GRAVITY"
 msgstr "Gravitacija te povija"
 
-msgid "TXT_NOTARGET_ON"
-msgstr "Bez Mete UKLJ."
-
-msgid "TXT_NOTARGET_OFF"
-msgstr "Bez Mete ISKLJ."
-
 msgid "TXT_ANUBIS_ON"
 msgstr "\"Tresite se s strahom!\""
 
 msgid "TXT_ANUBIS_OFF"
 msgstr "Nema više Ogrovog oklopa"
-
-msgid "TXT_CHASECAM_ON"
-msgstr "pratokamera UKLJ."
-
-msgid "TXT_CHASECAM_OFF"
-msgstr "pratokamera ISKLJ."
 
 msgid "TXT_BADDIE_KILLED"
 msgstr "1 zločac ubijen"
@@ -468,33 +381,14 @@ msgstr "Svi Artefakti!"
 msgid "TXT_WHAT_KILL"
 msgstr "Šta želite ubiti van igre?"
 
-#, fuzzy
 msgid "TXT_NOT_FROZEN"
-msgstr "Svojstva zamrznutog igrača su isključena"
-
-msgid "AMSTR_FOLLOWOFF"
-msgstr "Način praćenja ISKLJ."
-
-msgid "AMSTR_FOLLOWON"
-msgstr "Način praćenja UKLJ."
-
-msgid "AMSTR_GRIDON"
-msgstr "Mreža UKLJ."
-
-msgid "AMSTR_GRIDOFF"
-msgstr "Mreža ISKLJ."
-
-msgid "AMSTR_TEXON"
-msgstr "Način tekstura UKLJ."
-
-msgid "AMSTR_TEXOFF"
-msgstr "Način tekstura ISKLJ."
+msgstr "Svojstva zamrznutog igrača su: ҺҮНДЕР"
 
 msgid "AMSTR_MARKEDSPOT"
 msgstr "Označena točka"
 
 msgid "AMSTR_MARKSCLEARED"
-msgstr "Sve oznake su očišćene."
+msgstr "Sve oznake su očišćene"
 
 msgid "TXT_FRAGLIMIT"
 msgstr ""
@@ -535,6 +429,7 @@ msgstr ""
 msgid "MULTI5"
 msgstr ""
 
+#, fuzzy
 msgid "SCORE_BONUS"
 msgstr "Bonus"
 
@@ -2180,7 +2075,7 @@ msgstr ""
 msgid "TAG_GLAUNCHER1"
 msgstr ""
 
-# White phosphorous grenade launcher 
+# White phosphorous grenade launcher
 msgid "TAG_GLAUNCHER2"
 msgstr ""
 
@@ -2824,14 +2719,6 @@ msgid "ENDGAME"
 msgstr ""
 
 msgctxt "chex"
-msgid "STSTR_DQDON"
-msgstr ""
-
-msgctxt "chex"
-msgid "STSTR_DQDOFF"
-msgstr ""
-
-msgctxt "chex"
 msgid "STSTR_FAADDED"
 msgstr ""
 
@@ -2888,7 +2775,7 @@ msgid "SKILL_NORMAL"
 msgstr "Puno me povrijedi."
 
 msgid "SKILL_HARD"
-msgstr "Ultra-nasilje"
+msgstr "Ultra-nasilje."
 
 msgid "SKILL_NIGHTMARE"
 msgstr "Noćna mora!"
@@ -3321,9 +3208,6 @@ msgid "CMPTMNU_SILENTINSTANTFLOORS"
 msgstr ""
 
 msgid "CMPTMNU_SECTORSOUNDS"
-msgstr ""
-
-msgid "CMPTMNU_SOUNDCUTOFF"
 msgstr ""
 
 msgid "CMPTMNU_SOUNDTARGET"
@@ -3797,9 +3681,6 @@ msgstr ""
 msgid "DSPLYMNU_OLDTRANS"
 msgstr ""
 
-msgid "DSPLYMNU_TRANSSOUL"
-msgstr ""
-
 msgid "DSPLYMNU_FAKECONTRAST"
 msgstr ""
 
@@ -3953,9 +3834,6 @@ msgstr "Postavke Mreže"
 msgid "NETMNU_LOCALOPTIONS"
 msgstr ""
 
-msgid "NETMNU_MOVEPREDICTION"
-msgstr ""
-
 msgid "NETMNU_LINESPECIALPREDICTION"
 msgstr ""
 
@@ -3969,15 +3847,6 @@ msgid "NETMNU_HOSTOPTIONS"
 msgstr ""
 
 msgid "NETMNU_EXTRATICS"
-msgstr ""
-
-msgid "NETMNU_TICBALANCE"
-msgstr ""
-
-msgid "OPTVAL_ORIGINAL"
-msgstr ""
-
-msgid "OPTVAL_OPTIMIZED"
 msgstr ""
 
 msgid "OPTVAL_CLASSIC"
@@ -4036,24 +3905,15 @@ msgid "OPTVAL_BOTH"
 msgstr ""
 
 msgid "OPTVAL_ZDOOM"
-msgstr ""
+msgstr "ZDoom"
 
 msgid "OPTVAL_STRIFE"
-msgstr ""
+msgstr "Strife"
 
 msgid "OPTVAL_PLAYER"
 msgstr ""
 
 msgid "OPTVAL_MAP"
-msgstr ""
-
-msgid "OPTVAL_SCALETO640X400"
-msgstr ""
-
-msgid "OPTVAL_PIXELDOUBLE"
-msgstr ""
-
-msgid "OPTVAL_PIXELQUADRUPLE"
 msgstr ""
 
 msgid "OPTVAL_CURRENTWEAPON"
@@ -4149,15 +4009,6 @@ msgstr ""
 msgid "OPTVAL_NODOORS"
 msgstr ""
 
-msgid "OPTVAL_DOUBLE"
-msgstr ""
-
-msgid "OPTVAL_TRIPLE"
-msgstr ""
-
-msgid "OPTVAL_QUADRUPLE"
-msgstr ""
-
 msgid "OPTVAL_ITEMPICKUP"
 msgstr ""
 
@@ -4174,39 +4025,36 @@ msgid "OPTVAL_ONLYMONSTERS"
 msgstr ""
 
 msgid "OPTVAL_HEXEN"
-msgstr ""
+msgstr "Hexen"
 
 msgid "OPTVAL_OLD"
 msgstr ""
 
 msgid "OPTVAL_DOOM"
-msgstr ""
+msgstr "Doom"
 
 msgid "OPTVAL_DOOMSTRICT"
 msgstr ""
 
 msgid "OPTVAL_BOOM"
-msgstr ""
+msgstr "Boom"
 
 msgid "OPTVAL_BOOMSTRICT"
 msgstr ""
 
 msgid "OPTVAL_MBF"
-msgstr ""
+msgstr "MBF"
 
 msgid "OPTVAL_MBFSTRICT"
 msgstr ""
 
 msgid "OPTVAL_MBF21"
-msgstr ""
+msgstr "MBF21"
 
 msgid "OPTVAL_MBF21STRICT"
 msgstr ""
 
 msgid "OPTVAL_ZDOOM2063"
-msgstr ""
-
-msgid "OPTVAL_ALLUNACKNOWLEDGED"
 msgstr ""
 
 msgid "OPTVAL_ERRORS"
@@ -4230,12 +4078,6 @@ msgstr ""
 msgid "OPTVAL_SWDOOMTC"
 msgstr ""
 
-msgid "OPTVAL_DEDICATED"
-msgstr ""
-
-msgid "OPTVAL_INTEGRATED"
-msgstr ""
-
 msgid "OPTVAL_VANILLA"
 msgstr ""
 
@@ -4243,12 +4085,6 @@ msgid "OPTVAL_VTFZDOOM"
 msgstr ""
 
 msgid "OPTVAL_VTFVANILLA"
-msgstr ""
-
-msgid "OPTVAL_VTAZDOOM"
-msgstr ""
-
-msgid "OPTVAL_VTAVANILLA"
 msgstr ""
 
 msgid "OPTVAL_SMALL"
@@ -4339,21 +4175,15 @@ msgid "C_TEAL"
 msgstr ""
 
 msgid "OPTSTR_HERETIC"
-msgstr ""
+msgstr "Heretic"
 
 msgid "OPTSTR_CHEX"
-msgstr ""
-
-msgid "OPTSTR_NOSOUND"
-msgstr ""
+msgstr "Chex®"
 
 msgid "OPTSTR_NOINTERPOLATION"
 msgstr ""
 
 msgid "OPTSTR_SPLINE"
-msgstr ""
-
-msgid "OPTSTR_OPENAL"
 msgstr ""
 
 msgid "DSPLYMNU_GLOPT"
@@ -4368,12 +4198,6 @@ msgstr ""
 msgid "GLMNU_DYNLIGHT"
 msgstr ""
 
-msgid "GLMNU_PREFS"
-msgstr ""
-
-msgid "GLTEXMNU_TRIMSPREDGE"
-msgstr ""
-
 msgid "GLTEXMNU_SORTDRAWLIST"
 msgstr ""
 
@@ -4381,9 +4205,6 @@ msgid "GLLIGHTMNU_TITLE"
 msgstr ""
 
 msgid "GLLIGHTMNU_LIGHTSENABLED"
-msgstr ""
-
-msgid "GLLIGHTMNU_LIGHTDEFS"
 msgstr ""
 
 msgid "GLLIGHTMNU_LIGHTSPRITES"
@@ -4480,9 +4301,6 @@ msgstr ""
 msgid "OPTVAL_SOFTWARE"
 msgstr ""
 
-msgid "OPTVAL_OPTIMAL"
-msgstr ""
-
 msgid "OPTVAL_YAXIS"
 msgstr ""
 
@@ -4558,9 +4376,6 @@ msgstr ""
 msgid "TCMNU_TITLE"
 msgstr ""
 
-msgid "TCMNU_TRUECOLOR"
-msgstr ""
-
 msgid "TCMNU_MINFILTER"
 msgstr ""
 
@@ -4568,9 +4383,6 @@ msgid "TCMNU_MAGFILTER"
 msgstr ""
 
 msgid "TCMNU_MIPMAP"
-msgstr ""
-
-msgid "TCMNU_DYNLIGHTS"
 msgstr ""
 
 msgid "AUTOMAPMNU_SHOWKEYS_ALWAYS"
@@ -4611,9 +4423,7 @@ msgid "TXT_TOOOLDSG"
 msgstr ""
 
 # Shouldn’t this say “%e is the newest supported”?
-# 
 # — Undead
-# 
 # Ask Randi: The text is old. I won't change it.
 msgid "TXT_TOONEWSG"
 msgstr ""
@@ -4661,9 +4471,6 @@ msgstr ""
 msgid "MSGMNU_SUBTITLES"
 msgstr ""
 
-msgid "GLPREFMNU_PALTONENOGREY"
-msgstr ""
-
 msgid "HUDMNU_FONTOPTIONS"
 msgstr ""
 
@@ -4703,11 +4510,6 @@ msgstr ""
 
 msgid "SCALEMNU_RATIO"
 msgstr "Omjer slike"
-
-# as in "Build engine". This should not be translated unless there is a
-# translated name for the engine
-msgid "OPTVAL_BUILD"
-msgstr ""
 
 # sv_alwaystally
 msgid "MISCMNU_ALWAYSTALLY"
@@ -5023,9 +4825,6 @@ msgstr ""
 msgid "NETMNU_CHATSLOMO"
 msgstr ""
 
-msgid "JOYMNU_HAPTRIGGERS"
-msgstr ""
-
 msgid "OPTMNU_HAPTICS"
 msgstr ""
 
@@ -5200,3 +4999,60 @@ msgstr "Kontrast"
 
 msgid "DSPLYMNU_SATURATION"
 msgstr "Saturacija"
+
+msgid "STSTR_DQD{ON|OFF}"
+msgstr "Način bezstupnjevnosti: {ҠАБЫҘ|ҺҮНДЕР}"
+
+msgid "STSTR_DQD2{ON|OFF}"
+msgstr "Način krajnje bezstupnjevnosti: {ҠАБЫҘ|ҺҮНДЕР}"
+
+msgid "STSTR_NC{ON|OFF}"
+msgstr "Lebdoprozirni mod: {ҠАБЫҘ|ҺҮНДЕР}"
+
+#, fuzzy
+msgid "STSTR_NC2{ON|OFF}"
+msgstr "Lebdoprozirni mod 2: {ҠАБЫҘ|ҺҮНДЕР}"
+
+msgid "TXT_BUDDHA{ON|OFF}"
+msgstr "Način Bude: {ҠАБЫҘ|ҺҮНДЕР}"
+
+msgid "TXT_BUDDHA2{ON|OFF}"
+msgstr "Ultimativni način Bude: {ҠАБЫҘ|ҺҮНДЕР}"
+
+msgid "TXT_CHEATPOWER{ON|OFF}"
+msgstr "Energija: {ҠАБЫҘ|ҺҮНДЕР}"
+
+msgid "TXT_CHEATSOUND{ON|OFF}"
+msgstr "Debug zvuka: {ҠАБЫҘ|ҺҮНДЕР}"
+
+msgid "TXT_CHEATTICKER{ON|OFF}"
+msgstr "Brojač: {ҠАБЫҘ|ҺҮНДЕР}"
+
+msgid "TXT_FREEZE{ON|OFF}"
+msgstr "Zamrznuti mod: {ҠАБЫҘ|ҺҮНДЕР}"
+
+msgid "TXT_LEADBOOTS{ON|OFF}"
+msgstr "Olovne čizme: {ҠАБЫҘ|ҺҮНДЕР}"
+
+msgid "TXT_NOTARGET_{ON|OFF}"
+msgstr "Bez Mete: {ҠАБЫҘ|ҺҮНДЕР}"
+
+msgid "TXT_CHASECAM_{ON|OFF}"
+msgstr "Pratokamera: {ҠАБЫҘ|ҺҮНДЕР}"
+
+msgid "AMSTR_FOLLOW{ON|OFF}"
+msgstr "Način praćenja: {ҠАБЫҘ|ҺҮНДЕР}"
+
+msgid "AMSTR_GRID{ON|OFF}"
+msgstr "Mreža: {ҠАБЫҘ|ҺҮНДЕР}"
+
+msgid "AMSTR_TEX{ON|OFF}"
+msgstr "Način tekstura: {ҠАБЫҘ|ҺҮНДЕР}"
+
+msgctxt "chex"
+msgid "STSTR_DQD{ON|OFF}"
+msgstr ""
+
+#, fuzzy
+msgid "MSG{ON|OFF}"
+msgstr "Poruke: {Ҡабыҙ|ҺҮНДЕР}"
