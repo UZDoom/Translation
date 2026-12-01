@@ -5056,7 +5056,7 @@ msgstr ""
 msgid "CMPTMNU_MAP_NO"
 msgstr ""
 
-msgid "CMPTMNU_AUTO_YES"
+msgid "CMPTMNU_BUILTIN_YES"
 msgstr ""
 
 msgid "CMPTMNU_MAP_YES_IGN"
@@ -5065,7 +5065,7 @@ msgstr ""
 msgid "CMPTMNU_MAP_NO_IGN"
 msgstr ""
 
-msgid "CMPTMNU_SRC_AUTO"
+msgid "CMPTMNU_SRC_BUILTIN"
 msgstr ""
 
 msgid "CMPTMNU_MODE_IGNORED"
