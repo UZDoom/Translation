@@ -5311,6 +5311,9 @@ msgstr ""
 msgid "CMPTMNU_NOSOULCEILBOUNCE"
 msgstr ""
 
+msgid "CMPTMNU_GAPSQUEEZE"
+msgstr ""
+
 msgid "PICKER_THEME"
 msgstr ""
 
