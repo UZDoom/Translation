@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: 1.0\n"
-"PO-Revision-Date: 2026-11-07 20:36+0000\n"
+"PO-Revision-Date: 2026-12-07 12:51+0000\n"
 "Last-Translator: OG Zeus <kalin911a@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Bulgarian <https://hosted.weblate.org/projects/uzdoom/common/bg/>\n"
 "Language: bg\n"
@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11.2.dev0\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 
 msgid "PRESSYN"
 msgstr "Натисни Y или N."
@@ -542,103 +542,103 @@ msgid "TXT_COLOR_GREEN"
 msgstr "Зелено"
 
 msgid "TXT_COLOR_GRAY"
-msgstr ""
+msgstr "Сиво"
 
 msgid "TXT_COLOR_DARKGRAY"
-msgstr ""
+msgstr "Тъмно сиво"
 
 msgid "TXT_COLOR_DARKGREEN"
-msgstr ""
+msgstr "Тъмно зелено"
 
 msgid "TXT_COLOR_BROWN"
-msgstr ""
+msgstr "Кафяво"
 
 msgid "TXT_COLOR_DARKBLUE"
-msgstr ""
+msgstr "Тъмно синьо"
 
 msgid "TXT_COLOR_LIGHTRED"
-msgstr ""
+msgstr "Светло червено"
 
 msgid "TXT_COLOR_YELLOW"
-msgstr ""
+msgstr "Жълто"
 
 msgid "TXT_COLOR_PURPLE"
-msgstr ""
+msgstr "Лилаво"
 
 msgid "TXT_COLOR_DULLGREEN"
-msgstr ""
+msgstr "Маслинено зелено"
 
 msgid "TXT_COLOR_BEIGE"
-msgstr ""
+msgstr "Бежево"
 
 msgid "TXT_COLOR_LIGHTBLUE"
-msgstr ""
+msgstr "Светло синьо"
 
 msgid "TXT_COLOR_LIGHTGRAY"
-msgstr ""
+msgstr "Светло сиво"
 
 msgid "TXT_COLOR_LIGHTBROWN"
-msgstr ""
+msgstr "Светло кафяво"
 
 msgid "TXT_COLOR_GOLD"
-msgstr ""
+msgstr "Златно"
 
 msgid "TXT_COLOR_BRIGHTGREEN"
-msgstr ""
+msgstr "Ярко зелено"
 
 msgid "TXT_COLOR_RUST"
-msgstr ""
+msgstr "Ръжда"
 
 msgid "PLYRMNU_NAME"
-msgstr ""
+msgstr "Име"
 
 msgid "PLYRMNU_TEAM"
-msgstr ""
+msgstr "Отбор"
 
 msgid "PLYRMNU_PLAYERCOLOR"
-msgstr ""
+msgstr "Цвят"
 
 msgid "PLYRMNU_PLAYERGENDER"
-msgstr ""
+msgstr "Пол"
 
 msgid "OPTVAL_MALE"
-msgstr ""
+msgstr "Мъж"
 
 msgid "OPTVAL_FEMALE"
-msgstr ""
+msgstr "Жена"
 
 msgid "OPTVAL_NEUTRAL"
-msgstr ""
+msgstr "Среден"
 
 msgid "OPTVAL_OTHER"
-msgstr ""
+msgstr "Обект"
 
 msgid "GMPLYMNU_TITLE"
-msgstr ""
+msgstr "Настройки на играта"
 
 msgid "OPTVAL_ALWAYS"
-msgstr ""
+msgstr "Винаги"
 
 msgid "OPTVAL_NEVER"
-msgstr ""
+msgstr "Никога"
 
 msgid "PLYRMNU_AUTOAIM"
-msgstr ""
+msgstr "Автоматично-прицелване"
 
 msgid "PLYRMNU_ALWAYSRUN"
-msgstr ""
+msgstr "Постоянно бягане"
 
 msgid "DSPLYMNU_SCREENSIZE"
-msgstr ""
+msgstr "Размер на екран"
 
 msgid "DSPLYMNU_VSYNC"
-msgstr ""
+msgstr "Вертикал Синк"
 
 msgid "DSPLYMNU_MODELS"
-msgstr ""
+msgstr "Модели"
 
 msgid "MSGMNU_CENTERMESSAGES"
-msgstr ""
+msgstr "Централни съобщения"
 
 msgid "MSGMNU_PULSEMESSAGES"
 msgstr ""
@@ -1861,3 +1861,12 @@ msgstr "Липсващо съдържание"
 
 msgid "MNU_SAVEOLDVERSION"
 msgstr "Стара версия на енджин"
+
+msgid "MSGMNU_MESSAGEQUEUE"
+msgstr "Размер на опашка за съобщения"
+
+msgid "MSGMNU_MESSAGEFADE"
+msgstr "Време за изчезване на съобщения"
+
+msgid "MSGMNU_STACKIDENTICAL"
+msgstr "Наслагване на съобщения"
