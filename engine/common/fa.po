@@ -2,29 +2,30 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: 1.0\n"
-"PO-Revision-Date: \n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-12 17:51+0000\n"
+"Last-Translator: kia100 <kia100@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Persian <https://hosted.weblate.org/projects/uzdoom/common/fa/>\n"
 "Language: fa\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "PRESSYN"
-msgstr ""
+msgstr "N یا Y را فشار دهید."
 
 msgid "TXT_YES"
-msgstr ""
+msgstr "بله"
 
 msgid "TXT_NO"
-msgstr ""
+msgstr "خیر"
 
 msgid "SAVEDEAD"
 msgstr ""
 
 msgid "SAFEMESSAGE"
-msgstr ""
+msgstr "آیا واقعا می خواهی این کار را انجام دهی؟"
 
 msgid "QSPROMPT"
 msgstr ""
@@ -36,55 +37,55 @@ msgid "TXT_X_CHEATS"
 msgstr ""
 
 msgid "TXT_SAY"
-msgstr ""
+msgstr "بگویید:"
 
 msgid "TXT_QUITENDOOM"
 msgstr ""
 
 msgid "NEWSAVE"
-msgstr ""
+msgstr "<ذخیره جدید>"
 
 msgid "GGSAVED"
-msgstr ""
+msgstr "بازی ذخیره شد."
 
 msgid "SAVECOMMENT_TIME"
-msgstr ""
+msgstr "زمان"
 
 msgid "MNU_LOADGAME"
-msgstr ""
+msgstr "باز کردن ذخیره"
 
 msgid "MNU_SAVEGAME"
-msgstr ""
+msgstr "ذخیره کردن بازی"
 
 msgid "MNU_NOPICTURE"
-msgstr ""
+msgstr "بدون تصویر"
 
 msgid "MNU_DIFFVERSION"
-msgstr ""
+msgstr "نسخه ای متفاوت"
 
 msgid "MNU_SAVEOLDVERSION"
-msgstr ""
+msgstr "نسخه قدیمی موتور"
 
 msgid "MNU_SAVEMISSINGWADS"
-msgstr ""
+msgstr "محتوای ناموجود"
 
 msgid "MNU_NOFILES"
-msgstr ""
+msgstr "عدم وجود فایل"
 
 msgid "MNU_DELETESG"
 msgstr ""
 
 msgid "OPTVAL_OFF"
-msgstr ""
+msgstr "غیر فعال"
 
 msgid "OPTVAL_ON"
-msgstr ""
+msgstr "فعال"
 
 msgid "OPTVAL_AUTO"
-msgstr ""
+msgstr "خودکار"
 
 msgid "OPTMNU_TITLE"
-msgstr ""
+msgstr "تنظیمات"
 
 msgid "OPTMNU_CONTROLS"
 msgstr ""
