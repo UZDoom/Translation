@@ -6878,6 +6878,9 @@ msgstr "Use strict Boom scroller physics"
 msgid "CMPTMNU_NOSOULCEILBOUNCE"
 msgstr "Lost Souls don't bounce off ceilings"
 
+msgid "CMPTMNU_GAPSQUEEZE"
+msgstr "Use original Doom's angled-wall sliding"
+
 msgid "PICKER_THEME"
 msgstr "Theme"
 
