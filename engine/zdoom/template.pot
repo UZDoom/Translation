@@ -5074,6 +5074,9 @@ msgstr ""
 msgid "OPTVAL_SBSLETTERBOX"
 msgstr ""
 
+msgid "CMPTMNU_NOCOUNTLOST"
+msgstr ""
+
 msgid "OPTVAL_DIRECTMIX"
 msgstr ""
 
