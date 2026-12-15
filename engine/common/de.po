@@ -2,8 +2,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: 1.0\n"
-"PO-Revision-Date: 2026-12-13 02:10+0000\n"
-"Last-Translator: Marcus Minhorst <the-phinet@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-15 09:51+0000\n"
+"Last-Translator: heiko123abc <heiko123abc@users.noreply.hosted.weblate.org>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/uzdoom/common/de/>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
@@ -1593,9 +1593,8 @@ msgstr "Extragrafiken"
 msgid "PICKER_NOAUTOLOAD"
 msgstr "Autoload deaktivieren"
 
-#, fuzzy
 msgid "PICKER_DONTASK"
-msgstr "Nicht nochmal fragen"
+msgstr "IWAD Auswahl überspringen"
 
 msgid "PICKER_LIGHTS"
 msgstr "Lichtdefinitionen"
