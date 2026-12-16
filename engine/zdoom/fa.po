@@ -2,8 +2,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: 1.0\n"
-"PO-Revision-Date: 2026-12-12 17:51+0000\n"
-"Last-Translator: kia100 <kia100@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-13 03:51+0000\n"
+"Last-Translator: Automatic translation add-on <noreply-addon-autotranslate@weblate.org>\n"
 "Language-Team: Persian <https://hosted.weblate.org/projects/uzdoom/zdoom-engine-strings/fa/>\n"
 "Language: fa\n"
 "MIME-Version: 1.0\n"
@@ -370,7 +370,7 @@ msgid "TXT_IMSECRETS"
 msgstr ""
 
 msgid "TXT_IMTIME"
-msgstr ""
+msgstr "زمان"
 
 msgid "TXT_IMPAR"
 msgstr ""
@@ -2634,7 +2634,7 @@ msgid "MNU_NEWGAME"
 msgstr ""
 
 msgid "MNU_OPTIONS"
-msgstr ""
+msgstr "تنظیمات"
 
 msgid "MNU_GAMEFILES"
 msgstr ""
