@@ -5317,6 +5317,12 @@ msgstr ""
 msgid "CMPTMNU_GAPSQUEEZE"
 msgstr ""
 
+msgid "CMPTMNU_MBFFRICTION"
+msgstr ""
+
+msgid "CMPTMNU_BOOMFRICTION"
+msgstr ""
+
 msgid "PICKER_THEME"
 msgstr ""
 
