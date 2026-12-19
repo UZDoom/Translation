@@ -6602,14 +6602,20 @@ msgstr "(WAD: Yes)"
 msgid "CMPTMNU_MAP_NO"
 msgstr "(WAD: No)"
 
-msgid "CMPTMNU_AUTO_YES"
-msgstr "(Auto: Yes)"
+msgid "CMPTMNU_BUILTIN_YES"
+msgstr "(Built-in: Yes)"
 
 msgid "CMPTMNU_MAP_YES_IGN"
 msgstr "(WAD: Yes, ignored)"
 
 msgid "CMPTMNU_MAP_NO_IGN"
 msgstr "(WAD: No, ignored)"
+
+msgid "CMPTMNU_SRC_BUILTIN"
+msgstr "Built-in"
+
+msgid "CMPTMNU_MODE_IGNORED"
+msgstr "(%s, ignored)"
 
 #, fuzzy
 msgid "DSPLYMNU_POWERUPFADE"
