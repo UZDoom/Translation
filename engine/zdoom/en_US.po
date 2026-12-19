@@ -6881,6 +6881,12 @@ msgstr "Lost Souls don't bounce off ceilings"
 msgid "CMPTMNU_GAPSQUEEZE"
 msgstr "Use original Doom's angled-wall sliding"
 
+msgid "CMPTMNU_MBFFRICTION"
+msgstr "Use MBF friction behavior"
+
+msgid "CMPTMNU_BOOMFRICTION"
+msgstr "Use Boom friction behavior"
+
 msgid "PICKER_THEME"
 msgstr "Theme"
 
