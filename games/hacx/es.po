@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: 1.0\n"
-"PO-Revision-Date: 2026-12-11 23:51+0000\n"
+"PO-Revision-Date: 2026-12-17 17:51+0000\n"
 "Last-Translator: \"Fco. Javier F. Serrador\" <fserrador@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/doom-engine-games/hacx-filter/es/>\n"
 "Language: es\n"
@@ -499,10 +499,9 @@ msgstr "Ahora llegando a…"
 
 # Printed when entering the idchoppers cheat, which gives the player a
 # chainsaw
-#, fuzzy
 msgctxt "doom hacx.hacx1"
 msgid "STSTR_CHOPPERS"
-msgstr "... ¡voy a freirte el trasero!"
+msgstr "… ¡voy a freírte tu trasero!"
 
 # Hacx's content here was totally useless so it got removed. However, this
 # string has to be defined and minimally altered so that the Dehacked
