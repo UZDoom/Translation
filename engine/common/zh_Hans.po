@@ -2,8 +2,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: 1.0\n"
-"PO-Revision-Date: 2026-12-13 02:10+0000\n"
-"Last-Translator: Marcus Minhorst <the-phinet@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-17 03:51+0000\n"
+"Last-Translator: dwing <dwing@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/projects/uzdoom/common/zh_Hans/>\n"
 "Language: zh_Hans\n"
 "MIME-Version: 1.0\n"
@@ -1591,9 +1591,8 @@ msgstr "附加图像"
 msgid "PICKER_NOAUTOLOAD"
 msgstr "禁用自动加载"
 
-#, fuzzy
 msgid "PICKER_DONTASK"
-msgstr "不要再问我"
+msgstr "跳过IWAD选择"
 
 msgid "PICKER_LIGHTS"
 msgstr "光照"

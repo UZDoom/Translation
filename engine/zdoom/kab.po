@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: 1.0\n"
-"PO-Revision-Date: 2026-11-02 21:51+0000\n"
+"PO-Revision-Date: 2026-12-19 19:51+0000\n"
 "Last-Translator: ButterflyOfFire <boffire@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Kabyle <https://hosted.weblate.org/projects/uzdoom/zdoom-engine-strings/kab/>\n"
 "Language: kab\n"
@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.11.1.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "PRESSKEY"
 msgstr "Tekki ɣef tqeffalt."
@@ -3223,7 +3223,7 @@ msgid "CNTRLMNU_MISSION"
 msgstr ""
 
 msgid "CNTRLMNU_KEYS"
-msgstr ""
+msgstr "Tabdart n tsura"
 
 msgid "CNTRLMNU_STATS"
 msgstr ""
@@ -4750,7 +4750,7 @@ msgid "TAG_VISOR"
 msgstr ""
 
 msgid "TAG_ALLMAP"
-msgstr ""
+msgstr "Takarḍa tasenselkamt"
 
 msgid "TAG_BERSERK"
 msgstr ""
@@ -4819,7 +4819,7 @@ msgid "TAG_CYELLOWKEY"
 msgstr ""
 
 msgid "TAG_CREDKEY"
-msgstr ""
+msgstr "Tasarut tazeggaɣt"
 
 msgid "GLPREFMNU_WPNPURELIGHT"
 msgstr ""
@@ -4981,7 +4981,7 @@ msgid "ERROR_ABORT"
 msgstr ""
 
 msgid "FILEPICKER_ANY"
-msgstr ""
+msgstr "Akk ifuyla"
 
 msgid "FILEPICKER_REPORTS"
 msgstr ""
